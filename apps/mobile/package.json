@@ -1,0 +1,6 @@
+{
+ "name":"@panaderia/mobile","version":"0.1.0","private":true,
+ "scripts":{"sync":"node ../../scripts/capacitor.mjs sync android","open":"node ../../scripts/capacitor.mjs open android"},
+ "dependencies":{"@capacitor/core":"9.1.0","@capacitor/android":"9.1.0"},
+ "devDependencies":{"@capacitor/cli":"9.1.0"}
+}

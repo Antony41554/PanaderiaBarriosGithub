@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06T21:59:28.305Z",
+  "scope": "Lecturas públicas reales; paginación/filtros/precio derivado con más de 12 productos",
+  "checks": [
+    {
+      "label": "Fixture público contiene más de una página, sin truncamiento",
+      "passed": true
+    },
+    {
+      "label": "PRICE_ASC: evalúa precio final de todos los candidatos antes de paginar",
+      "passed": true
+    },
+    {
+      "label": "PRICE_ASC: precios efectivos ordenados",
+      "passed": true
+    },
+    {
+      "label": "PRICE_DESC: evalúa precio final de todos los candidatos antes de paginar",
+      "passed": true
+    },
+    {
+      "label": "PRICE_DESC: precios efectivos ordenados",
+      "passed": true
+    },
+    {
+      "label": "Disponibilidad futura filtra antes de paginar",
+      "passed": true
+    },
+    {
+      "label": "Carrito consulta un producto fuera de la primera página por ID",
+      "passed": true
+    },
+    {
+      "label": "Packs mantienen composición y disponibilidad derivada sin stock propio",
+      "passed": true
+    },
+    {
+      "label": "Catálogo público no revela costos ni asignaciones privadas",
+      "passed": true
+    }
+  ]
+}

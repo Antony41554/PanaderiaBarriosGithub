@@ -1,0 +1,30 @@
+# Local credentials and Neon project linkage
+.env
+.env.*
+!.env.example
+.neon
+.neon/
+.agents/
+.codex/
+
+# Installed dependencies and local logs
+node_modules/
+*.log
+
+# Build, generated clients and local verification artifacts
+dist/
+coverage/
+playwright-report/
+test-results/
+apps/api/src/generated/
+*.tsbuildinfo
+
+# Android signing material
+*.jks
+*.keystore
+local.properties
+.development/
+.gradle/
+**/build/
+**/.idea/
+apps/mobile/android/app/src/main/assets/public/

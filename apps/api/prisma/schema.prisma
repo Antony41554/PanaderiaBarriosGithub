@@ -1,0 +1,572 @@
+generator client {
+  provider = "prisma-client"
+  output = "../src/generated/prisma"
+  moduleFormat = "cjs"
+}
+datasource db {
+  provider = "postgresql"
+}
+model Company {
+  id String @id @default(uuid()) @db.Uuid
+  singleton Boolean @default(true) @unique
+  name String @db.VarChar(150)
+  example Boolean @default(true)
+  @@map("empresa")
+}
+model Site {
+  id String @id @default(uuid()) @db.Uuid
+  companyId String @db.Uuid
+  code String @unique @db.VarChar(25)
+  name String @db.VarChar(120)
+  district String @db.VarChar(6)
+  address String @db.VarChar(250)
+  phone String @db.VarChar(25)
+  active Boolean @default(true)
+  pickup Boolean @default(true)
+  delivery Boolean @default(false)
+  opening String @default("07:00") @db.VarChar(5)
+  closing String @default("21:00") @db.VarChar(5)
+  leadHours Int @default(24)
+  capacityMinutes Decimal @default(480) @db.Decimal(18,4)
+  version Int @default(1)
+  @@map("sede")
+}
+model Geography {
+  code String @id @db.VarChar(6)
+  name String @db.VarChar(100)
+  parentCode String? @db.VarChar(6)
+  level String @db.VarChar(15)
+  @@index([parentCode])
+  @@map("geografia")
+}
+model CoverageZone {
+  id String @id @default(uuid()) @db.Uuid
+  siteId String @db.Uuid
+  district String @db.VarChar(6)
+  fee Decimal @db.Decimal(18,2)
+  freeAbove Decimal? @db.Decimal(18,2)
+  minutes Int
+  active Boolean @default(true)
+  @@unique([siteId,district])
+  @@map("zona_envio")
+}
+model User {
+  id String @id @default(uuid()) @db.Uuid
+  name String @db.VarChar(200)
+  firstName String @default("") @db.VarChar(100)
+  lastName String @default("") @db.VarChar(100)
+  email String @unique @db.VarChar(254)
+  phone String @db.VarChar(25)
+  passwordHash String
+  role String @default("CLIENTE") @db.VarChar(20)
+  active Boolean @default(true)
+  googleSub String? @unique
+  googleEmail String?
+  siteIds String[] @db.Uuid
+  permissions String[]
+  accessVersion Int @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @db.Timestamptz(6)
+  @@map("usuario")
+}
+model Session {
+  id String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+  tokenHash String @unique @db.VarChar(64)
+  transport String @default("WEB")
+  accessVersion Int
+  expiresAt DateTime @db.Timestamptz(6)
+  idleExpiresAt DateTime @db.Timestamptz(6)
+  revokedAt DateTime? @db.Timestamptz(6)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([userId,revokedAt])
+  @@map("sesion")
+}
+model UserContext {
+  id String @id @default(uuid()) @db.Uuid
+  sessionId String @db.Uuid
+  experience String @db.VarChar(15)
+  siteId String? @db.Uuid
+  version Int @default(1)
+  @@index([sessionId])
+  @@map("contexto_sesion")
+}
+model GoogleChallenge {
+  id String @id @default(uuid()) @db.Uuid
+  nonce String @unique
+  purpose String
+  userId String? @db.Uuid
+  expiresAt DateTime @db.Timestamptz(6)
+  consumedAt DateTime? @db.Timestamptz(6)
+  @@map("desafio_google")
+}
+model IdentityProof {
+  id String @id @default(uuid()) @db.Uuid
+  tokenHash String @unique @db.VarChar(64)
+  subject String
+  email String
+  purpose String
+  userId String? @db.Uuid
+  expiresAt DateTime @db.Timestamptz(6)
+  consumedAt DateTime? @db.Timestamptz(6)
+  @@map("autorizacion_identidad")
+}
+model AuthAttempt {
+  key String @id @db.VarChar(64)
+  count Int @default(0)
+  startedAt DateTime @default(now()) @db.Timestamptz(6)
+  @@map("intento_acceso")
+}
+model Client {
+  id String @id @default(uuid()) @db.Uuid
+  userId String? @unique @db.Uuid
+  name String @db.VarChar(200)
+  firstName String @default("") @db.VarChar(100)
+  lastName String @default("") @db.VarChar(100)
+  email String? @db.VarChar(254)
+  phone String @db.VarChar(25)
+  active Boolean @default(true)
+  siteIds String[] @default([]) @db.Uuid
+  notes String @default("") @db.VarChar(500)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([email])
+  @@map("cliente")
+}
+model Cart {
+  userId String @id @db.Uuid
+  siteId String? @db.Uuid
+  mode String @default("INMEDIATO")
+  selection Json
+  version Int @default(1)
+  updatedAt DateTime @updatedAt @db.Timestamptz(6)
+  @@map("carrito")
+}
+model Address {
+  id String @id @default(uuid()) @db.Uuid
+  clientId String @db.Uuid
+  alias String @db.VarChar(50)
+  district String @db.VarChar(6)
+  street String @db.VarChar(200)
+  number String @db.VarChar(30)
+  reference String @default("") @db.VarChar(250)
+  primary Boolean @default(false)
+  active Boolean @default(true)
+  @@index([clientId,active])
+  @@map("direccion")
+}
+model Category {
+  id String @id @default(uuid()) @db.Uuid
+  name String @unique @db.VarChar(100)
+  description String @default("") @db.VarChar(300)
+  active Boolean @default(true)
+  @@map("categoria")
+}
+model Product {
+  id String @id @default(uuid()) @db.Uuid
+  categoryId String @db.Uuid
+  code String @unique @db.VarChar(40)
+  name String @db.VarChar(150)
+  description String @default("")
+  kind String @default("ELABORADO")
+  unit String @default("UNIDAD")
+  step Decimal @default(1) @db.Decimal(18,3)
+  price Decimal @db.Decimal(18,2)
+  cost Decimal? @db.Decimal(18,4)
+  minimum Decimal @default(1) @db.Decimal(18,3)
+  stockMinimum Decimal @default(0) @db.Decimal(18,3)
+  minimumAtSale Boolean @default(false)
+  futureEnabled Boolean @default(true)
+  temporarilyUnavailable Boolean @default(false)
+  shelfHours Int @default(24)
+  minutesPerUnit Decimal? @db.Decimal(18,4)
+  imageId String? @db.Uuid
+  active Boolean @default(true)
+  version Int @default(1)
+  @@index([categoryId,active])
+  @@map("producto")
+}
+model PackComponent {
+  packId String @db.Uuid
+  productId String @db.Uuid
+  quantity Decimal @db.Decimal(18,3)
+  @@id([packId,productId])
+  @@map("pack_componente")
+}
+model Inventory {
+  siteId String @db.Uuid
+  productId String @db.Uuid
+  enabled Boolean @default(true)
+  minimum Decimal? @db.Decimal(18,3)
+  @@id([siteId,productId])
+  @@map("inventario")
+}
+model Lot {
+  id String @id @default(uuid()) @db.Uuid
+  siteId String @db.Uuid
+  productId String @db.Uuid
+  code String @db.VarChar(60)
+  initial Decimal @db.Decimal(18,3)
+  remaining Decimal @db.Decimal(18,3)
+  reserved Decimal @default(0) @db.Decimal(18,3)
+  blocked Decimal @default(0) @db.Decimal(18,3)
+  receivedAt DateTime @db.Timestamptz(6)
+  producedAt DateTime? @db.Timestamptz(6)
+  expiresAt DateTime? @db.Timestamptz(6)
+  version Int @default(1)
+  @@unique([siteId,productId,code])
+  @@index([siteId,productId,expiresAt,id])
+  @@map("lote")
+}
+model Reservation {
+  id String @id @default(uuid()) @db.Uuid
+  orderId String @db.Uuid
+  conditionsVersion Int
+  lineKey String
+  productId String @db.Uuid
+  lotId String @db.Uuid
+  quantity Decimal @db.Decimal(18,3)
+  status String @default("ACTIVA")
+  @@index([orderId,status])
+  @@index([lotId,status])
+  @@map("reserva")
+}
+model StockMovement {
+  id String @id @default(uuid()) @db.Uuid
+  operationId String @db.Uuid
+  siteId String @db.Uuid
+  productId String @db.Uuid
+  lotId String @db.Uuid
+  kind String
+  physical Decimal @db.Decimal(18,3)
+  reserved Decimal @default(0) @db.Decimal(18,3)
+  blocked Decimal @default(0) @db.Decimal(18,3)
+  reason String @db.VarChar(500)
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([siteId,productId,createdAt])
+  @@map("movimiento_inventario")
+}
+model Quote {
+  id String @id @default(uuid()) @db.Uuid
+  ownerKey String
+  purpose String
+  selection Json
+  snapshot Json
+  digest String @db.VarChar(64)
+  version Int @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([ownerKey])
+  @@map("cotizacion")
+}
+model Order {
+  id String @id @default(uuid()) @db.Uuid
+  code String @unique
+  clientId String @db.Uuid
+  siteId String @db.Uuid
+  origin String
+  mode String
+  delivery String
+  state String @default("CONFIRMADO")
+  operationalVersion Int @default(1)
+  conditionsVersion Int @default(1)
+  scheduledAt DateTime @db.Timestamptz(6)
+  total Decimal @db.Decimal(18,2)
+  reviewPending Boolean @default(true)
+  createdBy String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([siteId,state,scheduledAt])
+  @@index([clientId,createdAt])
+  @@map("pedido")
+}
+model OrderVersion {
+  orderId String @db.Uuid
+  version Int
+  snapshot Json
+  reason String
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@id([orderId,version])
+  @@map("pedido_version")
+}
+model OrderEvent {
+  id String @id @default(uuid()) @db.Uuid
+  orderId String @db.Uuid
+  previous String?
+  state String
+  reason String
+  actorId String @db.Uuid
+  operationId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([orderId,createdAt])
+  @@map("pedido_historial")
+}
+model ChangeRequest {
+  id String @id @default(uuid()) @db.Uuid
+  orderId String @db.Uuid
+  baseVersion Int
+  kind String
+  state String @default("PENDIENTE")
+  requested Json
+  proposal Json?
+  reason String
+  resolution String?
+  requiresConsent Boolean @default(true)
+  expiresAt DateTime? @db.Timestamptz(6)
+  actorId String @db.Uuid
+  resolvedBy String? @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([orderId,state])
+  @@map("solicitud")
+}
+model Incident {
+  id String @id @default(uuid()) @db.Uuid
+  orderId String? @db.Uuid
+  siteId String @db.Uuid
+  kind String
+  description String
+  state String @default("ABIERTA")
+  resolution String?
+  actorId String @db.Uuid
+  resolvedBy String? @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([orderId,state])
+  @@map("incidencia")
+}
+model FutureNeed {
+  id String @id @default(uuid()) @db.Uuid
+  orderId String @db.Uuid
+  conditionsVersion Int
+  siteId String @db.Uuid
+  productId String @db.Uuid
+  required Decimal @db.Decimal(18,3)
+  status String @default("VIGENTE")
+  date String @db.VarChar(10)
+  @@unique([orderId,conditionsVersion,productId])
+  @@index([siteId,date,status])
+  @@map("necesidad_futura")
+}
+model ProductionPlan {
+  id String @id @default(uuid()) @db.Uuid
+  siteId String @db.Uuid
+  date String @db.VarChar(10)
+  state String @default("EN_REVISION")
+  version Int @default(1)
+  original Json
+  approved Json?
+  reason String @default("")
+  approvedBy String? @db.Uuid
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([siteId,date,state])
+  @@map("plan_produccion")
+}
+model Production {
+  id String @id @default(uuid()) @db.Uuid
+  operationId String @unique @db.Uuid
+  siteId String @db.Uuid
+  productId String @db.Uuid
+  planId String @db.Uuid
+  futureNeedId String? @db.Uuid
+  kind String
+  total Decimal @db.Decimal(18,3)
+  good Decimal @db.Decimal(18,3)
+  rejected Decimal @db.Decimal(18,3)
+  remaining Decimal @db.Decimal(18,3)
+  lotId String? @db.Uuid
+  expiresAt DateTime @db.Timestamptz(6)
+  reason String
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([siteId,productId,createdAt])
+  @@index([futureNeedId])
+  @@map("produccion")
+}
+model FutureMovement {
+  id String @id @default(uuid()) @db.Uuid
+  operationId String @db.Uuid
+  productionId String @db.Uuid
+  futureNeedId String @db.Uuid
+  kind String
+  quantity Decimal @db.Decimal(18,3)
+  reason String
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([futureNeedId])
+  @@map("movimiento_futuro")
+}
+model Promotion {
+  id String @id @default(uuid()) @db.Uuid
+  code String @unique
+  name String
+  description String @default("")
+  reason String
+  type String
+  value Decimal @db.Decimal(18,4)
+  productIds String[] @db.Uuid
+  siteIds String[] @db.Uuid
+  lotIds String[] @db.Uuid
+  startsAt DateTime @db.Timestamptz(6)
+  endsAt DateTime @db.Timestamptz(6)
+  maximum Decimal? @db.Decimal(18,3)
+  minimum Decimal? @db.Decimal(18,3)
+  immediate Boolean @default(true)
+  future Boolean @default(false)
+  direct Boolean @default(true)
+  state String @default("BORRADOR")
+  belowCostReason String @default("")
+  actorId String @db.Uuid
+  version Int @default(1)
+  @@index([state,startsAt,endsAt])
+  @@map("promocion")
+}
+model PromotionUse {
+  id String @id @default(uuid()) @db.Uuid
+  promotionId String @db.Uuid
+  orderId String? @db.Uuid
+  saleId String? @db.Uuid
+  productId String @db.Uuid
+  quantity Decimal @db.Decimal(18,3)
+  state String
+  lotAllocation Json
+  @@index([promotionId,state])
+  @@index([orderId])
+  @@map("uso_promocion")
+}
+model Sale {
+  id String @id @default(uuid()) @db.Uuid
+  operationId String @unique @db.Uuid
+  code String @unique
+  siteId String @db.Uuid
+  clientId String? @db.Uuid
+  orderId String? @unique @db.Uuid
+  origin String
+  state String @default("CONFIRMADA")
+  snapshot Json
+  total Decimal @db.Decimal(18,2)
+  discount Decimal @db.Decimal(18,2)
+  shipping Decimal @db.Decimal(18,2)
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([siteId,createdAt])
+  @@map("venta")
+}
+model Payment {
+  id String @id @default(uuid()) @db.Uuid
+  saleId String @unique @db.Uuid
+  method String
+  amount Decimal @db.Decimal(18,2)
+  received Decimal? @db.Decimal(18,2)
+  change Decimal? @db.Decimal(18,2)
+  reference String?
+  verifiedBy String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@map("pago")
+}
+model Annulment {
+  id String @id @default(uuid()) @db.Uuid
+  saleId String @unique @db.Uuid
+  operationId String @unique @db.Uuid
+  reason String
+  amount Decimal @db.Decimal(18,2)
+  refundState String
+  refundReference String?
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@map("anulacion")
+}
+model ReturnItem {
+  id String @id @default(uuid()) @db.Uuid
+  annulmentId String @db.Uuid
+  productId String @db.Uuid
+  lotId String? @db.Uuid
+  quantity Decimal @db.Decimal(18,3)
+  fit Decimal @db.Decimal(18,3)
+  restocked Decimal @db.Decimal(18,3)
+  reason String
+  @@map("devolucion")
+}
+model Receipt {
+  id String @id @default(uuid()) @db.Uuid
+  saleId String @unique @db.Uuid
+  number String @unique
+  type String
+  document String @db.VarChar(11)
+  state String @default("EMITIDO")
+  informative Boolean @default(true)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@map("comprobante")
+}
+model FileAsset {
+  id String @id @default(uuid()) @db.Uuid
+  objectKey String @unique
+  mime String
+  size Int
+  purpose String
+  state String @default("PENDIENTE")
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@map("archivo")
+}
+model Operation {
+  id String @id @default(uuid()) @db.Uuid
+  actorId String @db.Uuid
+  key String @db.Uuid
+  kind String
+  hash String @db.VarChar(64)
+  state String @default("EN_PROCESO")
+  result Json?
+  httpStatus Int?
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@unique([actorId,key])
+  @@map("operacion")
+}
+model AuditLog {
+  id String @id @default(uuid()) @db.Uuid
+  actorId String @db.Uuid
+  siteId String? @db.Uuid
+  operationId String? @db.Uuid
+  entity String
+  entityId String
+  action String
+  reason String
+  changes Json
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([entity,entityId,createdAt])
+  @@map("auditoria")
+}
+model ModelConfig {
+  siteId String @id @db.Uuid
+  sampleDays Int @default(56)
+  minimumSample Int @default(4)
+  fallbackQuantity Decimal @default(20) @db.Decimal(18,3)
+  recoverable Decimal @default(0) @db.Decimal(18,4)
+  version Int @default(1)
+  @@map("modelo_configuracion")
+}
+model DemandObservation {
+  id String @id @default(uuid()) @db.Uuid
+  siteId String @db.Uuid
+  productId String @db.Uuid
+  date String @db.VarChar(10)
+  observed Decimal @db.Decimal(18,3)
+  unmet Decimal? @db.Decimal(18,3)
+  stockout Boolean @default(false)
+  promotion Boolean @default(false)
+  synthetic Boolean @default(false)
+  source String
+  version Int @default(1)
+  @@unique([siteId,productId,date])
+  @@map("demanda_observada")
+}
+model Recommendation {
+  id String @id @default(uuid()) @db.Uuid
+  siteId String @db.Uuid
+  date String @db.VarChar(10)
+  methodVersion String
+  inputs Json
+  result Json
+  actorId String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  @@index([siteId,date])
+  @@map("recomendacion")
+}

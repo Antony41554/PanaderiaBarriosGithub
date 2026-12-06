@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06T22:04:45.685Z",
+  "environment": "AVD Android API 37; APK debug y backend localhost mediante adb reverse",
+  "checks": [
+    {
+      "label": "pe.barrios.operaciones: instrumentación real",
+      "passed": true,
+      "tests": 3,
+      "expected": 3
+    },
+    {
+      "label": "pe.barrios.operaciones: pantalla inicial visible sin ANR de System UI",
+      "passed": true
+    },
+    {
+      "label": "pe.barrios.panaderia: instrumentación real",
+      "passed": true,
+      "tests": 1,
+      "expected": 1
+    },
+    {
+      "label": "ADB_SHELL_FAILED:NO_SAFE_DETAIL",
+      "passed": false
+    }
+  ],
+  "apks": [
+    {
+      "package": "pe.barrios.operaciones",
+      "sha256": "382d910b672dbe429df6a65809431f4e25c0ccb321d78aa46404486ec2b90f47",
+      "bytes": 15904033
+    },
+    {
+      "package": "pe.barrios.panaderia",
+      "sha256": "7c2154d9b017e90acd8412d6424d16b5a9bc100eec4f88d03e2b9f5bad2a3474",
+      "bytes": 6946357
+    }
+  ],
+  "visualRecovery": {
+    "date": "2026-12-06T22:08:17.869978+00:00",
+    "method": "screencap ADB y revisión visual de ambas capturas actuales, después de fallo de uiautomator en Capacitor",
+    "passed": true,
+    "screens": [
+      "pe.barrios.operaciones.png",
+      "pe.barrios.panaderia.png"
+    ],
+    "limits": "Solo pantallas iniciales, sin dispositivo físico/Google/impresora; se conserva fallo automatizado del laboratorio"
+  },
+  "summary": "Las cuatro pruebas instrumentadas pasaron; captura automatizada Capacitor falló, revisión visual posterior de ambos APK correcta"
+}

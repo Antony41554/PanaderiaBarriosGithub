@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06T21:52:09.613Z",
+  "scope": "Lecturas UI reales administrador/Trabajo/Centro; no certifica mutaciones de cada editor",
+  "checks": [
+    {
+      "label": "Trabajo pedidos: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo inventario: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo clientes: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo ventas: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo produccion: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo productos: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo usuarios: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo sedes: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo promociones: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Trabajo reportes: lectura autorizada sin error ni desborde",
+      "passed": true
+    },
+    {
+      "label": "Sin errores JavaScript ni respuestas privadas fallidas",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "failedReads": []
+}

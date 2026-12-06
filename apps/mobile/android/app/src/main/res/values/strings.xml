@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Panadería Barrios</string>
+    <string name="title_activity_main">Panadería Barrios</string>
+    <string name="package_name">pe.barrios.panaderia</string>
+    <string name="custom_url_scheme">pe.barrios.panaderia</string>
+</resources>

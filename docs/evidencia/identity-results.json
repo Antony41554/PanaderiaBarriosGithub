@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06T21:47:03.466Z",
+  "environment": "Neon dev-application · identidades ficticias",
+  "providerVerification": "TEST_DOUBLE: no acredita un inicio de sesión Google real",
+  "scope": "Desafíos, autorizaciones, registro, vinculación, recuperación, revocación y permisos con HTTP y persistencia reales",
+  "checks": [
+    {
+      "label": "Guardia de entorno ficticio aislado",
+      "passed": true
+    },
+    {
+      "label": "Nonce incorrecto no crea una autorización de identidad",
+      "passed": true
+    },
+    {
+      "label": "Correo no verificado por el proveedor no autoriza el registro",
+      "passed": true
+    },
+    {
+      "label": "Desafío válido produce autorización nativa opaca (verificador externo doblado)",
+      "passed": true
+    },
+    {
+      "label": "Desafío Google consumido no se reutiliza",
+      "passed": true
+    },
+    {
+      "label": "Contacto comercial coincidente exige vinculación explícita",
+      "passed": true
+    },
+    {
+      "label": "Registro vincula el contacto verificado y conserva su dirección e historial",
+      "passed": true
+    },
+    {
+      "label": "Autorización de registro consumida no crea otra cuenta",
+      "passed": true
+    },
+    {
+      "label": "Una autorización REGISTER no sirve para RECOVER",
+      "passed": true
+    },
+    {
+      "label": "Recuperar contraseña revoca todas las sesiones anteriores",
+      "passed": true
+    },
+    {
+      "label": "La contraseña anterior deja de autenticar",
+      "passed": true
+    },
+    {
+      "label": "Autorización de recuperación de un solo uso",
+      "passed": true
+    },
+    {
+      "label": "Vincular Google exige la contraseña actual además de la identidad externa",
+      "passed": true
+    },
+    {
+      "label": "Una identidad externa ya vinculada no se apropia otra cuenta",
+      "passed": true
+    },
+    {
+      "label": "Cambio de rol/permisos invalida la sesión y contextos anteriores",
+      "passed": true
+    },
+    {
+      "label": "Empleado accede a la operación explícitamente concedida",
+      "passed": true
+    },
+    {
+      "label": "Permiso de inventario no concede acceso al catálogo interno",
+      "passed": true
+    },
+    {
+      "label": "No se degrada ni desactiva al último administrador activo",
+      "passed": true
+    },
+    {
+      "label": "Desafío vencido se rechaza antes de verificar credenciales",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-06T21:29:24.015Z",
+  "environment": "Neon dev-application · empresa de ejemplo",
+  "scope": "API HTTP real + PostgreSQL; sin simulación de persistencia ni verificación Google real",
+  "durationMs": 261546,
+  "checks": [
+    {
+      "label": "Entorno limitado a empresa de ejemplo",
+      "passed": true
+    },
+    {
+      "label": "Identidad propia nativa autenticada sin exponer token",
+      "passed": true
+    },
+    {
+      "label": "Contexto autorizado creado",
+      "passed": true
+    },
+    {
+      "label": "Identidad propia nativa autenticada sin exponer token",
+      "passed": true
+    },
+    {
+      "label": "Contexto autorizado creado",
+      "passed": true
+    },
+    {
+      "label": "Identidad propia nativa autenticada sin exponer token",
+      "passed": true
+    },
+    {
+      "label": "Contexto autorizado creado",
+      "passed": true
+    },
+    {
+      "label": "Catálogo persistente con productos y packs",
+      "passed": true
+    },
+    {
+      "label": "Catálogo público no expone costos",
+      "passed": true
+    },
+    {
+      "label": "Producto de prueba creado por API autorizada",
+      "passed": true
+    },
+    {
+      "label": "Entrada trazable genera lote comercial",
+      "passed": true
+    },
+    {
+      "label": "Cotizar no reserva existencias",
+      "passed": true
+    },
+    {
+      "label": "Cotización cliente no expone costos",
+      "passed": true
+    },
+    {
+      "label": "Concurrencia: una sola confirmación sobre stock insuficiente compartido",
+      "passed": true
+    },
+    {
+      "label": "Reintento de confirmación recupera el mismo pedido",
+      "passed": true
+    },
+    {
+      "label": "Misma clave con intención distinta se rechaza",
+      "passed": true
+    },
+    {
+      "label": "Reservar no descuenta físico ni duplica saldos",
+      "passed": true
+    },
+    {
+      "label": "Propiedad: cliente ajeno no consulta pedido",
+      "passed": true
+    },
+    {
+      "label": "Experiencia cliente no ejecuta preparación",
+      "passed": true
+    },
+    {
+      "label": "Confirmación automática seguida de preparación autorizada",
+      "passed": true
+    },
+    {
+      "label": "Versión obsoleta no cambia estado",
+      "passed": true
+    },
+    {
+      "label": "Listo requiere reservas aptas",
+      "passed": true
+    },
+    {
+      "label": "Cobro insuficiente rechaza venta",
+      "passed": true
+    },
+    {
+      "label": "Pago rechazado revierte todos los efectos comerciales",
+      "passed": true
+    },
+    {
+      "label": "Entrega y cobro generan venta exacta",
+      "passed": true
+    },
+    {
+      "label": "Reintento de cobro no duplica venta ni pago",
+      "passed": true
+    },
+    {
+      "label": "Venta consume físico y reserva y entrega conjuntamente",
+      "passed": true
+    },
+    {
+      "label": "Importe efectivo y vuelto exactos",
+      "passed": true
+    },
+    {
+      "label": "PDF informativo real accesible por titular",
+      "passed": true
+    },
+    {
+      "label": "PDF ajeno protegido",
+      "passed": true
+    },
+    {
+      "label": "Futuro acepta cantidad superior al stock comercial",
+      "passed": true
+    },
+    {
+      "label": "Futuro confirmado automáticamente",
+      "passed": true
+    },
+    {
+      "label": "Futuro genera necesidad dedicada sin reserva comercial",
+      "passed": true
+    },
+    {
+      "label": "Futuro inicia preparación sin simular producción",
+      "passed": true
+    },
+    {
+      "label": "Futuro incompleto no puede marcarse listo",
+      "passed": true
+    },
+    {
+      "label": "Cancelación futura conserva historial y retira necesidad pendiente",
+      "passed": true
+    },
+    {
+      "label": "Anulación financiera limitada al importe pagado",
+      "passed": true
+    },
+    {
+      "label": "Anular no reincorpora inventario automáticamente",
+      "passed": true
+    },
+    {
+      "label": "Segundo futuro genera asignación para probar producción completa",
+      "passed": true
+    },
+    {
+      "label": "Recomendación persistida no aprueba ni incrementa stock (HTTP 201 EN_REVISION)",
+      "passed": true
+    },
+    {
+      "label": "Administrador aprueba cantidades separadas y versionadas",
+      "passed": true
+    },
+    {
+      "label": "Producción comercial registra total = apto + rechazado",
+      "passed": true
+    },
+    {
+      "label": "Reintento de producción no duplica ingreso",
+      "passed": true
+    },
+    {
+      "label": "Solo la producción comercial apta aumenta físico",
+      "passed": true
+    },
+    {
+      "label": "Producción futura conserva asignación exclusiva sin lote comercial",
+      "passed": true
+    },
+    {
+      "label": "Producción futura no incrementa inventario comercial",
+      "passed": true
+    },
+    {
+      "label": "Revisión operativa futura",
+      "passed": true
+    },
+    {
+      "label": "Futuro completo permite marcar listo",
+      "passed": true
+    },
+    {
+      "label": "Futuro entregado con pago externo manualmente verificado",
+      "passed": true
+    },
+    {
+      "label": "La venta futura consume dedicado, no stock comercial",
+      "passed": true
+    },
+    {
+      "label": "Plan completado conserva ejecución comercial y futura",
+      "passed": true
+    },
+    {
+      "label": "Reporte comercial procede de ventas y anulaciones reales",
+      "passed": true
+    },
+    {
+      "label": "Imagen guardada realmente en bucket privado de desarrollo",
+      "passed": true
+    },
+    {
+      "label": "Lectura privada de imagen con autorización",
+      "passed": true
+    },
+    {
+      "label": "Una imagen todavía no asociada a producto activo no se publica",
+      "passed": true
+    },
+    {
+      "label": "Carga rechaza contenido incompatible con el MIME declarado",
+      "passed": true
+    },
+    {
+      "label": "Sin sesión no se exponen datos privados",
+      "passed": true
+    }
+  ],
+  "technical": []
+}

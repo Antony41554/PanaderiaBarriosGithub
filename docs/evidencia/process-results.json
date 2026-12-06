@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-06T21:46:17.061Z",
+  "environment": "Neon dev-application · datos ficticios",
+  "scope": "HTTP real y PostgreSQL; fixtures explícitos de conciliación/capacidad insertados solo en el entorno aislado",
+  "durationMs": 425246,
+  "checks": [
+    {
+      "label": "Guardia de empresa ficticia",
+      "passed": true
+    },
+    {
+      "label": "RN-06/12: packs y sueltos comparten validación agregada por fila",
+      "passed": true
+    },
+    {
+      "label": "Carrito y fallo de componentes nunca reservan",
+      "passed": true
+    },
+    {
+      "label": "RN-06: pack anidado rechazado en servidor",
+      "passed": true
+    },
+    {
+      "label": "RN-13: dirección ajena no se modifica",
+      "passed": true
+    },
+    {
+      "label": "RN-09/10: INMEDIATO/RECOJO confirmado automáticamente",
+      "passed": true
+    },
+    {
+      "label": "RN-09/10: INMEDIATO/DELIVERY confirmado automáticamente",
+      "passed": true
+    },
+    {
+      "label": "RN-09/10: FUTURO/RECOJO confirmado automáticamente",
+      "passed": true
+    },
+    {
+      "label": "RN-09/10: FUTURO/DELIVERY confirmado automáticamente",
+      "passed": true
+    },
+    {
+      "label": "RN-13/15: editar dirección no cambia instantánea del pedido",
+      "passed": true
+    },
+    {
+      "label": "RN-11: delivery utiliza Listo para enviar",
+      "passed": true
+    },
+    {
+      "label": "Delivery no se entrega/cobra antes de despacho",
+      "passed": true
+    },
+    {
+      "label": "RN-18/20: delivery despachado se cobra y entrega atómicamente",
+      "passed": true
+    },
+    {
+      "label": "Comprobantes propios incluyen el cobro del delivery",
+      "passed": true
+    },
+    {
+      "label": "Proponer no libera reservas ni cambia condiciones sin conformidad",
+      "passed": true
+    },
+    {
+      "label": "Conformidad de propuesta exige propiedad",
+      "passed": true
+    },
+    {
+      "label": "Cambio aceptado conserva versión original, origen y aplica nueva instantánea/reservas",
+      "passed": true
+    },
+    {
+      "label": "Incidencia abierta impide marcar listo",
+      "passed": true
+    },
+    {
+      "label": "RN-21: solo cantidad físicamente apta vuelve al lote original",
+      "passed": true
+    },
+    {
+      "label": "Anulación no finge devolución de dinero",
+      "passed": true
+    },
+    {
+      "label": "Devolución verificada actualiza pago y no reabre pedido entregado",
+      "passed": true
+    },
+    {
+      "label": "PROM-4: solapamiento activo rechazado",
+      "passed": true
+    },
+    {
+      "label": "PROM-1/5: descuento exacto reserva cupo de lote apto",
+      "passed": true
+    },
+    {
+      "label": "Cupo reservado no se asigna a otro pedido",
+      "passed": true
+    },
+    {
+      "label": "Cancelación libera cupo aún vigente y apto",
+      "passed": true
+    },
+    {
+      "label": "PROM-3: cupo definitivamente consumido finaliza la campaña",
+      "passed": true
+    },
+    {
+      "label": "Empleado no administra campañas",
+      "passed": true
+    },
+    {
+      "label": "RN-15/PROM-6: cambio de precio requiere nuevo consentimiento",
+      "passed": true
+    },
+    {
+      "label": "El cambio de precio tampoco filtra costos privados",
+      "passed": true
+    },
+    {
+      "label": "MOD-05: nueva aceptación explícita confirma el total recalculado",
+      "passed": true
+    },
+    {
+      "label": "Empleado no obtiene contexto de otra sede",
+      "passed": true
+    },
+    {
+      "label": "Empleado no consulta reportes comerciales administrativos",
+      "passed": true
+    },
+    {
+      "label": "Registro no suplanta verificación Google por correo escrito",
+      "passed": true
+    },
+    {
+      "label": "Sesión web usa cookie HttpOnly sin bearer en JSON",
+      "passed": true
+    },
+    {
+      "label": "Origen ajeno y falta de CSRF no autorizan mutación de cookie",
+      "passed": true
+    },
+    {
+      "label": "SIS-05: conciliación comprueba ausencia de commit bajo bloqueo",
+      "passed": true
+    },
+    {
+      "label": "Conciliación deja auditoría y no ejecuta negocio",
+      "passed": true
+    },
+    {
+      "label": "SIS-05: clave sin intención se cierra sin efectos y conserva trazabilidad",
+      "passed": true
+    },
+    {
+      "label": "Una solicitud tardía no ejecuta una clave ya conciliada como ausente",
+      "passed": true
+    },
+    {
+      "label": "Demanda incorpora ventas comerciales una sola vez y excluye la venta anulada",
+      "passed": true
+    },
+    {
+      "label": "Observación manual preserva ceros, faltantes, censura y procedencia ficticia",
+      "passed": true
+    },
+    {
+      "label": "Edición obsoleta de observaciones no sobrescribe una revisión concurrente (409/VERSION_CONFLICT)",
+      "passed": true
+    },
+    {
+      "label": "Capacidad futura incorpora producción comercial ya aprobada",
+      "passed": true
+    },
+    {
+      "label": "Producción totalmente rechazada no inventa lote comercial",
+      "passed": true
+    },
+    {
+      "label": "Plan completado no libera tiempo ya ejecutado ni rechazado",
+      "passed": true
+    },
+    {
+      "label": "Fixtures cerrados por operaciones trazables; historial conservado",
+      "passed": true
+    }
+  ],
+  "technical": []
+}

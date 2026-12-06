@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-06T21:21:13.662Z",
+  "scope": "Solo productos/campañas TST-* en empresa ficticia; cancelación/desactivación por API, sin borrar históricos",
+  "orders": 14,
+  "plans": 0,
+  "campaigns": 2,
+  "products": 17,
+  "passed": true
+}

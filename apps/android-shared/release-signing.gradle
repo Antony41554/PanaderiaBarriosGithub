@@ -1,0 +1,25 @@
+// Signing credentials belong to an ignored local file or the deployment environment.
+def signingPath = System.getenv('PB_SIGNING_PROPERTIES')
+def signingValues = new Properties()
+if (signingPath && file(signingPath).isFile()) {
+    file(signingPath).withInputStream { signingValues.load(it) }
+    android.signingConfigs.create('barriosRelease') {
+        storeFile file(signingValues.getProperty('storeFile'))
+        storePassword signingValues.getProperty('storePassword')
+        keyAlias signingValues.getProperty('keyAlias')
+        keyPassword signingValues.getProperty('keyPassword')
+    }
+    android.buildTypes.release.signingConfig = android.signingConfigs.barriosRelease
+}
+gradle.taskGraph.whenReady { graph ->
+    if (graph.allTasks.any { it.project == project && it.name.contains('Release') }) {
+        def value = project.findProperty('PB_API_URL') ?: ''
+        def origin = new URI(value.toString())
+        if (origin.scheme != 'https' || !origin.host || origin.host in ['localhost', '127.0.0.1', '10.0.2.2'] || origin.host.endsWith('.invalid') || origin.userInfo || origin.query || origin.fragment || !(origin.path in ['', '/'])) {
+            throw new GradleException('Release requiere -PPB_API_URL con el origen HTTPS público real, sin credenciales ni ruta.')
+        }
+        if (!signingPath || !android.signingConfigs.findByName('barriosRelease') || !android.signingConfigs.barriosRelease.storeFile.isFile()) {
+            throw new GradleException('Release requiere PB_SIGNING_PROPERTIES y un almacén de firma privado del titular.')
+        }
+    }
+}

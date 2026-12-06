@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-06T21:55:07.859Z",
+  "scope": "API catálogo activa, 12 productos por respuesta; incluye localhost a Nest y consultas reales Neon dev-application. No mide clic/interfaz utilizable ni confirmación; no es aprobación CAL-02.",
+  "environment": {
+    "node": "v24.18.0",
+    "os": "10.0.26200",
+    "cpu": "Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz",
+    "logicalCpus": 4,
+    "memoryBytes": 8538861568,
+    "network": "Conexión del equipo a Neon; sin throttling ni control de latencia externa",
+    "cold": "No ejecutado; requiere condición documentada y despliegue público independiente"
+  },
+  "conditions": [
+    {
+      "concurrency": 1,
+      "n": 30,
+      "p50": 1630.66,
+      "p95": 4151.35,
+      "max": 6773.21,
+      "failedRequests": 0,
+      "atOrOver3000ms": 2,
+      "samples": [
+        {
+          "ms": 1679.01,
+          "status": 200,
+          "bytes": 7655
+        },
+        {
+          "ms": 4151.35,
+          "status": 200,
+          "bytes": 7655
+        },
+        {
+          "ms": 1416.76,
+          "status": 200,
+          "bytes": 7655
+        },
+        {
+          "ms": 1719.86,
+          "status": 200,
+          "bytes": 7655
+        },
+        {
+          "ms": 1630.66,
+          "status": 200,
+          "bytes": 7655
+        },
+        {
+          "ms": 1023.38,
+          "status": 200,
+          "bytes": 7655
+        },
+        {
+          "ms": 1825.91,
+          "status": 200,
+          "bytes": 7655
+        },
+        {
+          "ms": 1443.89,
+          "status": 200,
+          "bytes": 7654
+        },
+        {
+          "ms": 2521.35,
+          "status": 200,
+          "bytes": 7654
+        },
+        {
+          "ms": 1215.48,
+          "status": 200,
+          "bytes": 7654
+        },
+        {
+          "ms": 1639.88,
+          "status": 200,
+          "bytes": 7653
+        },
+        {
+          "ms": 1421.37,
+          "status": 200,
+          "bytes": 7653
+        },
+        {
+          "ms": 1659.32,
+          "status": 200,
+          "bytes": 7653
+        },
+        {
+          "ms": 1680.46,
+          "status": 200,
+          "bytes": 7653
+        },
+        {
+          "ms": 6773.21,
+          "status": 200,
+          "bytes": 7653
+        },
+        {
+          "ms": 1360.06,
+          "status": 200,
+          "bytes": 7653
+        },
+        {
+          "ms": 2378.42,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 1140.16,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 1567.47,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 1543.05,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 2502.5,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 1862.55,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 1518.76,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 2262.75,
+          "status": 200,
+          "bytes": 7652
+        },
+        {
+          "ms": 1537.22,
+          "status": 200,
+          "bytes": 7651
+        },
+        {
+          "ms": 980.37,
+          "status": 200,
+          "bytes": 7651
+        },
+        {
+          "ms": 1810.63,
+          "status": 200,
+          "bytes": 7651
+        },
+        {
+          "ms": 1438.89,
+          "status": 200,
+          "bytes": 7650
+        },
+        {
+          "ms": 2289.92,
+          "status": 200,
+          "bytes": 7650
+        },
+        {
+          "ms": 1109.28,
+          "status": 200,
+          "bytes": 7650
+        }
+      ]
+    },
+    {
+      "concurrency": 5,
+      "n": 30,
+      "p50": 2544.25,
+      "p95": 4532.74,
+      "max": 4930.35,
+      "failedRequests": 0,
+      "atOrOver3000ms": 11,
+      "samples": [
+        {
+          "ms": 3202.1,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2242.58,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2544.25,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 4930.35,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2738.85,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2403.4,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 1661.74,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 3024.13,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 1796.97,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2480.97,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 1605.5,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 3115.46,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2417.28,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 1918.51,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 3696.1,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 3260.83,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 1949.49,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2417.33,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 1983.03,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2979.06,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2876.99,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 3738.03,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2557.91,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 3251.14,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2288.28,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 3405.49,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2472.43,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 2500.99,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 4410.42,
+          "status": 200,
+          "bytes": 7649
+        },
+        {
+          "ms": 4532.74,
+          "status": 200,
+          "bytes": 7649
+        }
+      ]
+    }
+  ]
+}

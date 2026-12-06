@@ -1,0 +1,5 @@
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories {google();mavenCentral()} }
+rootProject.name='BarriosOperaciones'
+include ':app', ':barrios-shared'
+project(':barrios-shared').projectDir=new File('../android-shared')

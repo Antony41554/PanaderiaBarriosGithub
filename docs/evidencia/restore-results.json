@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-06T20:49:57.260Z",
+  "environment": "Esquema temporal nuevo en Neon dev-application; objetos con prefijo temporal",
+  "format": "barrios-logical/1",
+  "snapshotAt": "2026-12-06T20:43:58.256Z",
+  "tables": 43,
+  "rows": 2965,
+  "objects": 1,
+  "checks": [
+    {
+      "label": "Formato de respaldo identificado",
+      "passed": true
+    },
+    {
+      "label": "Cifrado autenticado y descifrado correcto",
+      "passed": true
+    },
+    {
+      "label": "Corrupción del archivo detectada por autenticación GCM",
+      "passed": true
+    },
+    {
+      "label": "Migración íntegra 202612060001_initial",
+      "passed": true
+    },
+    {
+      "label": "Migración íntegra 202612060002_client_cart",
+      "passed": true
+    },
+    {
+      "label": "Migración íntegra 202612060003_production_rejection",
+      "passed": true
+    },
+    {
+      "label": "Migración íntegra 202612060004_demand_version",
+      "passed": true
+    },
+    {
+      "label": "Migraciones crean el modelo completo desde esquema vacío",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: categoria",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: categoria",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: cotizacion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: cotizacion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: empresa",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: empresa",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: geografia",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: geografia",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: intento_acceso",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: intento_acceso",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: sede",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: sede",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: modelo_configuracion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: modelo_configuracion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: usuario",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: usuario",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: archivo",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: archivo",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: autorizacion_identidad",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: autorizacion_identidad",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: carrito",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: carrito",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: cliente",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: cliente",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: desafio_google",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: desafio_google",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: direccion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: direccion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: operacion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: operacion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: auditoria",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: auditoria",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: pedido",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: pedido",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: incidencia",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: incidencia",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: pedido_historial",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: pedido_historial",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: pedido_version",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: pedido_version",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: plan_produccion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: plan_produccion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: producto",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: producto",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: demanda_observada",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: demanda_observada",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: inventario",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: inventario",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: lote",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: lote",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: movimiento_inventario",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: movimiento_inventario",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: necesidad_futura",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: necesidad_futura",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: pack_componente",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: pack_componente",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: produccion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: produccion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: movimiento_futuro",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: movimiento_futuro",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: promocion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: promocion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: recomendacion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: recomendacion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: reserva",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: reserva",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: sesion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: sesion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: contexto_sesion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: contexto_sesion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: solicitud",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: solicitud",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: venta",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: venta",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: anulacion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: anulacion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: comprobante",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: comprobante",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: devolucion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: devolucion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: pago",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: pago",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: uso_promocion",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: uso_promocion",
+      "passed": true
+    },
+    {
+      "label": "Integridad del respaldo: zona_envio",
+      "passed": true
+    },
+    {
+      "label": "Restauración exacta y restricciones vigentes: zona_envio",
+      "passed": true
+    },
+    {
+      "label": "Integridad de imagen respaldada",
+      "passed": true
+    },
+    {
+      "label": "Imagen restaurada y releída del almacenamiento privado",
+      "passed": true
+    }
+  ]
+}

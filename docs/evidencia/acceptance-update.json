@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06T22:28:30.703640+00:00",
+  "kind": "Review of existing measurements and user confirmation; not a new execution",
+  "decision": "DEC-18",
+  "maximumWaitMs": 10000,
+  "catalog": [
+    {
+      "concurrency": 1,
+      "n": 30,
+      "maxMs": 3709.59,
+      "overLimit": 0,
+      "sourceDate": "2026-12-06T22:09:05.162Z"
+    },
+    {
+      "concurrency": 5,
+      "n": 30,
+      "maxMs": 4777.36,
+      "overLimit": 0,
+      "sourceDate": "2026-12-06T22:09:05.162Z"
+    }
+  ],
+  "confirmation": [
+    {
+      "ms": 6134,
+      "withinLimit": true,
+      "sourceDate": "2026-12-06T22:10:05.546Z"
+    }
+  ],
+  "google": {
+    "decision": "DEC-19",
+    "source": "User reports registration and Google sign-in ready after requested manual step",
+    "agentExecuted": false,
+    "androidAndPublicOriginVerified": false
+  },
+  "remaining": "CAL-02 complete UI/cold/public protocol; Google recovery/Android/public; signed release and actual deployment"
+}

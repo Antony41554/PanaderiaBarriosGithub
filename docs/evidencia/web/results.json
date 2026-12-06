@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-06T22:10:05.546Z",
+  "environment": "Edge local con PostgreSQL dev-application; fixtures",
+  "checks": [
+    {
+      "label": "Catálogo sin desborde a 320 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 360 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 390 px",
+      "passed": true
+    },
+    {
+      "label": "Accesibilidad automatizada catálogo 390",
+      "passed": true,
+      "violations": []
+    },
+    {
+      "label": "Catálogo sin desborde a 768 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 1024 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 1366 px",
+      "passed": true
+    },
+    {
+      "label": "Accesibilidad automatizada catálogo 1366",
+      "passed": true,
+      "violations": []
+    },
+    {
+      "label": "Catálogo sin desborde a 1440 px",
+      "passed": true
+    },
+    {
+      "label": "Añadir deriva tarjeta verde del carrito",
+      "passed": true
+    },
+    {
+      "label": "Añadir no abre modal de éxito",
+      "passed": true
+    },
+    {
+      "label": "ESC-35 aviso desaparece después de 4500 ms",
+      "passed": true
+    },
+    {
+      "label": "ESC-36 añadir más conserva verde y acumula",
+      "passed": true
+    },
+    {
+      "label": "ESC-37 intento inválido conserva selección y no muestra éxito",
+      "passed": true
+    },
+    {
+      "label": "ESC-42 cancelar modalidad conserva carrito sin éxito",
+      "passed": true
+    },
+    {
+      "label": "ESC-41 acepta modalidad y revalida antes de reemplazar",
+      "passed": true
+    },
+    {
+      "label": "ESC-38 disminuir deja tarjeta verde",
+      "passed": true
+    },
+    {
+      "label": "ESC-43 detalle conserva pertenencia desde catálogo",
+      "passed": true
+    },
+    {
+      "label": "ESC-39 eliminar retira pertenencia",
+      "passed": true
+    },
+    {
+      "label": "ESC-39 tarjeta restaura estilo original",
+      "passed": true
+    },
+    {
+      "label": "ESC-40 vaciar con confirmación limpia selección",
+      "passed": true
+    },
+    {
+      "label": "ESC-44 redimensionar conserva resaltado y contador",
+      "passed": true
+    },
+    {
+      "label": "Recorrido web real carrito, identidad, cotización y pedido confirmado",
+      "passed": true
+    },
+    {
+      "label": "ESC-45 confirmación durable limpia carrito visible",
+      "passed": true
+    },
+    {
+      "label": "MOD-13 cancelar salida conserva borrador",
+      "passed": true
+    },
+    {
+      "label": "MOD-13 descartar permite navegación sin guardar perfil",
+      "passed": true
+    },
+    {
+      "label": "Cerrar sesión limpia contexto privado",
+      "passed": true
+    },
+    {
+      "label": "Sin errores JavaScript de página",
+      "passed": true
+    }
+  ],
+  "timings": {
+    "confirmation": [
+      {
+        "ms": 6134,
+        "scope": "clic hasta Confirmado visible; una muestra, servidor activo",
+        "atOrOver5000ms": true
+      }
+    ]
+  },
+  "errors": []
+}

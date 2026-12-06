@@ -1,0 +1,5 @@
+include ':app'
+include ':barrios-shared'
+project(':barrios-shared').projectDir = new File('../../android-shared')
+
+apply from: 'capacitor.settings.gradle'

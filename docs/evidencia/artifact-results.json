@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-06T22:28:58.216593+00:00",
+  "scope": "Comparaci\u00f3n de valores locales privados y patrones en web/APK debug descomprimidos; no sustituye auditor\u00eda de penetraci\u00f3n ni an\u00e1lisis exhaustivo de historial/logs",
+  "checks": [
+    {
+      "artifact": "apps/web/dist/index.html",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/admin-pages-ggwMZgVU.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/charts-DE5GWGei.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/index-DXNCzb4H.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/index-MMSE78Pk.css",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/operations-pages-BLlX5zU_.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/production-pages-Hl9qwiT1.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/reports-page-CZ8p3pTz.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/time-D_-KhlNs.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/web/dist/assets/work-DQQYy5jZ.js",
+      "passed": true
+    },
+    {
+      "artifact": "apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk",
+      "passed": true,
+      "sha256": "7c2154d9b017e90acd8412d6424d16b5a9bc100eec4f88d03e2b9f5bad2a3474",
+      "bytes": 6946357
+    },
+    {
+      "artifact": "apps/android-native/app/build/outputs/apk/debug/app-debug.apk",
+      "passed": true,
+      "sha256": "382d910b672dbe429df6a65809431f4e25c0ccb321d78aa46404486ec2b90f47",
+      "bytes": 15904033
+    }
+  ],
+  "passed": true
+}
