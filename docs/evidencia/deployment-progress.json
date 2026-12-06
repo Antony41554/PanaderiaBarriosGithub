@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06T22:42:31.292195+00:00",
+  "github": {
+    "url": "https://github.com/Antony41554/PanaderiaBarriosGithub",
+    "initialPublishedCommit": "de9ba01c786bcdcc24a52bf2922b033669464f88",
+    "firstCI": {
+      "run": 47710624506,
+      "conclusion": "success",
+      "scope": "Build web/API, unit tests and base Playwright; no external integration fixtures"
+    }
+  },
+  "render": {
+    "id": "srv-dcal8pou01pc73dj2f7g",
+    "origin": "https://panaderiabarrios.onrender.com",
+    "plan": "Free",
+    "region": "Virginia",
+    "repositoryAndCommandsObserved": true,
+    "publicEnvSaved": [
+      "NODE_ENV",
+      "NODE_VERSION",
+      "TZ",
+      "PB_ENV_FILE"
+    ],
+    "privateConfigPreparedAndValidated": true,
+    "privateConfigUploadVerified": false,
+    "manualDeployTriggeredByAgent": false,
+    "publicOperationVerified": false
+  },
+  "blocker": "Brave extension requires local-file URL access for automated upload; manual upload prepared without revealing values",
+  "reviewRejection": "Opening View secret file was rejected because it could reveal sensitive contents; cancelled and used direct file-upload alternative with explicit user transfer authorization",
+  "remaining": "Owner uploads barrios.env; then actual deploy, public smoke/OAuth, Android release and final quality protocol"
+}

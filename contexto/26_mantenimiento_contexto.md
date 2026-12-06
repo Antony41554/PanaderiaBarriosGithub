@@ -60,6 +60,8 @@ Continuar trabajo no dependiente cuando exista un bloqueo acotado.
 
 | 2026-12-06 | 1.4.1 | DEC-18 máximo de espera 10 s; DEC-19 registro/ingreso Google confirmados por el titular; DEC-20 autoriza publicación GitHub y Render sin pago. Revisión de muestras conservadas y pendientes por plataforma/origen | Mensajes explícitos del usuario; acceptance-update.json distingue revisión de resultados previos de nuevas pruebas; publicación efectiva se registrará al ejecutarse |
 
+| 2026-12-06 | 1.4.2 | Publicación efectiva GitHub; primera CI aprobada. Servicio Render existente inspeccionado, variables públicas guardadas y archivo privado validado. Carga directa autorizada pendiente por permiso de la extensión; paso manual concreto, sin servicio público declarado operativo | de9ba01 / CI 47710624506; deployment-progress.json; sin secretos publicados ni servicios de pago |
+
 Al actualizar, añadir filas y precisar cambios materiales. No registrar una
 aplicación como verificada sin sus pruebas. La versión 1.0.0 identifica esta
 documentación, no una versión entregada del sistema.

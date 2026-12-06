@@ -24,7 +24,7 @@ Identidad propia y flujo Google; experiencias/sedes/permisos; catálogo/categor�
 
 APK debug principal: apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk. Complemento: apps/android-native/app/build/outputs/apk/debug/app-debug.apk. Compilación e instrumentación real registradas en docs/evidencia/android. No sustituyen pruebas de Google real, dispositivo físico ni firma release.
 
-No se han publicado cambios GitHub ni creado Render. OAuth interactivo, clientes Android por paquete/SHA, firma release y origen público necesitan titular/configuración externa; pasos concretos en el runbook. La integración gratuita no garantiza operación comercial. Los materiales originales permanecen preservados fuera del repositorio.
+Código publicado en GitHub, primera CI aprobada y servicio Render existente preparado. Falta cargar la configuración privada y verificar el despliegue público. OAuth interactivo, clientes Android por paquete/SHA, firma release y origen público necesitan titular/configuración externa; pasos concretos en el runbook. La integración gratuita no garantiza operación comercial. Los materiales originales permanecen preservados fuera del repositorio.
 
 
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.

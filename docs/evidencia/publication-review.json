@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06T22:31:12.513622+00:00",
+  "date": "2026-12-06T22:42:35.807840+00:00",
   "scope": "Git candidates: excluded paths, known local private values and credential patterns; images reviewed separately, no claim of exhaustive security audit",
-  "files": 271,
+  "files": 273,
   "passed": true,
   "errors": []
 }

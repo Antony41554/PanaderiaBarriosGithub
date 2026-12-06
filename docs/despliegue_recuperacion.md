@@ -1,6 +1,6 @@
 # Despliegue y recuperación
 
-Estado: configuración preparada, sin publicación GitHub ni servicio Render creado. La rama Neon `dev-application` es el entorno aislado probado; no sustituye la rama original ni es una aprobación para operación comercial.
+Estado actualizado: código publicado en GitHub y primera CI aprobada. Servicio Render existente Free/Virginia; configuración pública guardada, archivo privado pendiente de carga y operación pública aún no verificada. La rama Neon `dev-application` es el entorno aislado probado; no sustituye la rama original ni es una aprobación para operación comercial.
 
 ## Dependencias externas y puertas concretas
 
@@ -44,3 +44,6 @@ Tras restauración real: verificar tablas/restricciones/conteos/objetos, usuario
 
 
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.
+
+
+La configuración privada se carga como Secret File barrios.env y PB_ENV_FILE=/etc/secrets/barrios.env, conservando credenciales fuera del repositorio. [Instrucciones del titular](configuracion_render_titular.md). NODE_VERSION público garantiza selección de Node durante build; NODE_ENV/TZ guardados. No iniciar Manual Deploy antes de confirmar la carga.
