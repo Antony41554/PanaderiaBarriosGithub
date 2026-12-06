@@ -3,7 +3,7 @@
 Fecha: 2026-12-06. Dueño de este archivo: estado y evidencia, no requisitos.
 Fuentes: SRC-LOCAL, SRC-CHAT, SRC-UI, SRC-SQL; véase [procedencia](22_fuentes_precedencia.md).
 
-## Estado vigente — implementación local, 2026-12-06
+## Estado vigente — aplicación local y servicio público, 2026-12-06
 
 Existe aplicación ejecutable: React/NestJS/PostgreSQL, archivos privados, identidad propia, catálogo/carrito, clientes/direcciones, cuatro combinaciones de pedidos, caja/PDF, solicitudes/incidencias, promociones, recomendación/producción y reportes. Código en apps/api y apps/web; Android Capacitor y complemento Kotlin en apps/mobile/android y apps/android-native, servicios compartidos en apps/android-shared. El servidor local está en localhost:3000. No se identifica una interfaz aislada como proceso terminado.
 
@@ -15,9 +15,13 @@ Calidad parcial: DEC-18 fija un máximo de 10 s. Las 60 muestras API de catálog
 
 EV comunicada por el titular (DEC-19): registro e ingreso con Google listos tras el paso manual. No es otra ejecución automatizada ni certifica Android/recuperación/origen público.
 
-NV: Android release firmado/dispositivo físico, impresora física, operación del alojamiento público, rendimiento del servicio público y evaluación con participantes. Google web ID ya configurado privadamente; pruebas de identidad con doble de verificador no acreditan proveedor real. DEC-20 ejecutada parcialmente: código publicado en GitHub, primer commit de9ba01 y primera CI aprobada. Render srv-dcal8pou01pc73dj2f7g existe (Free/Virginia), repositorio/comandos revisados y variables públicas guardadas. Falta cargar el archivo privado y desplegar/verificar; [estado de despliegue](../docs/evidencia/deployment-progress.json).
+EV pública: https://panaderiabarrios.onrender.com está Live (deploy dep-dcauccm8bjmc73bfvoi0, commit 1df32bc). El titular cargó el archivo privado y el agente inició el despliegue; no se mostraron secretos. Health/readiness y páginas públicas responden. [Pruebas públicas API](../docs/evidencia/deployment-smoke.json): 41/41, cuatro pedidos, producción futura dedicada, caja/PDF, idempotencia, propiedad, S3 privado y cookies/CSRF; fixture TST-PUB desactivado con historial conservado. GitHub y dos CI aprobadas: [despliegue](../docs/evidencia/deployment-progress.json).
 
-La implementación utiliza el caso ideal autorizado (DEC-17). Los valores ficticios de horarios, capacidad, permisos y política de solicitudes se documentan como decisiones técnicas del ejemplo; no constituyen políticas aceptadas de una empresa real. PEN-17 no bloquea. Bloqueo concreto actual: la extensión de Brave no permite la carga automatizada de archivos locales; [carga manual preparada](../docs/configuracion_render_titular.md), sin mostrar credenciales ni cambiar permisos del navegador. Puertas externas concretas y pasos: [despliegue y recuperación](../docs/despliegue_recuperacion.md). Manual: [operación](../docs/guia_operacion.md).
+[Rendimiento público](../docs/evidencia/performance-public.json): API catálogo activa, 30 muestras por concurrencia 1 y 5, máximos 271,57 y 610,68 ms, sin errores ni esperas >10 s. No mide interfaz, confirmación ni arranque frío. Dos intentos de navegador detectaron espera indefinida: la respuesta anónima 401 cancelaba consultas públicas. Corrección limita cancelación/borrado a consultas privadas; nueva prueba de regresión y nueve pruebas cliente aprobadas. Falta desplegar esta corrección y repetir navegador; los fallos se conservan en web-public/.
+
+Android Kotlin release compilado con R8, HTTPS público y firma local privada. Capacitor release y pruebas firmadas en preparación; compilación no acredita ejecución ni OAuth. NV: Google público/Android/recuperación, release instrumentado, dispositivo/impresora físicos y evaluación con participantes. DEC-19 solo acredita lo confirmado manualmente por el titular.
+
+Caso ideal autorizado (DEC-17): horarios, capacidad y políticas ficticias no son acuerdos de una empresa real. PEN-17 no bloquea. La carga privada de Render ya no es pendiente. Quedan verificación pública del cliente corregido, Android release y configuración Google específica. [Runbook](../docs/despliegue_recuperacion.md) y [manual](../docs/guia_operacion.md).
 
 Las secciones siguientes son evidencia histórica; sus afirmaciones de ausencia de código o servicios no describen la versión actual.
 

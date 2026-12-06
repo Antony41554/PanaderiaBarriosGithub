@@ -3,6 +3,7 @@ import { api, setCsrf, setActor, setBusinessContext, RequestError } from "./api"
 import type { Cart, Context, Page, Session, Site } from "./types";
 import { z } from "zod";
 import { useQueryClient } from "@tanstack/react-query";
+import { clearPrivateQueries as clearQueries } from "./query-privacy";
 const cartSchema = z.object({
   siteId: z.string().uuid().nullable(),
   mode: z.enum(["INMEDIATO", "FUTURO"]),
@@ -56,13 +57,7 @@ export function Provider({ children }: { children: ReactNode }) {
   current.current = cart;
   const notify = (message: string) => setToast(message);
   function clearPrivateQueries() {
-    void queries.cancelQueries();
-    queries.removeQueries({
-      predicate: (q) =>
-        !["catalog", "featured", "config", "health", "readiness", "geo", "cartProducts"].includes(
-          String(q.queryKey[0]),
-        ),
-    });
+    clearQueries(queries);
   }
   useEffect(() => {
     const expired = () => {

@@ -1,0 +1,767 @@
+{
+  "date": "2026-12-06T22:55:23.781Z",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "scope": "HTTPS y API reales sobre empresa de ejemplo; cuatro pedidos, producción dedicada, venta/PDF, archivos, permisos y cookies. No prueba Google ni firma Android.",
+  "checks": [
+    {
+      "label": "Guardia: solo servicio público de ejemplo",
+      "passed": true
+    },
+    {
+      "label": "Readiness público conecta con PostgreSQL y esquema",
+      "passed": true
+    },
+    {
+      "label": "Catálogo público persistente sin costos internos",
+      "passed": true
+    },
+    {
+      "label": "INMEDIATO/RECOJO: confirmación automática en servidor público",
+      "passed": true
+    },
+    {
+      "label": "Reintento público recupera el mismo pedido INMEDIATO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Propiedad pública protege pedido INMEDIATO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "INMEDIATO/DELIVERY: confirmación automática en servidor público",
+      "passed": true
+    },
+    {
+      "label": "Reintento público recupera el mismo pedido INMEDIATO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Propiedad pública protege pedido INMEDIATO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "FUTURO/RECOJO: confirmación automática en servidor público",
+      "passed": true
+    },
+    {
+      "label": "Reintento público recupera el mismo pedido FUTURO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Propiedad pública protege pedido FUTURO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "FUTURO/DELIVERY: confirmación automática en servidor público",
+      "passed": true
+    },
+    {
+      "label": "Reintento público recupera el mismo pedido FUTURO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Propiedad pública protege pedido FUTURO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Venta directa pública registra un solo cierre/consumo",
+      "passed": true
+    },
+    {
+      "label": "Producción pública dedicada no crea lote comercial",
+      "passed": true
+    },
+    {
+      "label": "Producción pública dedicada no crea lote comercial",
+      "passed": true
+    },
+    {
+      "label": "Producción dedicada mantiene físico comercial",
+      "passed": true
+    },
+    {
+      "label": "Cierre público idempotente INMEDIATO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Cobro y entrega públicos INMEDIATO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "PDF protegido real INMEDIATO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "PDF ajeno denegado INMEDIATO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Cierre público idempotente INMEDIATO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Cobro y entrega públicos INMEDIATO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "PDF protegido real INMEDIATO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "PDF ajeno denegado INMEDIATO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Cierre público idempotente FUTURO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Cobro y entrega públicos FUTURO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "PDF protegido real FUTURO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "PDF ajeno denegado FUTURO/RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Cierre público idempotente FUTURO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Cobro y entrega públicos FUTURO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "PDF protegido real FUTURO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "PDF ajeno denegado FUTURO/DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Object Storage funciona desde Render: carga/lectura privada exacta",
+      "passed": true
+    },
+    {
+      "label": "Archivo no referenciado no se publica",
+      "passed": true
+    },
+    {
+      "label": "Reporte comercial público deriva de registros persistentes",
+      "passed": true
+    },
+    {
+      "label": "Sesión pública web HttpOnly/Secure sin bearer JSON",
+      "passed": true
+    },
+    {
+      "label": "Origen ajeno no puede mutar una sesión pública por cookie",
+      "passed": true
+    },
+    {
+      "label": "Fixture desactivado mediante API; historial conservado",
+      "passed": true
+    }
+  ],
+  "requests": [
+    {
+      "path": "public/config",
+      "method": "GET",
+      "status": 200,
+      "ms": 266
+    },
+    {
+      "path": "public/sites",
+      "method": "GET",
+      "status": 200,
+      "ms": 196
+    },
+    {
+      "path": "public/catalog",
+      "method": "GET",
+      "status": 200,
+      "ms": 176
+    },
+    {
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 892
+    },
+    {
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 168
+    },
+    {
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 353
+    },
+    {
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 139
+    },
+    {
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 356
+    },
+    {
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 158
+    },
+    {
+      "path": "products",
+      "method": "POST",
+      "status": 201,
+      "ms": 523
+    },
+    {
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 298
+    },
+    {
+      "path": "me/addresses",
+      "method": "POST",
+      "status": 201,
+      "ms": 299
+    },
+    {
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 405
+    },
+    {
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 194
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 806
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 172
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5",
+      "method": "GET",
+      "status": 404,
+      "ms": 159
+    },
+    {
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 202
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 259
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 171
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329",
+      "method": "GET",
+      "status": 404,
+      "ms": 161
+    },
+    {
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 202
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 357
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 177
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd",
+      "method": "GET",
+      "status": 404,
+      "ms": 146
+    },
+    {
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 228
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 269
+    },
+    {
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 187
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 404,
+      "ms": 157
+    },
+    {
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 195
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 531
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 182
+    },
+    {
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 153
+    },
+    {
+      "path": "production/plans",
+      "method": "POST",
+      "status": 201,
+      "ms": 867
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd",
+      "method": "GET",
+      "status": 200,
+      "ms": 200
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 200,
+      "ms": 395
+    },
+    {
+      "path": "production/plans/89c7e457-daf5-4a4c-a019-f7cbbd15f90b/approve",
+      "method": "POST",
+      "status": 201,
+      "ms": 511
+    },
+    {
+      "path": "production/plans/89c7e457-daf5-4a4c-a019-f7cbbd15f90b/execute",
+      "method": "POST",
+      "status": 201,
+      "ms": 705
+    },
+    {
+      "path": "production/plans/89c7e457-daf5-4a4c-a019-f7cbbd15f90b",
+      "method": "GET",
+      "status": 200,
+      "ms": 164
+    },
+    {
+      "path": "production/plans/89c7e457-daf5-4a4c-a019-f7cbbd15f90b/execute",
+      "method": "POST",
+      "status": 201,
+      "ms": 205
+    },
+    {
+      "path": "production/plans/89c7e457-daf5-4a4c-a019-f7cbbd15f90b",
+      "method": "GET",
+      "status": 200,
+      "ms": 154
+    },
+    {
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 152
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5",
+      "method": "GET",
+      "status": 200,
+      "ms": 162
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 239
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5",
+      "method": "GET",
+      "status": 200,
+      "ms": 163
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 225
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5",
+      "method": "GET",
+      "status": 200,
+      "ms": 159
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 346
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 177
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5",
+      "method": "GET",
+      "status": 200,
+      "ms": 170
+    },
+    {
+      "path": "sales/5cecdc2d-4465-4ed2-bba5-40a109bf38cc/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 360
+    },
+    {
+      "path": "sales/5cecdc2d-4465-4ed2-bba5-40a109bf38cc/receipt.pdf",
+      "method": "GET",
+      "status": 404,
+      "ms": 214
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329",
+      "method": "GET",
+      "status": 200,
+      "ms": 166
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 189
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329",
+      "method": "GET",
+      "status": 200,
+      "ms": 169
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 196
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329",
+      "method": "GET",
+      "status": 200,
+      "ms": 172
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 204
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329",
+      "method": "GET",
+      "status": 200,
+      "ms": 177
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 299
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 168
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329",
+      "method": "GET",
+      "status": 200,
+      "ms": 180
+    },
+    {
+      "path": "sales/e29fb111-455a-41e8-83f8-179d4fa4fc3d/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 243
+    },
+    {
+      "path": "sales/e29fb111-455a-41e8-83f8-179d4fa4fc3d/receipt.pdf",
+      "method": "GET",
+      "status": 404,
+      "ms": 154
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd",
+      "method": "GET",
+      "status": 200,
+      "ms": 164
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 182
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd",
+      "method": "GET",
+      "status": 200,
+      "ms": 200
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 212
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd",
+      "method": "GET",
+      "status": 200,
+      "ms": 156
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 343
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 196
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd",
+      "method": "GET",
+      "status": 200,
+      "ms": 168
+    },
+    {
+      "path": "sales/a3207224-b96d-4f3e-a027-e7f07dbcaca6/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 212
+    },
+    {
+      "path": "sales/a3207224-b96d-4f3e-a027-e7f07dbcaca6/receipt.pdf",
+      "method": "GET",
+      "status": 404,
+      "ms": 147
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 200,
+      "ms": 154
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 184
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 200,
+      "ms": 167
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 191
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 200,
+      "ms": 191
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 211
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 200,
+      "ms": 170
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 229
+    },
+    {
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 185
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 200,
+      "ms": 153
+    },
+    {
+      "path": "sales/553319c1-f21f-47d1-951e-601c98a3853b/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 154
+    },
+    {
+      "path": "sales/553319c1-f21f-47d1-951e-601c98a3853b/receipt.pdf",
+      "method": "GET",
+      "status": 404,
+      "ms": 152
+    },
+    {
+      "path": "files/images",
+      "method": "POST",
+      "status": 201,
+      "ms": 608
+    },
+    {
+      "path": "files/images/5d8aec0e-85ec-4a69-a335-355ccec17736",
+      "method": "GET",
+      "status": 200,
+      "ms": 600
+    },
+    {
+      "path": "public/images/5d8aec0e-85ec-4a69-a335-355ccec17736",
+      "method": "GET",
+      "status": 404,
+      "ms": 142
+    },
+    {
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 189
+    },
+    {
+      "path": "orders/23b42755-aadf-41c9-82fd-cb3db3d502a5",
+      "method": "GET",
+      "status": 200,
+      "ms": 158
+    },
+    {
+      "path": "orders/0edb4db1-c2b6-4b55-a055-b421c2345329",
+      "method": "GET",
+      "status": 200,
+      "ms": 160
+    },
+    {
+      "path": "orders/eb084780-6e88-4bfd-af16-f6523b35eecd",
+      "method": "GET",
+      "status": 200,
+      "ms": 156
+    },
+    {
+      "path": "orders/8b48ce50-539a-4418-b65c-1e3255edd36a",
+      "method": "GET",
+      "status": 200,
+      "ms": 255
+    },
+    {
+      "path": "production/plans/89c7e457-daf5-4a4c-a019-f7cbbd15f90b",
+      "method": "GET",
+      "status": 200,
+      "ms": 153
+    },
+    {
+      "path": "products/c721f815-d20e-4d38-a697-5aca26e83bce",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 236
+    },
+    {
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 201,
+      "ms": 178
+    },
+    {
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 201,
+      "ms": 166
+    },
+    {
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 201,
+      "ms": 152
+    }
+  ]
+}

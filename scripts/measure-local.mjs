@@ -1,7 +1,9 @@
 /** Read-only active API measurement. Does not certify the UI or a cold public deployment. */
 import { writeFileSync } from "node:fs";
 import { cpus, totalmem, release } from "node:os";
-const origin = "http://localhost:3000";
+const origin = process.env.PB_TEST_ORIGIN ?? "http://localhost:3000";
+if (!["http://localhost:3000", "https://panaderiabarrios.onrender.com"].includes(origin))
+  throw Error("UNAUTHORIZED_TEST_ORIGIN");
 const sites = await (await fetch(origin + "/api/v1/public/sites")).json();
 const site = sites.items.find((s) => s.code === "CENTRO");
 if (!site) throw Error("EXAMPLE_SITE_REQUIRED");
@@ -53,7 +55,7 @@ for (const concurrency of [1, 5]) {
 const report = {
   date: new Date().toISOString(),
   scope:
-    "API catálogo activa, 12 productos por respuesta; incluye localhost a Nest y consultas reales Neon dev-application. No mide clic/interfaz utilizable ni confirmación; no es aprobación CAL-02.",
+    "API catálogo activa, 12 productos por respuesta; incluye el origen ensayado a Nest y consultas reales Neon dev-application. No mide clic/interfaz utilizable ni confirmación; no es aprobación CAL-02.",
   environment: {
     node: process.version,
     os: release(),
@@ -63,9 +65,15 @@ const report = {
     network: "Conexión del equipo a Neon; sin throttling ni control de latencia externa",
     cold: "No ejecutado; requiere condición documentada y despliegue público independiente",
   },
+  origin,
   conditions,
 };
-writeFileSync("docs/evidencia/performance-results.json", JSON.stringify(report, null, 2) + "\n");
+writeFileSync(
+  origin.startsWith("https:")
+    ? "docs/evidencia/performance-public.json"
+    : "docs/evidencia/performance-results.json",
+  JSON.stringify(report, null, 2) + "\n",
+);
 console.log(
   JSON.stringify({ conditions: conditions.map(({ samples, ...c }) => c), scope: report.scope }),
 );

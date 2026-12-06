@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T22:42:31.292195+00:00",
+  "date": "2026-12-06T23:09:50.750159+00:00",
   "github": {
     "url": "https://github.com/Antony41554/PanaderiaBarriosGithub",
     "initialPublishedCommit": "de9ba01c786bcdcc24a52bf2922b033669464f88",
@@ -7,6 +7,10 @@
       "run": 47710624506,
       "conclusion": "success",
       "scope": "Build web/API, unit tests and base Playwright; no external integration fixtures"
+    },
+    "secondCI": {
+      "run": 47711824191,
+      "conclusion": "success"
     }
   },
   "render": {
@@ -22,11 +26,19 @@
       "PB_ENV_FILE"
     ],
     "privateConfigPreparedAndValidated": true,
-    "privateConfigUploadVerified": false,
-    "manualDeployTriggeredByAgent": false,
-    "publicOperationVerified": false
+    "privateConfigUploadVerified": true,
+    "manualDeployTriggeredByAgent": true,
+    "publicOperationVerified": true,
+    "deployment": "dep-dcauccm8bjmc73bfvoi0",
+    "commit": "1df32bc30c337a3f978cdcd15ed77dab6e2c51aa",
+    "status": "Live",
+    "publicSmoke": {
+      "report": "deployment-smoke.json",
+      "passed": 41,
+      "failed": 0
+    }
   },
-  "blocker": "Brave extension requires local-file URL access for automated upload; manual upload prepared without revealing values",
+  "blocker": null,
   "reviewRejection": "Opening View secret file was rejected because it could reveal sensitive contents; cancelled and used direct file-upload alternative with explicit user transfer authorization",
-  "remaining": "Owner uploads barrios.env; then actual deploy, public smoke/OAuth, Android release and final quality protocol"
+  "remaining": "Publicar y desplegar corrección de carrera de catálogo; repetir navegador; comprobar Android release y Google por origen/paquete."
 }

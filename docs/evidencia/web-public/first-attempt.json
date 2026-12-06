@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06T23:00:45.742Z",
+  "environment": "https://panaderiabarrios.onrender.com · Edge / PostgreSQL dev-application; fixtures",
+  "checks": [
+    {
+      "label": "Catálogo sin desborde a 320 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 360 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 390 px",
+      "passed": true
+    },
+    {
+      "label": "Accesibilidad automatizada catálogo 390",
+      "passed": true,
+      "violations": []
+    },
+    {
+      "label": "Catálogo sin desborde a 768 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 1024 px",
+      "passed": true
+    },
+    {
+      "label": "Comprobación interrumpida: locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.product-card').first() to be visible\u001b[22m\n",
+      "passed": false
+    }
+  ],
+  "timings": {
+    "confirmation": []
+  },
+  "errors": []
+}

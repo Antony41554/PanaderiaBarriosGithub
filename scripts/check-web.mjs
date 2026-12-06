@@ -3,8 +3,14 @@ import AxeBuilder from "@axe-core/playwright";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+const origin = process.env.PB_TEST_ORIGIN ?? "http://localhost:3000";
+if (!["http://localhost:3000", "https://panaderiabarrios.onrender.com"].includes(origin))
+  throw Error("UNAUTHORIZED_TEST_ORIGIN");
 const root = resolve(dirname(fileURLToPath(import.meta.url)), ".."),
-  out = resolve(root, "docs/evidencia/web");
+  out = resolve(
+    root,
+    origin.startsWith("https:") ? "docs/evidencia/web-public" : "docs/evidencia/web",
+  );
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({
     executablePath: "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
@@ -12,7 +18,8 @@ const browser = await chromium.launch({
   }),
   checks = [],
   errors = [];
-let context;
+let context, page;
+const network = [];
 const timings = { confirmation: [] };
 function check(ok, label) {
   checks.push({ label, passed: !!ok });
@@ -20,11 +27,19 @@ function check(ok, label) {
 }
 try {
   context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
-  const page = await context.newPage();
+  page = await context.newPage();
   page.on("pageerror", (e) => errors.push(e.message));
+  page.on("response", (r) => {
+    if (r.status() >= 400 && r.url().startsWith(origin + "/api/"))
+      network.push({ path: new URL(r.url()).pathname, status: r.status() });
+  });
+  page.on("requestfailed", (r) => {
+    if (r.url().startsWith(origin + "/api/"))
+      network.push({ path: new URL(r.url()).pathname, failure: r.failure()?.errorText });
+  });
   for (const width of [320, 360, 390, 768, 1024, 1366, 1440]) {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto("http://localhost:3000/catalogo");
+    await page.goto(origin + "/catalogo");
     await page.getByRole("heading", { name: "Encuentra tu favorito." }).waitFor();
     await page.locator(".product-card").first().waitFor({ timeout: 45000 });
     check(
@@ -224,7 +239,7 @@ try {
   check(true, "MOD-13 descartar permite navegación sin guardar perfil");
   await page.getByRole("button", { name: "Mi cuenta ▾" }).click();
   await page.getByRole("button", { name: "Cerrar sesión" }).click();
-  await page.waitForURL("http://localhost:3000/");
+  await page.waitForURL(origin + "/");
   check(
     await page.getByRole("link", { name: "Ingresar ↗" }).isVisible(),
     "Cerrar sesión limpia contexto privado",
@@ -232,6 +247,7 @@ try {
   check(errors.length === 0, "Sin errores JavaScript de página");
 } catch (e) {
   checks.push({ label: "Comprobación interrumpida: " + e.message, passed: false });
+  await page?.screenshot({ path: resolve(out, "interrupted.png"), fullPage: true }).catch(() => {});
   process.exitCode = 1;
 } finally {
   await context?.close();
@@ -241,10 +257,11 @@ try {
     JSON.stringify(
       {
         date: new Date().toISOString(),
-        environment: "Edge local con PostgreSQL dev-application; fixtures",
+        environment: origin + " · Edge / PostgreSQL dev-application; fixtures",
         checks,
         timings,
         errors,
+        network,
       },
       null,
       2,
@@ -254,7 +271,7 @@ try {
     JSON.stringify({
       passed: checks.filter((c) => c.passed).length,
       failed: checks.filter((c) => !c.passed),
-      report: "docs/evidencia/web/results.json",
+      report: out.replace(root + "/", ""),
     }),
   );
 }

@@ -31,7 +31,7 @@ No crear ramas o cambiar infraestructura por defecto para tareas solo documental
 Los identificadores anteriores no son credenciales. No incluir valores de
 conexión ni secretos al documentar o compartir configuración.
 
-## Render: formulario, no servicio creado
+## Preparación histórica de Render — sustituida por estado efectivo al final
 
 | Campo previsto | Valor preparado |
 |---|---|
@@ -98,7 +98,7 @@ Reanudar trabajos persistentes e identificar operaciones inciertas después
 de un reinicio. Completar [Android](23_componente_movil.md) y
 [aceptación](18_pruebas_criterios_aceptacion.md) antes de declarar entrega.
 
-## Infraestructura actual — EV / puertas públicas
+## Infraestructura local previa a publicación — evidencia histórica
 
 Rama Neon dev-application PostgreSQL 18 migrada, fixtures ficticios y Object Storage privado probado. Rama original preservada. Servidor local con arranque seguro sin migrar/sembrar. SDK/emulador Android instalados privadamente; ambos proyectos/artefactos debug existen. render.yaml y CI están preparados, no aplicados/ejecutados remotamente. Git local sin primer commit, no publicación autorizada.
 
@@ -112,4 +112,6 @@ Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima 
 
 GitHub Antony41554/PanaderiaBarriosGithub publicado; primer commit de9ba01c786bcdcc24a52bf2922b033669464f88 y CI 47710624506 aprobada. Revisión de 271 candidatos sin valores privados conocidos ni rutas excluidas. Originales y archivos privados preservados; primer commit usa correo noreply público.
 
-Servicio Render existente srv-dcal8pou01pc73dj2f7g, Free/Virginia, origen https://panaderiabarrios.onrender.com. Repositorio main/build/start/health observados correctos. NODE_ENV/NODE_VERSION/TZ/PB_ENV_FILE guardados con Save only. Archivo privado preparado/validado y transferencia autorizada; carga automatizada bloqueada por permiso de archivos locales de la extensión Brave. [Paso manual concreto](../docs/configuracion_render_titular.md) y [evidencia](../docs/evidencia/deployment-progress.json). No se afirma servicio público operativo ni se revelan secretos.
+Servicio Render srv-dcal8pou01pc73dj2f7g, Free/Virginia, https://panaderiabarrios.onrender.com, Live en commit 1df32bc y deploy dep-dcauccm8bjmc73bfvoi0. El titular cargó barrios.env con Save only; el agente verificó su existencia sin abrirlo y desplegó. PB_ENV_FILE=/etc/secrets/barrios.env; Node 24.18.0. Cuatro migraciones existentes, sin migración ni siembra al arrancar; misma rama dev-application del ejemplo y bucket privado. Rama original preservada.
+
+Health/readiness, privacidad/términos, catálogo y 41 comprobaciones públicas aprobadas (cuatro pedidos/caja/PDF/producción/S3/permisos/cookies). 60 muestras API activas bajo 10 s; no garantía de frío. [Evidencia](../docs/evidencia/deployment-progress.json). Navegador detectó carrera al cancelar consultas públicas por sesión anónima; corregida localmente, pendiente de despliegue y repetición. OAuth público/Android mantiene prueba independiente; carga privada ya completada. No se contrataron servicios de pago. Render Free puede tardar alrededor de un minuto al reactivarse según su documentación; informar aparte, sin keepalive ni garantía de 10 s en frío.

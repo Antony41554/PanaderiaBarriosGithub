@@ -1,8 +1,8 @@
 # Carga privada de configuración de Render
 
-Estado: código publicado y primera CI aprobada. Servicio existente: https://panaderiabarrios.onrender.com, plan Free, Virginia. La configuración privada se preparó localmente y validó sin imprimir valores; el titular autorizó transferirla únicamente a ese servicio.
+Estado vigente: carga privada completada por el titular con Save only; archivo observado sin abrir contenido, despliegue manual ejecutado y servicio Live. 41 comprobaciones API públicas aprobadas, con datos ficticios autorizados. Código publicado y dos CI aprobadas. Servicio existente: https://panaderiabarrios.onrender.com, plan Free, Virginia. La configuración privada se preparó localmente y validó sin imprimir valores; el titular autorizó transferirla únicamente a ese servicio.
 
-## Paso manual pendiente
+## Procedimiento conservado — ya completado
 
 1. Abrir https://dashboard.render.com/web/srv-dcal8pou01pc73dj2f7g/env.
 2. En Secret Files, desplegar la flecha junto a Add file y elegir Upload files.
@@ -15,8 +15,8 @@ El archivo contiene conexión de la rama Neon dev-application, credenciales del 
 
 La carga automatizada por la extensión de Brave requiere Allow access to file URLs; ese permiso no estaba habilitado. No se cambió la seguridad del navegador. La revisión automática también rechazó abrir View secret file por posible revelación de secretos; se canceló ese editor y se eligió carga directa, autorizada por el usuario. No se intentó eludir el rechazo.
 
-## Después de cargar
+## Verificación posterior
 
-El agente podrá iniciar Manual Deploy → Deploy latest commit y comprobar HTTPS, health/readiness, catálogo, identidad, archivos y procesos/PDF. Registrar versión y resultados, configurar el nuevo origen Google y compilar/probar Android release con firma privada. La confirmación Google local no certifica automáticamente el origen público ni Android.
+El agente ejecutó Manual Deploy → Deploy latest commit y comprobó HTTPS, health/readiness, catálogo, identidad propia, archivos y procesos/PDF. Registrar versión y resultados, configurar el nuevo origen Google y compilar/probar Android release con firma privada. La confirmación Google local no certifica automáticamente el origen público ni Android.
 
 No migrar el SQL MySQL original ni sembrar de nuevo al arrancar. La rama de ejemplo ya tiene cuatro migraciones aplicadas; no alterar la rama original. No se ha contratado ningún servicio de pago. La suspensión gratuita puede superar 10 s; se reporta separada del servicio activo, sin garantía de continuidad ni keepalive artificial.

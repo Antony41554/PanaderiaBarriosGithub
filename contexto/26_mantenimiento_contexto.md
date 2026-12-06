@@ -62,6 +62,8 @@ Continuar trabajo no dependiente cuando exista un bloqueo acotado.
 
 | 2026-12-06 | 1.4.2 | Publicación efectiva GitHub; primera CI aprobada. Servicio Render existente inspeccionado, variables públicas guardadas y archivo privado validado. Carga directa autorizada pendiente por permiso de la extensión; paso manual concreto, sin servicio público declarado operativo | de9ba01 / CI 47710624506; deployment-progress.json; sin secretos publicados ni servicios de pago |
 
+| 2026-12-06 | 1.4.3 | Render Live tras carga privada por titular; pruebas ficticias públicas expresamente autorizadas, 41 API aprobadas y 60 muestras de catálogo. Fallo navegador conservado; corrección de cancelación de consultas públicas con prueba de regresión. Preparación de firma privada Android | deployment-progress.json, deployment-smoke.json, performance-public.json y web-public/; 9 pruebas cliente y build web aprobados; repetir web tras despliegue, no certificar OAuth/release por compilación |
+
 Al actualizar, añadir filas y precisar cambios materiales. No registrar una
 aplicación como verificada sin sus pruebas. La versión 1.0.0 identifica esta
 documentación, no una versión entregada del sistema.

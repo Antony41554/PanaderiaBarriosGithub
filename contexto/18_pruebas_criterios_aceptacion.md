@@ -204,3 +204,9 @@ Confirmación web medida: 6134 ms desde clic hasta Confirmado visible, una muest
 El máximo vigente de espera es 10 s (03/16), sustitución explícita de <3/<5 s para el ejemplo. Catálogo API (60 muestras) y confirmación UI (n=1) existentes cumplen este límite, sin modificar ni volver a fechar los JSON originales. La aceptación integral CAL-02 sigue parcial por alcance de muestra/frío/público. [Revisión](../docs/evidencia/acceptance-update.json).
 
 El titular confirma registro e ingreso con Google listos. Se registra como evidencia manual comunicada (DEC-19), sin fabricar token, captura, cuenta ni ejecución del agente. No se extrapola a recuperación, a ambos APK o al nuevo origen público. DEC-20 autoriza GitHub/Render; las pruebas de ese despliegue se añadirán cuando existan resultados reales.
+
+## Verificación pública y regresión de catálogo — 1.4.3
+
+[API pública](../docs/evidencia/deployment-smoke.json): 41 comprobaciones aprobadas, cuatro combinaciones pedido, dedicación futura sin stock comercial, cierre/PDF, idempotencia, propietario, archivos y cookie/CSRF. Autorización explícita del titular para datos ficticios; producto TST-PUB desactivado, historial conservado. No hubo dinero real.
+
+[Navegador público](../docs/evidencia/web-public/results.json) y [primer intento](../docs/evidencia/web-public/first-attempt.json) conservan fallos de carga. Causa identificada: cancelación indiscriminada de consultas al recibir 401 anónimo. query-privacy.test.ts verifica que una carga pública pendiente se completa y que desaparecen datos privados. Nueve pruebas cliente y build web aprobados; repetir navegador contra commit corregido antes de cerrar el subcaso. Las 60 muestras API activas de performance-public.json no acreditan UI ni frío/CAL-02 integral.

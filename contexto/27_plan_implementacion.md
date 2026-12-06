@@ -807,3 +807,7 @@ No se publicaron commits GitHub ni creó Render. [00](00_estado_actual.md) y [18
 
 
 DEC-18/19/20 posteriores: máximo de espera 10 s, Google registro/ingreso confirmado por el titular y autorización de publicar GitHub/desplegar Render sin pago. Se levanta la restricción de publicación previa; no se dan por ejecutados despliegue, OAuth Android/público, firma o sus pruebas. Continuar PB-24/PB-25 sobre resultados efectivos.
+
+### Publicación y pruebas efectivas posteriores — 1.4.3
+
+PB-24: Render Live, configuración privada cargada por titular y smoke público 41/41; GitHub y CI reales registrados en 00/17. PB-07/PB-23: corregida carrera de consulta pública detectada en navegador; nueve unitarias cliente pasan, falta desplegar/repetir. PB-22: firma privada preparada y Kotlin release compilado, ejecución release pendiente. PB-25 sigue parcial hasta comprobar cliente corregido, APK/OAuth y registrar límites de calidad. La autorización de pruebas ficticias públicas no equivale a cierre de todos los escenarios.

@@ -9,13 +9,15 @@ root = Path(__file__).resolve().parents[1]
 result = subprocess.run(['git', 'ls-files', '--cached', '--others', '--exclude-standard', '-z'], cwd=root, capture_output=True, check=True)
 paths = sorted(set(p for p in result.stdout.decode('utf-8').split('\0') if p))
 private = set()
-for env in root.glob('.env*'):
+for env in [*root.glob('.env*'), root/'.development/render/barrios.env', root/'.development/signing/release-signing.properties']:
+    if not env.is_file():
+        continue
     for line in env.read_text(encoding='utf-8-sig').splitlines():
         if '=' not in line or line.lstrip().startswith('#'):
             continue
         key, value = line.split('=', 1)
         value = value.strip().strip('"').strip("'")
-        if re.search(r'SECRET|TOKEN|PASSWORD|DATABASE_URL|ACCESS_KEY', key) and len(value) > 8:
+        if re.search(r'SECRET|TOKEN|PASSWORD|DATABASE_URL|ACCESS_KEY', key, re.I) and len(value) > 8:
             private.add(value.encode())
 accounts = root / '.development/accesos.json'
 if accounts.exists():
@@ -23,7 +25,7 @@ if accounts.exists():
 errors = []
 for name in paths:
     parts = Path(name).parts
-    if (name.startswith('.env') and name != '.env.example') or any(p in {'.development', '.neon', '.agents', '.codex', '.gradle', 'node_modules', 'build', 'dist'} for p in parts) or Path(name).suffix in {'.keystore', '.jks', '.pbbackup'} or Path(name).name == 'local.properties':
+    if (name.startswith('.env') and name != '.env.example') or any(p in {'.development', '.neon', '.agents', '.codex', '.gradle', 'node_modules', 'build', 'dist'} for p in parts) or Path(name).suffix in {'.keystore', '.jks', '.p12', '.pfx', '.pbbackup'} or Path(name).name == 'local.properties':
         errors.append({'file': name, 'reason': 'PRIVATE_PATH'})
         continue
     file = root / name

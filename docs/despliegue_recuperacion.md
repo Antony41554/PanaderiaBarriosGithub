@@ -1,6 +1,6 @@
 # Despliegue y recuperación
 
-Estado actualizado: código publicado en GitHub y primera CI aprobada. Servicio Render existente Free/Virginia; configuración pública guardada, archivo privado pendiente de carga y operación pública aún no verificada. La rama Neon `dev-application` es el entorno aislado probado; no sustituye la rama original ni es una aprobación para operación comercial.
+Estado actualizado: código publicado en GitHub y dos CI aprobadas. Render Free/Virginia está Live en https://panaderiabarrios.onrender.com (commit 1df32bc). El titular completó la carga privada y se verificaron 41 comprobaciones API públicas. La corrección posterior de una carrera del catálogo requiere otro despliegue y repetición de navegador. La rama Neon `dev-application` contiene el ejemplo probado; no sustituye la rama original ni es una aprobación para operación comercial.
 
 ## Dependencias externas y puertas concretas
 
@@ -8,12 +8,12 @@ Estado actualizado: código publicado en GitHub y primera CI aprobada. Servicio 
 |---|---|---|---|
 | Google web | ID público incorporado al entorno privado; cliente previamente configurado para localhost | Nonce, prueba de identidad de un uso, registro/vinculación/recuperación y validación backend | Titular confirma registro/ingreso Google local (DEC-19); revalidar origen público y recuperación, sin extrapolar Android |
 | Google Android | Credential Manager y verificación de audiencia web implementados | Paquetes definitivos y firma debug local | Registrar clientes Android por [paquete y SHA-1 debug verificados](android_oauth.md); probar ambos APK con cuenta de prueba. Firma release requiere otra huella |
-| Neon PostgreSQL | Cuatro migraciones en dev-application; pruebas reales | Migraciones Prisma y validación segura de configuración | Seleccionar destino público explícito y migrarlo con respaldo previo; no ejecutar MySQL original |
-| Neon Object Storage | Bucket uploads privado; carga/lectura y restauración real verificadas | Adaptador S3 y rutas públicas limitadas a imágenes referenciadas | Revalidar desde despliegue público, permisos y cuotas; credenciales solo servidor |
-| GitHub | Repositorio local sin primer commit/publicación | Fuente, ignore y CI preparada | DEC-20 autoriza publicar; ejecutar revisión de archivos, publicación y enlace Render, registrando resultados |
-| Render | render.yaml preparado, no aplicado | Build/start/health y nombres de variables | Crear servicio existente previsto, enlazar GitHub autorizado, incorporar variables privadas y obtener URL HTTPS |
-| Firma Android | Debug disponible, release no configurada | Gradle valida origen y propiedades privadas | Titular custodiar keystore/alias/contraseñas y copia independiente; decidir distribución, registrar huella y compilar/probar release |
-| Direcciones públicas y páginas | /privacidad y /terminos incluidas en la web | Contenido honesto del caso ficticio | Publicar URL y añadir origen a Google; responsable/contacto/conservación reales solo si deja de ser ejemplo |
+| Neon PostgreSQL | Cuatro migraciones en dev-application; readiness y procesos públicos aprobados | Migraciones Prisma y configuración validada | Ninguna migración nueva necesaria para este despliegue; no ejecutar MySQL original |
+| Neon Object Storage | Bucket privado; carga/lectura y denegación pública de imagen no referenciada comprobadas desde Render | Adaptador S3 y respaldo/restauración probado | Revisar cuotas al operar; credenciales solo servidor |
+| GitHub | main publicada; CI 47710624506 y 47711824191 aprobadas | Revisión de secretos y CI efectivas | Publicar corrección revisada y comprobar nueva CI |
+| Render | Servicio existente Live; configuración privada cargada por titular | HTTPS, health/readiness, catálogo y 41 comprobaciones API reales | Desplegar corrección de carrera web y repetir recorrido de navegador |
+| Firma Android | Firma privada nueva preparada; Kotlin release compilado; Capacitor en comprobación | Gradle valida origen HTTPS/propiedades privadas; clave fuera de Git | Custodiar copia independiente; registrar huella y ejecutar pruebas release |
+| Direcciones públicas y páginas | /privacidad y /terminos responden 200 HTTPS | Contenido honesto del caso ficticio | Revalidar origen Google; responsable/contacto/conservación reales solo si deja de ser ejemplo |
 
 Mientras se resuelven estas puertas, fuente, compilación, pruebas propias, manuales, respaldo y APK debug son independientes. No se pide otro proveedor de identidad, base, almacenamiento, mensajería o alojamiento.
 
@@ -46,4 +46,4 @@ Tras restauración real: verificar tablas/restricciones/conteos/objetos, usuario
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.
 
 
-La configuración privada se carga como Secret File barrios.env y PB_ENV_FILE=/etc/secrets/barrios.env, conservando credenciales fuera del repositorio. [Instrucciones del titular](configuracion_render_titular.md). NODE_VERSION público garantiza selección de Node durante build; NODE_ENV/TZ guardados. No iniciar Manual Deploy antes de confirmar la carga.
+La configuración privada ya se cargó como Secret File barrios.env y PB_ENV_FILE=/etc/secrets/barrios.env, conservando credenciales fuera del repositorio. [Procedimiento completado](configuracion_render_titular.md). NODE_VERSION fija Node durante build; NODE_ENV/TZ guardados. No abrir View secret file ni copiar el archivo a Git. Las publicaciones posteriores conservan este archivo y no lo vuelven a cargar por defecto.
