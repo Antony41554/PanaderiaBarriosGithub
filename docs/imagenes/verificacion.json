@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-07T01:58:10.696Z",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "scope": "Lectura pública de cada imagen por hash y decodificación de catálogo completo Centro/escritorio y Norte/móvil; detalle de un producto por sede. No confirma correspondencia exacta ni prueba APK nativo.",
+  "checks": [
+    {
+      "label": "Imagen pública almacenada íntegra 1510684",
+      "passed": true,
+      "bytes": 140818
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 4443515",
+      "passed": true,
+      "bytes": 60085
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 7630753",
+      "passed": true,
+      "bytes": 103278
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 8251003",
+      "passed": true,
+      "bytes": 98135
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 8279711",
+      "passed": true,
+      "bytes": 66097
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 9678751",
+      "passed": true,
+      "bytes": 587125
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 10577007",
+      "passed": true,
+      "bytes": 122173
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 12917880",
+      "passed": true,
+      "bytes": 251516
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 14839145",
+      "passed": true,
+      "bytes": 341668
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 15920113",
+      "passed": true,
+      "bytes": 87237
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 17553044",
+      "passed": true,
+      "bytes": 167601
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 19526787",
+      "passed": true,
+      "bytes": 140124
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 25747196",
+      "passed": true,
+      "bytes": 230577
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 30537815",
+      "passed": true,
+      "bytes": 59719
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 30632225",
+      "passed": true,
+      "bytes": 110283
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 33626999",
+      "passed": true,
+      "bytes": 256690
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 36010230",
+      "passed": true,
+      "bytes": 133131
+    },
+    {
+      "label": "Imagen pública almacenada íntegra 36353181",
+      "passed": true,
+      "bytes": 184772
+    },
+    {
+      "label": "CENTRO: fotografía asignada Alfajor",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Alfajor",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Café americano",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Café americano",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Chocolate caliente",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Chocolate caliente",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Ciabatta",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Ciabatta",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Croissant",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Croissant",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Desayuno para compartir",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Desayuno para compartir",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Empanada de pollo",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Empanada de pollo",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Empanada de queso",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Empanada de queso",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Galleta de avena",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Galleta de avena",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Jugo de naranja",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Jugo de naranja",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada La mesa familiar",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica La mesa familiar",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Muffin de chocolate",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Muffin de chocolate",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: sin desborde en página 1",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Pan de yema",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Pan de yema",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Pan francés",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Pan francés",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Pan integral",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Pan integral",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Pausa dulce",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Pausa dulce",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Pizza individual",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Pizza individual",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Porción de torta",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Porción de torta",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Prueba integrada 90e1d165",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Prueba integrada 90e1d165",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Prueba procesos b206b275A",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Prueba procesos b206b275A",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Prueba procesos b206b275B",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Prueba procesos b206b275B",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Prueba procesos b206b275P",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Prueba procesos b206b275P",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Queque de vainilla",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Queque de vainilla",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía asignada Roll de canela",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: fotografía decodifica Roll de canela",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: sin desborde en página 2",
+      "passed": true
+    },
+    {
+      "label": "CENTRO: todos los productos visibles cubiertos",
+      "passed": true,
+      "count": 24,
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "label": "CENTRO: imagen en detalle de producto",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Alfajor",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Alfajor",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Café americano",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Café americano",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Chocolate caliente",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Chocolate caliente",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Ciabatta",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Ciabatta",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Croissant",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Croissant",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Desayuno para compartir",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Desayuno para compartir",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Empanada de pollo",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Empanada de pollo",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Empanada de queso",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Empanada de queso",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Galleta de avena",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Galleta de avena",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Jugo de naranja",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Jugo de naranja",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada La mesa familiar",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica La mesa familiar",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Muffin de chocolate",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Muffin de chocolate",
+      "passed": true
+    },
+    {
+      "label": "NORTE: sin desborde en página 1",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Pan de yema",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Pan de yema",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Pan francés",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Pan francés",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Pan integral",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Pan integral",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Pausa dulce",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Pausa dulce",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Pizza individual",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Pizza individual",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Porción de torta",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Porción de torta",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Prueba integrada 90e1d165",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Prueba integrada 90e1d165",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Prueba procesos b206b275A",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Prueba procesos b206b275A",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Prueba procesos b206b275B",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Prueba procesos b206b275B",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Prueba procesos b206b275P",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Prueba procesos b206b275P",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Queque de vainilla",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Queque de vainilla",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía asignada Roll de canela",
+      "passed": true
+    },
+    {
+      "label": "NORTE: fotografía decodifica Roll de canela",
+      "passed": true
+    },
+    {
+      "label": "NORTE: sin desborde en página 2",
+      "passed": true
+    },
+    {
+      "label": "NORTE: todos los productos visibles cubiertos",
+      "passed": true,
+      "count": 24,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "label": "NORTE: imagen en detalle de producto",
+      "passed": true
+    },
+    {
+      "label": "Sin errores JavaScript ni imágenes fallidas",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "imageFailures": [],
+  "passed": true
+}

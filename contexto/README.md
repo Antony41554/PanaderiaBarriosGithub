@@ -1,6 +1,6 @@
 # Contexto central de Panadería Barrios
 
-Versión actual: 1.4.4. Versión inicial: 1.0.0. Fecha de consolidación: 2026-12-06.
+Versión actual: 1.4.7. Versión inicial: 1.0.0. Fecha de consolidación: 2026-12-06.
 
 Esta carpeta es la referencia operativa del proyecto para desarrollar, corregir,
 refactorizar y ampliar el sistema. Describe el producto objetivo y distingue la

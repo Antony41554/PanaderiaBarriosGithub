@@ -1,0 +1,3602 @@
+{
+  "date": "2026-12-07T01:02:53.953Z",
+  "origin": "https://panaderiabarrios.onrender.com/api/v1/",
+  "scope": "API real: administrador, empleados Centro/Norte, experiencia Cliente, permisos mÃ­nimos, sedes, operaciones y archivos. Solo fixtures TST-STAFF; no modifica cuentas reales ni polÃ­ticas de sedes operativas. No prueba Google ni toda la interfaz.",
+  "checks": [
+    {
+      "label": "Administrador Centro: lectura products",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura inventory",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura inventory/movements",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura orders",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura sales",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura clients",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura production/plans",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura production/config",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura incidents",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lÃ­mite administrativo users",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lÃ­mite administrativo promotions",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lÃ­mite administrativo promotions/lots",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lÃ­mite administrativo reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Administrador Centro: lÃ­mite administrativo production/observations",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura products",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura inventory",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura inventory/movements",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura orders",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura sales",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura clients",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura production/plans",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura production/config",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura incidents",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: lÃ­mite administrativo users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: lÃ­mite administrativo promotions",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: lÃ­mite administrativo promotions/lots",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: lÃ­mite administrativo reports",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: lÃ­mite administrativo production/observations",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: lectura products",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura inventory",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura inventory/movements",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura orders",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura sales",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura clients",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura production/plans",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura production/config",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura incidents",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lectura reports",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Norte: lÃ­mite administrativo users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: lÃ­mite administrativo promotions",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: lÃ­mite administrativo promotions/lots",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: lÃ­mite administrativo reports",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: lÃ­mite administrativo production/observations",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente: no hereda trabajo users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente: no hereda trabajo inventory",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente: no hereda trabajo clients",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente: no hereda trabajo products",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente: no hereda trabajo production/plans",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente: no hereda trabajo reports",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado en Cliente: no hereda trabajo users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado en Cliente: no hereda trabajo inventory",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado en Cliente: no hereda trabajo clients",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado en Cliente: no hereda trabajo products",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado en Cliente: no hereda trabajo production/plans",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado en Cliente: no hereda trabajo reports",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cliente control: no hereda trabajo users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cliente control: no hereda trabajo inventory",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cliente control: no hereda trabajo clients",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cliente control: no hereda trabajo products",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cliente control: no hereda trabajo production/plans",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cliente control: no hereda trabajo reports",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado sin contexto: no hereda trabajo users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado sin contexto: no hereda trabajo inventory",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado sin contexto: no hereda trabajo clients",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado sin contexto: no hereda trabajo products",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado sin contexto: no hereda trabajo production/plans",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado sin contexto: no hereda trabajo reports",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro no obtiene contexto Norte",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte no obtiene contexto Centro",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cliente no obtiene experiencia Trabajo",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "No se puede suplantar contexto de administrador",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa sites",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa coverage",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa products",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa categories",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa promotions",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa production/plans",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: rechaza escritura administrativa production/observations",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa users",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa sites",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa coverage",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa products",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa categories",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa promotions",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa production/plans",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: rechaza escritura administrativa production/observations",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador crea categorÃ­a propia del test",
+      "passed": true
+    },
+    {
+      "label": "Administrador crea producto persistente",
+      "passed": true
+    },
+    {
+      "label": "Administrador edita precio de su fixture",
+      "passed": true
+    },
+    {
+      "label": "Empleado no modifica catÃ¡logo",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador crea y edita exclusivamente sede fixture",
+      "passed": true
+    },
+    {
+      "label": "Administrador crea y edita cobertura solo en sede fixture",
+      "passed": true
+    },
+    {
+      "label": "Administrador edita parÃ¡metros productivos solo de sede fixture",
+      "passed": true
+    },
+    {
+      "label": "VersiÃ³n obsoleta de configuraciÃ³n se rechaza",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "VERSION_CONFLICT"
+    },
+    {
+      "label": "Sede fixture desactivada tras comprobar configuraciÃ³n",
+      "passed": true
+    },
+    {
+      "label": "Administrador crea cuenta ficticia con permisos mÃ­nimos explÃ­citos",
+      "passed": true
+    },
+    {
+      "label": "Permiso mÃ­nimo inventory.read permite su lectura",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado limitado no hereda orders",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado limitado no hereda clients",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado limitado no hereda production/plans",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado limitado no hereda products",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado limitado no hereda reports",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Cambio de permisos revoca sesiÃ³n anterior",
+      "passed": true,
+      "expected": 401,
+      "actual": 401,
+      "code": "AUTH_REQUIRED"
+    },
+    {
+      "label": "Array de permisos vacÃ­o no concede permisos por defecto",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador crea campaÃ±a en borrador",
+      "passed": true
+    },
+    {
+      "label": "Administrador transiciÃ³n promocional ACTIVA",
+      "passed": true
+    },
+    {
+      "label": "Administrador transiciÃ³n promocional PAUSADA",
+      "passed": true
+    },
+    {
+      "label": "Administrador transiciÃ³n promocional ACTIVA",
+      "passed": true
+    },
+    {
+      "label": "Administrador transiciÃ³n promocional CANCELADA",
+      "passed": true
+    },
+    {
+      "label": "Empleado no obtiene resultados financieros de campaÃ±a",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador consulta resultados de su campaÃ±a",
+      "passed": true,
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "label": "Empleado Centro: alta de cliente comercial en su sede",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: edita cliente no vinculado",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no accede a historial del cliente CENTRO",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Centro: direcciÃ³n comercial persistente",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no accede a direcciones CENTRO",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Centro: entrada autorizada crea lote",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: entrada idempotente no duplica lote",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no retira lote CENTRO",
+      "passed": true,
+      "expected": [
+        403,
+        404
+      ],
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Centro: ajuste positivo no concedido",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: salida reduce saldo",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: versiÃ³n obsoleta bloqueada",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "VERSION_CONFLICT"
+    },
+    {
+      "label": "Empleado Centro: no modifica habilitaciÃ³n/mÃ­nimo",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador configura inventario CENTRO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: consulta lote de su sede",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: query siteId no cambia alcance del contexto",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: confirma asistido RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: confirmaciÃ³n idempotente RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Pedido ajeno a sede denegado CENTRO/RECOJO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente no hereda pedido de trabajo CENTRO/RECOJO",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "READY no omite preparaciÃ³n CENTRO/RECOJO",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Empleado Centro: registra incidencia RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no cierra incidencia CENTRO/RECOJO",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Incidencia abierta bloquea listo CENTRO/RECOJO",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "INCIDENT_PENDING"
+    },
+    {
+      "label": "Empleado Centro: resuelve incidencia RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: prepara y marca listo RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: cobro y entrega atÃ³micos RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: reintento no duplica cobro RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: PDF protegido RECOJO",
+      "passed": true
+    },
+    {
+      "label": "PDF de otra sede denegado CENTRO/RECOJO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado no anula venta CENTRO/RECOJO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: confirma asistido DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: confirmaciÃ³n idempotente DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Pedido ajeno a sede denegado CENTRO/DELIVERY",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente no hereda pedido de trabajo CENTRO/DELIVERY",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "READY no omite preparaciÃ³n CENTRO/DELIVERY",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Empleado Centro: registra incidencia DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no cierra incidencia CENTRO/DELIVERY",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Incidencia abierta bloquea listo CENTRO/DELIVERY",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "INCIDENT_PENDING"
+    },
+    {
+      "label": "Empleado Centro: resuelve incidencia DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: prepara y marca listo DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: despacha delivery",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: cobro y entrega atÃ³micos DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: reintento no duplica cobro DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: PDF protegido DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "PDF de otra sede denegado CENTRO/DELIVERY",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado no anula venta CENTRO/DELIVERY",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: venta directa autorizada",
+      "passed": true
+    },
+    {
+      "label": "Empleado no registra devoluciÃ³n financiera CENTRO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador anula exclusivamente venta ficticia CENTRO",
+      "passed": true
+    },
+    {
+      "label": "Administrador registra devoluciÃ³n ficticia CENTRO",
+      "passed": true
+    },
+    {
+      "label": "Empleado no aprueba plan CENTRO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador genera y aprueba plan fixture CENTRO",
+      "passed": true
+    },
+    {
+      "label": "Plan de otra sede denegado CENTRO",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Centro: ejecuta asignaciÃ³n aprobada con lote comercial",
+      "passed": true
+    },
+    {
+      "label": "Empleado no cancela plan CENTRO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Centro: reporte operativo filtrado",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: alta de cliente comercial en su sede",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: edita cliente no vinculado",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no accede a historial del cliente NORTE",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Norte: direcciÃ³n comercial persistente",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no accede a direcciones NORTE",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Norte: entrada autorizada crea lote",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: entrada idempotente no duplica lote",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no retira lote NORTE",
+      "passed": true,
+      "expected": [
+        403,
+        404
+      ],
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Norte: ajuste positivo no concedido",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: salida reduce saldo",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: versiÃ³n obsoleta bloqueada",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "VERSION_CONFLICT"
+    },
+    {
+      "label": "Empleado Norte: no modifica habilitaciÃ³n/mÃ­nimo",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador configura inventario NORTE",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: consulta lote de su sede",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: query siteId no cambia alcance del contexto",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: confirma asistido RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: confirmaciÃ³n idempotente RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Pedido ajeno a sede denegado NORTE/RECOJO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente no hereda pedido de trabajo NORTE/RECOJO",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "READY no omite preparaciÃ³n NORTE/RECOJO",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Empleado Norte: registra incidencia RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no cierra incidencia NORTE/RECOJO",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Incidencia abierta bloquea listo NORTE/RECOJO",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "INCIDENT_PENDING"
+    },
+    {
+      "label": "Empleado Norte: resuelve incidencia RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: prepara y marca listo RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: cobro y entrega atÃ³micos RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: reintento no duplica cobro RECOJO",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: PDF protegido RECOJO",
+      "passed": true
+    },
+    {
+      "label": "PDF de otra sede denegado NORTE/RECOJO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado no anula venta NORTE/RECOJO",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: confirma asistido DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: confirmaciÃ³n idempotente DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Pedido ajeno a sede denegado NORTE/DELIVERY",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador en Cliente no hereda pedido de trabajo NORTE/DELIVERY",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "READY no omite preparaciÃ³n NORTE/DELIVERY",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Empleado Norte: registra incidencia DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Otra sede no cierra incidencia NORTE/DELIVERY",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "STATE_CONFLICT"
+    },
+    {
+      "label": "Incidencia abierta bloquea listo NORTE/DELIVERY",
+      "passed": true,
+      "expected": 409,
+      "actual": 409,
+      "code": "INCIDENT_PENDING"
+    },
+    {
+      "label": "Empleado Norte: resuelve incidencia DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: prepara y marca listo DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: despacha delivery",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: cobro y entrega atÃ³micos DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: reintento no duplica cobro DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: PDF protegido DELIVERY",
+      "passed": true
+    },
+    {
+      "label": "PDF de otra sede denegado NORTE/DELIVERY",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado no anula venta NORTE/DELIVERY",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: venta directa autorizada",
+      "passed": true
+    },
+    {
+      "label": "Empleado no registra devoluciÃ³n financiera NORTE",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador anula exclusivamente venta ficticia NORTE",
+      "passed": true
+    },
+    {
+      "label": "Administrador registra devoluciÃ³n ficticia NORTE",
+      "passed": true
+    },
+    {
+      "label": "Empleado no aprueba plan NORTE",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Administrador genera y aprueba plan fixture NORTE",
+      "passed": true
+    },
+    {
+      "label": "Plan de otra sede denegado NORTE",
+      "passed": true,
+      "expected": 404,
+      "actual": 404,
+      "code": "NOT_FOUND"
+    },
+    {
+      "label": "Empleado Norte: ejecuta asignaciÃ³n aprobada con lote comercial",
+      "passed": true
+    },
+    {
+      "label": "Empleado no cancela plan NORTE",
+      "passed": true,
+      "expected": 403,
+      "actual": 403,
+      "code": "ACCESS_DENIED"
+    },
+    {
+      "label": "Empleado Norte: reporte operativo filtrado",
+      "passed": true
+    },
+    {
+      "label": "Cuenta ficticia desactivada; historial conservado",
+      "passed": true
+    },
+    {
+      "label": "Producto fixture desactivado; operaciones conservadas",
+      "passed": true
+    }
+  ],
+  "requests": [
+    {
+      "actor": "public",
+      "path": "public/config",
+      "method": "GET",
+      "status": 200,
+      "ms": 584
+    },
+    {
+      "actor": "public",
+      "path": "public/sites",
+      "method": "GET",
+      "status": 200,
+      "ms": 185
+    },
+    {
+      "actor": "public",
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 274
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 171
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 169
+    },
+    {
+      "actor": "public",
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 257
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 165
+    },
+    {
+      "actor": "public",
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 253
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 160
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 162
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 171
+    },
+    {
+      "actor": "public",
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 190
+    },
+    {
+      "actor": "Cliente control",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 183
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "products",
+      "method": "GET",
+      "status": 200,
+      "ms": 244
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 167
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "inventory/movements",
+      "method": "GET",
+      "status": 200,
+      "ms": 169
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "orders",
+      "method": "GET",
+      "status": 200,
+      "ms": 160
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "sales",
+      "method": "GET",
+      "status": 200,
+      "ms": 152
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "clients",
+      "method": "GET",
+      "status": 200,
+      "ms": 154
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 200,
+      "ms": 144
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "production/config",
+      "method": "GET",
+      "status": 200,
+      "ms": 178
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "incidents",
+      "method": "GET",
+      "status": 200,
+      "ms": 153
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 171
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 198
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 272
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "users",
+      "method": "GET",
+      "status": 200,
+      "ms": 155
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions",
+      "method": "GET",
+      "status": 200,
+      "ms": 165
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions/lots",
+      "method": "GET",
+      "status": 200,
+      "ms": 200
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 185
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "production/observations",
+      "method": "GET",
+      "status": 200,
+      "ms": 154
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "products",
+      "method": "GET",
+      "status": 200,
+      "ms": 186
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 165
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/movements",
+      "method": "GET",
+      "status": 200,
+      "ms": 198
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders",
+      "method": "GET",
+      "status": 200,
+      "ms": 166
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales",
+      "method": "GET",
+      "status": 200,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "clients",
+      "method": "GET",
+      "status": 200,
+      "ms": 156
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 200,
+      "ms": 151
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/config",
+      "method": "GET",
+      "status": 200,
+      "ms": 169
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "incidents",
+      "method": "GET",
+      "status": 200,
+      "ms": 162
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 171
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 616
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 190
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "users",
+      "method": "GET",
+      "status": 403,
+      "ms": 139
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "promotions",
+      "method": "GET",
+      "status": 403,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "promotions/lots",
+      "method": "GET",
+      "status": 403,
+      "ms": 151
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 403,
+      "ms": 165
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/observations",
+      "method": "GET",
+      "status": 403,
+      "ms": 153
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "products",
+      "method": "GET",
+      "status": 200,
+      "ms": 172
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 168
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/movements",
+      "method": "GET",
+      "status": 200,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders",
+      "method": "GET",
+      "status": 200,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales",
+      "method": "GET",
+      "status": 200,
+      "ms": 158
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "clients",
+      "method": "GET",
+      "status": 200,
+      "ms": 156
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 200,
+      "ms": 151
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/config",
+      "method": "GET",
+      "status": 200,
+      "ms": 159
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "incidents",
+      "method": "GET",
+      "status": 200,
+      "ms": 154
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 176
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 169
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 165
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "users",
+      "method": "GET",
+      "status": 403,
+      "ms": 141
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "promotions",
+      "method": "GET",
+      "status": 403,
+      "ms": 154
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "promotions/lots",
+      "method": "GET",
+      "status": 403,
+      "ms": 162
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "reports",
+      "method": "GET",
+      "status": 403,
+      "ms": 150
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/observations",
+      "method": "GET",
+      "status": 403,
+      "ms": 161
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "users",
+      "method": "GET",
+      "status": 403,
+      "ms": 147
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "inventory",
+      "method": "GET",
+      "status": 403,
+      "ms": 141
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "clients",
+      "method": "GET",
+      "status": 403,
+      "ms": 142
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "products",
+      "method": "GET",
+      "status": 403,
+      "ms": 154
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 403,
+      "ms": 164
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "reports",
+      "method": "GET",
+      "status": 403,
+      "ms": 178
+    },
+    {
+      "actor": "Empleado en Cliente",
+      "path": "users",
+      "method": "GET",
+      "status": 403,
+      "ms": 159
+    },
+    {
+      "actor": "Empleado en Cliente",
+      "path": "inventory",
+      "method": "GET",
+      "status": 403,
+      "ms": 150
+    },
+    {
+      "actor": "Empleado en Cliente",
+      "path": "clients",
+      "method": "GET",
+      "status": 403,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado en Cliente",
+      "path": "products",
+      "method": "GET",
+      "status": 403,
+      "ms": 158
+    },
+    {
+      "actor": "Empleado en Cliente",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 403,
+      "ms": 140
+    },
+    {
+      "actor": "Empleado en Cliente",
+      "path": "reports",
+      "method": "GET",
+      "status": 403,
+      "ms": 145
+    },
+    {
+      "actor": "Cliente control",
+      "path": "users",
+      "method": "GET",
+      "status": 403,
+      "ms": 146
+    },
+    {
+      "actor": "Cliente control",
+      "path": "inventory",
+      "method": "GET",
+      "status": 403,
+      "ms": 148
+    },
+    {
+      "actor": "Cliente control",
+      "path": "clients",
+      "method": "GET",
+      "status": 403,
+      "ms": 158
+    },
+    {
+      "actor": "Cliente control",
+      "path": "products",
+      "method": "GET",
+      "status": 403,
+      "ms": 151
+    },
+    {
+      "actor": "Cliente control",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 403,
+      "ms": 168
+    },
+    {
+      "actor": "Cliente control",
+      "path": "reports",
+      "method": "GET",
+      "status": 403,
+      "ms": 164
+    },
+    {
+      "actor": "Empleado sin contexto",
+      "path": "users",
+      "method": "GET",
+      "status": 403,
+      "ms": 153
+    },
+    {
+      "actor": "Empleado sin contexto",
+      "path": "inventory",
+      "method": "GET",
+      "status": 403,
+      "ms": 147
+    },
+    {
+      "actor": "Empleado sin contexto",
+      "path": "clients",
+      "method": "GET",
+      "status": 403,
+      "ms": 169
+    },
+    {
+      "actor": "Empleado sin contexto",
+      "path": "products",
+      "method": "GET",
+      "status": 403,
+      "ms": 159
+    },
+    {
+      "actor": "Empleado sin contexto",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 403,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado sin contexto",
+      "path": "reports",
+      "method": "GET",
+      "status": 403,
+      "ms": 175
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "contexts",
+      "method": "POST",
+      "status": 403,
+      "ms": 172
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "contexts",
+      "method": "POST",
+      "status": 403,
+      "ms": 199
+    },
+    {
+      "actor": "Cliente control",
+      "path": "contexts",
+      "method": "POST",
+      "status": 403,
+      "ms": 160
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "users",
+      "method": "GET",
+      "status": 403,
+      "ms": 159
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "users",
+      "method": "POST",
+      "status": 403,
+      "ms": 167
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sites",
+      "method": "POST",
+      "status": 403,
+      "ms": 154
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "coverage",
+      "method": "POST",
+      "status": 403,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "products",
+      "method": "POST",
+      "status": 403,
+      "ms": 161
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "categories",
+      "method": "POST",
+      "status": 403,
+      "ms": 170
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "promotions",
+      "method": "POST",
+      "status": 403,
+      "ms": 177
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/plans",
+      "method": "POST",
+      "status": 403,
+      "ms": 160
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/observations",
+      "method": "POST",
+      "status": 403,
+      "ms": 149
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "users",
+      "method": "POST",
+      "status": 403,
+      "ms": 152
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sites",
+      "method": "POST",
+      "status": 403,
+      "ms": 157
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "coverage",
+      "method": "POST",
+      "status": 403,
+      "ms": 157
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "products",
+      "method": "POST",
+      "status": 403,
+      "ms": 152
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "categories",
+      "method": "POST",
+      "status": 403,
+      "ms": 162
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "promotions",
+      "method": "POST",
+      "status": 403,
+      "ms": 150
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/plans",
+      "method": "POST",
+      "status": 403,
+      "ms": 162
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/observations",
+      "method": "POST",
+      "status": 403,
+      "ms": 156
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "categories",
+      "method": "POST",
+      "status": 201,
+      "ms": 197
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "products",
+      "method": "POST",
+      "status": 201,
+      "ms": 209
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "products/1f0ce2fa-4e3d-461c-a236-562ee363b90b",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 222
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "products/1f0ce2fa-4e3d-461c-a236-562ee363b90b",
+      "method": "PATCH",
+      "status": 403,
+      "ms": 142
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "sites",
+      "method": "POST",
+      "status": 201,
+      "ms": 217
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "sites/83df7bd8-1d30-4313-9a00-0d8b6cbfda93",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 193
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 143
+    },
+    {
+      "actor": "Administrador sede fixture",
+      "path": "coverage",
+      "method": "POST",
+      "status": 201,
+      "ms": 199
+    },
+    {
+      "actor": "Administrador sede fixture",
+      "path": "coverage/18ccd766-af34-485f-b5be-6081bcda79d3",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 204
+    },
+    {
+      "actor": "Administrador sede fixture",
+      "path": "production/config",
+      "method": "GET",
+      "status": 200,
+      "ms": 155
+    },
+    {
+      "actor": "Administrador sede fixture",
+      "path": "production/config",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 187
+    },
+    {
+      "actor": "Administrador sede fixture",
+      "path": "production/config",
+      "method": "PATCH",
+      "status": 409,
+      "ms": 185
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "sites/83df7bd8-1d30-4313-9a00-0d8b6cbfda93",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 226
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "users",
+      "method": "POST",
+      "status": 201,
+      "ms": 324
+    },
+    {
+      "actor": "public",
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 291
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 157
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 156
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "orders",
+      "method": "GET",
+      "status": 403,
+      "ms": 157
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "clients",
+      "method": "GET",
+      "status": 403,
+      "ms": 174
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "production/plans",
+      "method": "GET",
+      "status": 403,
+      "ms": 211
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "products",
+      "method": "GET",
+      "status": 403,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "reports",
+      "method": "GET",
+      "status": 403,
+      "ms": 164
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "users/29fbaf97-66aa-46ff-bba2-c8d1f637e11d",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 199
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "inventory",
+      "method": "GET",
+      "status": 401,
+      "ms": 139
+    },
+    {
+      "actor": "public",
+      "path": "auth/native/login",
+      "method": "POST",
+      "status": 201,
+      "ms": 280
+    },
+    {
+      "actor": "Empleado sin permisos",
+      "path": "contexts",
+      "method": "POST",
+      "status": 201,
+      "ms": 165
+    },
+    {
+      "actor": "Empleado sin permisos",
+      "path": "inventory",
+      "method": "GET",
+      "status": 403,
+      "ms": 177
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions",
+      "method": "POST",
+      "status": 201,
+      "ms": 237
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions/9875fb24-3487-4864-b088-d83bb979943c/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 217
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions/9875fb24-3487-4864-b088-d83bb979943c/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 217
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions/9875fb24-3487-4864-b088-d83bb979943c/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 226
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions/9875fb24-3487-4864-b088-d83bb979943c/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 193
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "promotions/9875fb24-3487-4864-b088-d83bb979943c/results",
+      "method": "GET",
+      "status": 403,
+      "ms": 159
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "promotions/9875fb24-3487-4864-b088-d83bb979943c/results",
+      "method": "GET",
+      "status": 200,
+      "ms": 164
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "clients",
+      "method": "POST",
+      "status": 201,
+      "ms": 621
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "clients/1a20cecd-d3b9-4553-af9a-8ccc308503c6",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 196
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "clients/1a20cecd-d3b9-4553-af9a-8ccc308503c6/history",
+      "method": "GET",
+      "status": 404,
+      "ms": 172
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "coverage",
+      "method": "GET",
+      "status": 200,
+      "ms": 171
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "clients/1a20cecd-d3b9-4553-af9a-8ccc308503c6/addresses",
+      "method": "POST",
+      "status": 201,
+      "ms": 228
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "clients/1a20cecd-d3b9-4553-af9a-8ccc308503c6/addresses",
+      "method": "GET",
+      "status": 404,
+      "ms": 176
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 207
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 185
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 404,
+      "ms": 202
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 403,
+      "ms": 158
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 218
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 210
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/1f0ce2fa-4e3d-461c-a236-562ee363b90b",
+      "method": "PATCH",
+      "status": 403,
+      "ms": 142
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "inventory/1f0ce2fa-4e3d-461c-a236-562ee363b90b",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 205
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 170
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 148
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 197
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 219
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 189
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 403,
+      "ms": 164
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 404,
+      "ms": 144
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 205
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 200,
+      "ms": 185
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 203
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "incidents",
+      "method": "POST",
+      "status": 201,
+      "ms": 218
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "incidents/cebf2641-bc5d-44fe-bf3e-5d991c9f625f/resolve",
+      "method": "POST",
+      "status": 409,
+      "ms": 221
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 200,
+      "ms": 162
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 213
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "incidents/cebf2641-bc5d-44fe-bf3e-5d991c9f625f/resolve",
+      "method": "POST",
+      "status": 201,
+      "ms": 210
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 200,
+      "ms": 170
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 203
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 200,
+      "ms": 172
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 279
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 200,
+      "ms": 166
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 193
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales/29ad0ce3-1560-4563-b46e-574929eed497/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 175
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales/29ad0ce3-1560-4563-b46e-574929eed497/receipt.pdf",
+      "method": "GET",
+      "status": 403,
+      "ms": 224
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales/29ad0ce3-1560-4563-b46e-574929eed497/annulments",
+      "method": "POST",
+      "status": 403,
+      "ms": 181
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 183
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 261
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 339
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 403,
+      "ms": 160
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 404,
+      "ms": 170
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 213
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 200,
+      "ms": 184
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 228
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "incidents",
+      "method": "POST",
+      "status": 201,
+      "ms": 191
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "incidents/ff9961fb-00b7-4a77-bfd8-e990c7ff3b31/resolve",
+      "method": "POST",
+      "status": 409,
+      "ms": 208
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 200,
+      "ms": 163
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 199
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "incidents/ff9961fb-00b7-4a77-bfd8-e990c7ff3b31/resolve",
+      "method": "POST",
+      "status": 201,
+      "ms": 208
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 200,
+      "ms": 161
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 282
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 200,
+      "ms": 181
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 214
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 200,
+      "ms": 167
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 820
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 200,
+      "ms": 183
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 232
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales/bd68c368-18f4-4469-a329-c0ccb062c178/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 174
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales/bd68c368-18f4-4469-a329-c0ccb062c178/receipt.pdf",
+      "method": "GET",
+      "status": 403,
+      "ms": 210
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales/bd68c368-18f4-4469-a329-c0ccb062c178/annulments",
+      "method": "POST",
+      "status": 403,
+      "ms": 160
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 192
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 244
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales/a3ff96d6-770d-44e4-8d44-627bfb6eb7b6/refund",
+      "method": "POST",
+      "status": 403,
+      "ms": 180
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "sales/a3ff96d6-770d-44e4-8d44-627bfb6eb7b6/annulments",
+      "method": "POST",
+      "status": 201,
+      "ms": 220
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "sales/a3ff96d6-770d-44e4-8d44-627bfb6eb7b6/refund",
+      "method": "POST",
+      "status": 201,
+      "ms": 209
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "production/plans",
+      "method": "POST",
+      "status": 201,
+      "ms": 609
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/plans/c8bb3bc5-5c60-4f91-ae8f-995037248fdd/approve",
+      "method": "POST",
+      "status": 403,
+      "ms": 152
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "production/plans/c8bb3bc5-5c60-4f91-ae8f-995037248fdd/approve",
+      "method": "POST",
+      "status": 201,
+      "ms": 219
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/plans/c8bb3bc5-5c60-4f91-ae8f-995037248fdd",
+      "method": "GET",
+      "status": 404,
+      "ms": 154
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/plans/c8bb3bc5-5c60-4f91-ae8f-995037248fdd/execute",
+      "method": "POST",
+      "status": 201,
+      "ms": 209
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "production/plans/c8bb3bc5-5c60-4f91-ae8f-995037248fdd",
+      "method": "GET",
+      "status": 200,
+      "ms": 161
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/plans/c8bb3bc5-5c60-4f91-ae8f-995037248fdd/cancel",
+      "method": "POST",
+      "status": 403,
+      "ms": 154
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 180
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "clients",
+      "method": "POST",
+      "status": 201,
+      "ms": 204
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "clients/87ad055d-0b4f-4e1a-b159-d25c8cf4acbb",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 203
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "clients/87ad055d-0b4f-4e1a-b159-d25c8cf4acbb/history",
+      "method": "GET",
+      "status": 404,
+      "ms": 170
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "coverage",
+      "method": "GET",
+      "status": 200,
+      "ms": 158
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "clients/87ad055d-0b4f-4e1a-b159-d25c8cf4acbb/addresses",
+      "method": "POST",
+      "status": 201,
+      "ms": 207
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "clients/87ad055d-0b4f-4e1a-b159-d25c8cf4acbb/addresses",
+      "method": "GET",
+      "status": 404,
+      "ms": 166
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 193
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 168
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 404,
+      "ms": 190
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 403,
+      "ms": 147
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 203
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 204
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory/1f0ce2fa-4e3d-461c-a236-562ee363b90b",
+      "method": "PATCH",
+      "status": 403,
+      "ms": 144
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "inventory/1f0ce2fa-4e3d-461c-a236-562ee363b90b",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 201
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 152
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "inventory",
+      "method": "GET",
+      "status": 200,
+      "ms": 153
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 181
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 235
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 200
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 403,
+      "ms": 160
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 404,
+      "ms": 156
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 184
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 200,
+      "ms": 167
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 203
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "incidents",
+      "method": "POST",
+      "status": 201,
+      "ms": 216
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "incidents/176335e0-4eff-4733-a4f6-f350ebc5ef99/resolve",
+      "method": "POST",
+      "status": 409,
+      "ms": 195
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 200,
+      "ms": 227
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 191
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "incidents/176335e0-4eff-4733-a4f6-f350ebc5ef99/resolve",
+      "method": "POST",
+      "status": 201,
+      "ms": 204
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 200,
+      "ms": 186
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 204
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 200,
+      "ms": 174
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 247
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 200,
+      "ms": 176
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 181
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales/6e331024-6c44-4ed3-889d-50c18e5d8462/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 170
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales/6e331024-6c44-4ed3-889d-50c18e5d8462/receipt.pdf",
+      "method": "GET",
+      "status": 403,
+      "ms": 218
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales/6e331024-6c44-4ed3-889d-50c18e5d8462/annulments",
+      "method": "POST",
+      "status": 403,
+      "ms": 157
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 194
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 260
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders",
+      "method": "POST",
+      "status": 201,
+      "ms": 184
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 403,
+      "ms": 143
+    },
+    {
+      "actor": "Administrador en Cliente",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 404,
+      "ms": 168
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 187
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 200,
+      "ms": 167
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 212
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "incidents",
+      "method": "POST",
+      "status": 201,
+      "ms": 183
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "incidents/dc60659e-dfdb-4423-a360-d59de3bb1534/resolve",
+      "method": "POST",
+      "status": 409,
+      "ms": 186
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 200,
+      "ms": 166
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5/commands",
+      "method": "POST",
+      "status": 409,
+      "ms": 189
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "incidents/dc60659e-dfdb-4423-a360-d59de3bb1534/resolve",
+      "method": "POST",
+      "status": 201,
+      "ms": 209
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 200,
+      "ms": 172
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 201
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 200,
+      "ms": 171
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5/commands",
+      "method": "POST",
+      "status": 201,
+      "ms": 213
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 200,
+      "ms": 160
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 224
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 200,
+      "ms": 190
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 203
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales/855a0c9e-b912-4b0b-9b7b-eebe3d1f33c6/receipt.pdf",
+      "method": "GET",
+      "status": 200,
+      "ms": 262
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "sales/855a0c9e-b912-4b0b-9b7b-eebe3d1f33c6/receipt.pdf",
+      "method": "GET",
+      "status": 403,
+      "ms": 608
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales/855a0c9e-b912-4b0b-9b7b-eebe3d1f33c6/annulments",
+      "method": "POST",
+      "status": 403,
+      "ms": 144
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "quotes",
+      "method": "POST",
+      "status": 201,
+      "ms": 198
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales",
+      "method": "POST",
+      "status": 201,
+      "ms": 280
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "sales/824642b5-3950-49d5-adf6-25096ea1aa7f/refund",
+      "method": "POST",
+      "status": 403,
+      "ms": 156
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "sales/824642b5-3950-49d5-adf6-25096ea1aa7f/annulments",
+      "method": "POST",
+      "status": 201,
+      "ms": 348
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "sales/824642b5-3950-49d5-adf6-25096ea1aa7f/refund",
+      "method": "POST",
+      "status": 201,
+      "ms": 203
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "production/plans",
+      "method": "POST",
+      "status": 201,
+      "ms": 521
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/plans/1eb180d1-f01d-4c25-9e54-91242f24b2ce/approve",
+      "method": "POST",
+      "status": 403,
+      "ms": 149
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "production/plans/1eb180d1-f01d-4c25-9e54-91242f24b2ce/approve",
+      "method": "POST",
+      "status": 201,
+      "ms": 212
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "production/plans/1eb180d1-f01d-4c25-9e54-91242f24b2ce",
+      "method": "GET",
+      "status": 404,
+      "ms": 298
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/plans/1eb180d1-f01d-4c25-9e54-91242f24b2ce/execute",
+      "method": "POST",
+      "status": 201,
+      "ms": 238
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "production/plans/1eb180d1-f01d-4c25-9e54-91242f24b2ce",
+      "method": "GET",
+      "status": 200,
+      "ms": 153
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "production/plans/1eb180d1-f01d-4c25-9e54-91242f24b2ce/cancel",
+      "method": "POST",
+      "status": 403,
+      "ms": 144
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "reports",
+      "method": "GET",
+      "status": 200,
+      "ms": 166
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "orders/01776b9f-5672-4c8b-b60b-a969b4fdf4ff",
+      "method": "GET",
+      "status": 200,
+      "ms": 178
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "orders/a2543ef2-7142-4f98-b926-ed700e4f5a11",
+      "method": "GET",
+      "status": 200,
+      "ms": 174
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "orders/513cc67e-62cb-4174-ac77-a276a44c1091",
+      "method": "GET",
+      "status": 200,
+      "ms": 157
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "orders/f55ff75e-6ab7-493d-875f-43e24e7cddf5",
+      "method": "GET",
+      "status": 200,
+      "ms": 161
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "production/plans/c8bb3bc5-5c60-4f91-ae8f-995037248fdd",
+      "method": "GET",
+      "status": 200,
+      "ms": 144
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "production/plans/1eb180d1-f01d-4c25-9e54-91242f24b2ce",
+      "method": "GET",
+      "status": 200,
+      "ms": 148
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "users/29fbaf97-66aa-46ff-bba2-c8d1f637e11d",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 221
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "clients/1a20cecd-d3b9-4553-af9a-8ccc308503c6",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 181
+    },
+    {
+      "actor": "Administrador Norte",
+      "path": "clients/87ad055d-0b4f-4e1a-b159-d25c8cf4acbb",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 200
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "products/1f0ce2fa-4e3d-461c-a236-562ee363b90b",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 243
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "categories/743ad84d-92f9-4b50-8129-b3cee09037de",
+      "method": "PATCH",
+      "status": 200,
+      "ms": 204
+    },
+    {
+      "actor": "Administrador Centro",
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 201,
+      "ms": 155
+    },
+    {
+      "actor": "Empleado Centro",
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 201,
+      "ms": 157
+    },
+    {
+      "actor": "Empleado Norte",
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 201,
+      "ms": 178
+    },
+    {
+      "actor": "Cliente control",
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 201,
+      "ms": 151
+    },
+    {
+      "actor": "Empleado limitado",
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 401,
+      "ms": 157
+    },
+    {
+      "actor": "Empleado sin permisos",
+      "path": "auth/logout",
+      "method": "POST",
+      "status": 401,
+      "ms": 150
+    }
+  ],
+  "passed": true,
+  "coverage": {
+    "status": "Subcasos específicos; no aprobación integral de requisitos o escenarios",
+    "requirements": [
+      "CTX-RF-02",
+      "CTX-RF-03",
+      "CTX-RF-04",
+      "CTX-RF-05",
+      "CTX-RF-06",
+      "CTX-RF-07",
+      "CTX-RF-08",
+      "CTX-RF-13",
+      "CTX-RF-14",
+      "CTX-RF-15",
+      "CTX-RF-17",
+      "CTX-RF-18",
+      "CTX-RF-21",
+      "CTX-RF-22",
+      "CTX-RF-23",
+      "CTX-RF-24",
+      "CTX-RF-25",
+      "CTX-RF-26",
+      "CTX-RF-27",
+      "CTX-RF-28",
+      "CTX-RF-29",
+      "CTX-RF-32",
+      "CTX-RF-33",
+      "CTX-RF-34",
+      "CTX-RF-35",
+      "CTX-RF-36",
+      "CTX-RF-37",
+      "CTX-RF-38"
+    ],
+    "rules": [
+      "RN-01",
+      "RN-02",
+      "RN-03",
+      "RN-04",
+      "RN-07",
+      "RN-09",
+      "RN-10",
+      "RN-11",
+      "RN-13",
+      "RN-14",
+      "RN-15",
+      "RN-16",
+      "RN-17",
+      "RN-18",
+      "RN-20",
+      "RN-21",
+      "RN-22"
+    ],
+    "tests": [
+      "TST-01",
+      "TST-02",
+      "TST-04",
+      "TST-05",
+      "TST-06",
+      "TST-08",
+      "TST-09",
+      "TST-14",
+      "TST-15",
+      "TST-16"
+    ]
+  },
+  "metadataNote": "La cobertura se precisó después de la ejecución; fechas, solicitudes y resultados originales conservados. Los intentos fallidos no prueban los pasos posteriores."
+}

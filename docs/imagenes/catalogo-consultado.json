@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-07T01:45:25.059Z",
+  "origin": "https://panaderiabarrios.onrender.com/api/v1/",
+  "scope": "Productos públicos activos de todas las sedes públicas; no incluye fixtures desactivados ni catálogo privado",
+  "items": [
+    {
+      "id": "4e2dd0d3-1e77-4718-958f-c5ae8d52188e",
+      "code": "ALF-CLA",
+      "name": "Alfajor",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "6d5e0593-12d4-4e6b-a04e-06e7175ebc63",
+      "code": "CAF-AME",
+      "name": "Café americano",
+      "kind": "ADQUIRIDO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "8d8aecdc-53a3-4b86-b65a-b710adcf26f4",
+      "code": "CHO-CAL",
+      "name": "Chocolate caliente",
+      "kind": "ADQUIRIDO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "8d4887fa-e5db-48e8-b4e7-be46b4978c93",
+      "code": "PAN-CHI",
+      "name": "Ciabatta",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "a4c47487-8d6a-4378-92df-aca460b1381e",
+      "code": "CRO-CLA",
+      "name": "Croissant",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "b4d2dfd5-5c43-4047-a880-e41b061fd9c7",
+      "code": "PACK-DES",
+      "name": "Desayuno para compartir",
+      "kind": "PACK",
+      "description": "Pack sin stock propio; su disponibilidad depende de sus componentes.",
+      "components": [
+        {
+          "productId": "1cf8cb72-88d2-4b67-a5c8-ceff3797f25f",
+          "name": "Pan francés",
+          "quantityPerUnit": "4.000"
+        },
+        {
+          "productId": "a4c47487-8d6a-4378-92df-aca460b1381e",
+          "name": "Croissant",
+          "quantityPerUnit": "2.000"
+        },
+        {
+          "productId": "6d5e0593-12d4-4e6b-a04e-06e7175ebc63",
+          "name": "Café americano",
+          "quantityPerUnit": "1.000"
+        }
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": "0d586770-e173-4b65-86cc-a9f80551e79d",
+      "code": "EMP-POL",
+      "name": "Empanada de pollo",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "4839a887-fa23-4a9b-9b1e-f7f264036c69",
+      "code": "EMP-QUE",
+      "name": "Empanada de queso",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "09fadfb8-580e-4e4d-911b-fd6e498543bf",
+      "code": "GAL-AVE",
+      "name": "Galleta de avena",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "02bfe60f-ce84-4cca-8fd6-e957a1b2ae62",
+      "code": "JUG-NAR",
+      "name": "Jugo de naranja",
+      "kind": "ADQUIRIDO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "c7dac1c8-d606-4a5f-87b0-8b5a57326e61",
+      "code": "PACK-FAM",
+      "name": "La mesa familiar",
+      "kind": "PACK",
+      "description": "Pack sin stock propio; su disponibilidad depende de sus componentes.",
+      "components": [
+        {
+          "productId": "1cf8cb72-88d2-4b67-a5c8-ceff3797f25f",
+          "name": "Pan francés",
+          "quantityPerUnit": "10.000"
+        },
+        {
+          "productId": "2a1b9746-4402-4c2c-b834-6aec672e5178",
+          "name": "Pan integral",
+          "quantityPerUnit": "4.000"
+        }
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": "3a5c740f-c070-49c9-8599-32f0cc053586",
+      "code": "MUF-CHO",
+      "name": "Muffin de chocolate",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "3bb4dc64-3105-4bfd-8d75-a5deb164ed70",
+      "code": "PAN-YEM",
+      "name": "Pan de yema",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "1cf8cb72-88d2-4b67-a5c8-ceff3797f25f",
+      "code": "PAN-FRA",
+      "name": "Pan francés",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "2a1b9746-4402-4c2c-b834-6aec672e5178",
+      "code": "PAN-INT",
+      "name": "Pan integral",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "80eb44d1-c845-462b-978f-76eb1f711347",
+      "code": "PACK-DUL",
+      "name": "Pausa dulce",
+      "kind": "PACK",
+      "description": "Pack sin stock propio; su disponibilidad depende de sus componentes.",
+      "components": [
+        {
+          "productId": "3a5c740f-c070-49c9-8599-32f0cc053586",
+          "name": "Muffin de chocolate",
+          "quantityPerUnit": "2.000"
+        },
+        {
+          "productId": "09fadfb8-580e-4e4d-911b-fd6e498543bf",
+          "name": "Galleta de avena",
+          "quantityPerUnit": "2.000"
+        }
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": "0253503e-587f-416e-8d48-087182aad00f",
+      "code": "PIZ-IND",
+      "name": "Pizza individual",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "d248822c-cccd-4de9-8acc-9869108f02eb",
+      "code": "TOR-POR",
+      "name": "Porción de torta",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "154e6ddf-a161-4261-9c54-54f4f49df76b",
+      "code": "TST-90E1D165",
+      "name": "Prueba integrada 90e1d165",
+      "kind": "ELABORADO",
+      "description": "",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "f7c2aa76-761d-4ccd-a09d-c53dabb4bacb",
+      "code": "TST-B206B275A",
+      "name": "Prueba procesos b206b275A",
+      "kind": "ELABORADO",
+      "description": "",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "dfc22e60-3d39-4e6f-b1b6-6bd21ebcbc4e",
+      "code": "TST-B206B275B",
+      "name": "Prueba procesos b206b275B",
+      "kind": "ELABORADO",
+      "description": "",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "2b2dd3a4-a722-4a9d-ac55-9fa988b96a7b",
+      "code": "TST-B206B275P",
+      "name": "Prueba procesos b206b275P",
+      "kind": "PACK",
+      "description": "",
+      "components": [
+        {
+          "productId": "f7c2aa76-761d-4ccd-a09d-c53dabb4bacb",
+          "name": "Prueba procesos b206b275A",
+          "quantityPerUnit": "3.000"
+        },
+        {
+          "productId": "dfc22e60-3d39-4e6f-b1b6-6bd21ebcbc4e",
+          "name": "Prueba procesos b206b275B",
+          "quantityPerUnit": "2.000"
+        }
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": "04359813-4100-4b14-b840-2768f1b3ee4e",
+      "code": "KEK-VAIN",
+      "name": "Queque de vainilla",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    },
+    {
+      "id": "6574d6dd-341a-4e5b-b1fc-4d1209ccc78a",
+      "code": "ROL-CAN",
+      "name": "Roll de canela",
+      "kind": "ELABORADO",
+      "description": "Producto del catálogo de ejemplo. Consulta su disponibilidad según la sede y modalidad.",
+      "components": [],
+      "imageUrl": null
+    }
+  ]
+}

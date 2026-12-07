@@ -1,5 +1,7 @@
 # Pruebas y criterios de aceptación
 
+Actualización 1.4.5: [auditoría de administrador y empleados](../docs/evidencia/verificacion_roles.md), API pública 234/234; interfaz 63 aprobadas y dos fallidas por QA-STAFF-01 (edición de cliente devuelve 422, reproducido en Centro/Norte). Los recorridos de pedido asistido hasta entrega/cobro completaron en ambas sedes. El fallo funcional queda abierto; no aprobar edición de CTX-RF-21/PB-13 ni cierre PB-25 por las lecturas previas de módulos. Las tablas siguientes conservan escenarios normativos y las secciones de ejecuciones previas sus resultados históricos.
+
 Fundamento: EX de los 45 escenarios del grafo y curso; DT de pruebas reales.
 Los informes de ejecución vigentes y sus límites se enlazan al final. Las tablas conservan identidad/resultado esperado; Pendiente significa que el recorrido integral todavía no está certificado, aunque existan subcasos reales.
 
@@ -224,3 +226,13 @@ DEC-21: la instrumentación directa utiliza ABI de librerías compartidas que R8
 [Resultado actual](../docs/evidencia/android-release/results.json): tres pruebas Kotlin y una Capacitor aprobadas contra Render sobre los APK firmados sin ofuscación de build.json. Kotlin comprueba salud/catálogo, identidad propia/Keystore/contexto, cotización/pedido/idempotencia/entrega/cobro/PDF y UI de operaciones; Capacitor comprueba recursos web, puente sin bearer JS, cuenta y logout. Se conservaron los fallos de R8, los tres casos fallidos por red/UID del laboratorio y los avisos ANR de System UI. Los dos informes instrumentados y la recuperación visual tienen fechas/hashes propios; la consolidación no fabrica una sola ejecución limpia.
 
 Ambas pantallas iniciales actuales fueron capturadas y revisadas sin ANR después de cerrar solo el aviso observado del emulador. No se repitieron cobros para recuperar imágenes. adb root revocado (uid 2000), fixtures retirados, emulador detenido. Google web público y dos clientes Android están configurados; proveedor interactivo/recuperación y dispositivo/impresora físicos conservan sus pruebas propias pendientes. No se aprueban todos los ESC/TST ni CAL-02 por estas cuatro pruebas.
+
+
+## Imágenes genéricas públicas — 1.4.6
+
+DEC-22 autoriza sustituir todas las imágenes visibles por genéricas; la correspondencia exacta queda para revisión del titular. [Asignación](../docs/imagenes/asignacion-resultado.json): 24 productos, 18 imágenes, campos comerciales y composición preservados. [Verificación pública](../docs/imagenes/verificacion.json): 123 comprobaciones aprobadas (hash/contenido de las 18 imágenes, catálogo completo Centro/escritorio y Norte/móvil, detalle de un producto por sede, sin imágenes fallidas ni errores JS). Capturas revisadas y límites en [índice de imágenes](../docs/imagenes/README.md). No hay nueva prueba APK, Google ni aprobación integral de CTX-RF-08/10/39. QA-STAFF-01 continúa abierto.
+
+
+## Regresión de imágenes en APK Capacitor — 1.4.7
+
+[Corrección y evidencia](../docs/evidencia/capacitor-images/README.md): CORP aislaba imágenes públicas del origen local del WebView. Antes: navegador con origen local bloqueó imagen real (NotSameOrigin); primer intento Android no concluyente por consulta DOM y se conserva. Después: tres regresiones HTTP nuevas, suite completa 24 API/nueve web y build API aprobados; CI 47735309839 sobre b717a07 aprobada. Un JUnit de catálogo paginado, decodificación y detalle pasa sobre el APK release distribuido sin modificar; se verifica igualdad del total recorrido con API. La captura fue recuperada/revisada tras cerrar solo el ANR observado de System UI del emulador. No es prueba Google, Kotlin ni teléfono físico. La batería general Capacitor filtra BridgeIntegrationTest; esta regresión de imágenes usa el ejecutor dedicado check-capacitor-images.mjs y no cambia sus supuestos debug.

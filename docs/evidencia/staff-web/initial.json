@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07T01:05:20.269Z",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "scope": "Interfaz real: administrador y empleados Centro/Norte; lecturas, límites visibles, producto/cliente/inventario/pedido/preparación/listo/cobro y experiencia. No modifica cuentas reales ni certifica todos los editores/variantes/Android.",
+  "checks": [
+    {
+      "label": "Administrador: selector solo ofrece sedes autorizadas",
+      "passed": false
+    },
+    {
+      "label": "Recorrido UI interrumpido",
+      "passed": false,
+      "error": "Administrador: selector solo ofrece sedes autorizadas"
+    }
+  ],
+  "errors": [],
+  "httpFailures": [],
+  "passed": false
+}

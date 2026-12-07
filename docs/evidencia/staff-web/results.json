@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-07T01:13:44.882Z",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "scope": "Interfaz real: administrador y empleados Centro/Norte; lecturas, límites visibles, producto/cliente/inventario/pedido/preparación/listo/cobro y experiencia. No modifica cuentas reales ni certifica todos los editores/variantes/Android.",
+  "checks": [
+    {
+      "label": "Administrador: selector solo ofrece sedes autorizadas",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable pedidos",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable inventario",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable clientes",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable ventas",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable produccion",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable productos",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable usuarios",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable sedes",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable promociones",
+      "passed": true
+    },
+    {
+      "label": "Administrador: lectura usable reportes",
+      "passed": true
+    },
+    {
+      "label": "Administrador: alta de producto desde formulario real",
+      "passed": true
+    },
+    {
+      "label": "Administrador: edición de precio persistida desde interfaz",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: selector solo ofrece sedes autorizadas",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: lectura usable pedidos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: lectura usable inventario",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: lectura usable clientes",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: lectura usable ventas",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: lectura usable produccion",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: lectura usable reportes",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: no ofrece módulos administrativos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: no ofrece reporte financiero",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: URL administrativa bloqueada usuarios",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: URL administrativa bloqueada productos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: URL administrativa bloqueada promociones",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: URL administrativa bloqueada sedes",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: URL administrativa bloqueada produccion/configuracion",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: entrada de inventario desde formulario, sede correcta",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: oculta ajustes no concedidos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: alta de cliente comercial desde UI",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: edita cliente desde UI",
+      "passed": false,
+      "error": "clients/c3821d3e-6301-42f2-96a4-a202c4ffba9e:HTTP_422:VALIDATION_ERROR"
+    },
+    {
+      "label": "Empleado Centro: pedido asistido confirmado desde UI",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: no ofrece cancelación administrativa",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: transición UI Iniciar preparación",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: transición UI Marcar listo",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: cobro ficticio y entrega desde UI",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: no ofrece anulación de venta",
+      "passed": true
+    },
+    {
+      "label": "Empleado Centro: experiencia Cliente no conserva acceso de trabajo",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: selector solo ofrece sedes autorizadas",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: lectura usable pedidos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: lectura usable inventario",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: lectura usable clientes",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: lectura usable ventas",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: lectura usable produccion",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: lectura usable reportes",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: no ofrece módulos administrativos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: no ofrece reporte financiero",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: URL administrativa bloqueada usuarios",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: URL administrativa bloqueada productos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: URL administrativa bloqueada promociones",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: URL administrativa bloqueada sedes",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: URL administrativa bloqueada produccion/configuracion",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: entrada de inventario desde formulario, sede correcta",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: oculta ajustes no concedidos",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: alta de cliente comercial desde UI",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: edita cliente desde UI",
+      "passed": false,
+      "error": "clients/8f07f614-fb8f-4ae0-9d05-27b1b44bee34:HTTP_422:VALIDATION_ERROR"
+    },
+    {
+      "label": "Empleado Norte: pedido asistido confirmado desde UI",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: no ofrece cancelación administrativa",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: transición UI Iniciar preparación",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: transición UI Marcar listo",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: cobro ficticio y entrega desde UI",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: no ofrece anulación de venta",
+      "passed": true
+    },
+    {
+      "label": "Empleado Norte: experiencia Cliente no conserva acceso de trabajo",
+      "passed": true
+    },
+    {
+      "label": "Sin errores JavaScript durante los recorridos",
+      "passed": true
+    },
+    {
+      "label": "Producto UI desactivado; historial conservado",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "httpFailures": [
+    {
+      "role": "Empleado Centro",
+      "path": "/api/v1/clients/c3821d3e-6301-42f2-96a4-a202c4ffba9e",
+      "method": "PATCH",
+      "status": 422
+    },
+    {
+      "role": "Empleado Norte",
+      "path": "/api/v1/clients/8f07f614-fb8f-4ae0-9d05-27b1b44bee34",
+      "method": "PATCH",
+      "status": 422
+    }
+  ],
+  "passed": false
+}

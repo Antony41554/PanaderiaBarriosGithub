@@ -64,6 +64,7 @@ const configurations = [
     app: "apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk",
     test: "apps/mobile/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
     email: "cliente3@barrios.example",
+    testClass: "pe.barrios.panaderia.BridgeIntegrationTest",
     expected: 1,
   },
 ]
@@ -172,6 +173,7 @@ try {
             "instrument",
             "-w",
             "-r",
+            ...(c.testClass ? ["-e", "class", c.testClass] : []),
             `${c.package}.test/androidx.test.runner.AndroidJUnitRunner`,
           ],
           undefined,

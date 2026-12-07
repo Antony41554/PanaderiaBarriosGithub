@@ -1,0 +1,172 @@
+{
+  "authorization": "Usuario solicita cambiar todas por imágenes genéricas de internet y corregirá correspondencia al final. Incluye packs y todo producto visible; no cambia recetas ni cantidades.",
+  "defaultPhoto": 9678751,
+  "products": {
+    "CAF-AME": 15920113,
+    "CHO-CAL": 36010230,
+    "PAN-CHI": 7630753,
+    "CRO-CLA": 25747196,
+    "GAL-AVE": 14839145,
+    "JUG-NAR": 4443515,
+    "MUF-CHO": 8251003,
+    "PAN-INT": 36353181,
+    "PIZ-IND": 10577007,
+    "TOR-POR": 19526787,
+    "KEK-VAIN": 30632225,
+    "ROL-CAN": 33626999,
+    "ALF-CLA": 17553044,
+    "EMP-POL": 12917880,
+    "EMP-QUE": 8279711,
+    "PAN-FRA": 30537815,
+    "PAN-YEM": 30537815,
+    "PACK-DES": 1510684,
+    "PACK-FAM": 9678751,
+    "PACK-DUL": 8251003
+  },
+  "photos": [
+    {
+      "photoId": 15920113,
+      "sourcePage": "https://www.pexels.com/photo/cup-of-black-coffee-15920113/",
+      "author": "Maxim Chizhevsky",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/15920113/pexels-photo-15920113.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 36010230,
+      "sourcePage": "https://www.pexels.com/photo/cozy-ceramic-cup-of-hot-chocolate-36010230/",
+      "author": "azra melek",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/36010230/pexels-photo-36010230.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 7630753,
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-ciabatta-7630753/",
+      "author": "Marina Leonova",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/7630753/pexels-photo-7630753.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 25747196,
+      "sourcePage": "https://www.pexels.com/photo/close-up-of-two-croissants-and-butter-on-a-plate-25747196/",
+      "author": "Nunun Dy",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/25747196/pexels-photo-25747196.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 14839145,
+      "sourcePage": "https://www.pexels.com/photo/cookies-on-baking-tray-14839145/",
+      "author": "Sarah Films",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/14839145/pexels-photo-14839145.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 4443515,
+      "sourcePage": "https://www.pexels.com/photo/person-holding-glass-with-orange-juice-4443515/",
+      "author": "Polina Tankilevitch",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/4443515/pexels-photo-4443515.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 8251003,
+      "sourcePage": "https://www.pexels.com/photo/close-up-of-chocolate-muffins-in-a-basket-8251003/",
+      "author": "Julia Filirovska",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/8251003/pexels-photo-8251003.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 36353181,
+      "sourcePage": "https://www.pexels.com/photo/artisan-whole-wheat-bread-on-rustic-paper-36353181/",
+      "author": "Sabine Freiberger",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/36353181/pexels-photo-36353181.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 10577007,
+      "sourcePage": "https://www.pexels.com/photo/close-up-photo-of-delicious-pizza-10577007/",
+      "author": "TUBARONES PHOTOGRAPHY",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/10577007/pexels-photo-10577007.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 19526787,
+      "sourcePage": "https://www.pexels.com/photo/cake-on-plate-19526787/",
+      "author": "Yulia Oliinychenko",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/19526787/pexels-photo-19526787.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 30632225,
+      "sourcePage": "https://www.pexels.com/photo/close-up-of-glazed-vanilla-pound-cake-30632225/",
+      "author": "Natalia Olivera",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/30632225/pexels-photo-30632225.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 33626999,
+      "sourcePage": "https://www.pexels.com/photo/delicious-homemade-cinnamon-roll-close-up-33626999/",
+      "author": "Anhelina Vasylyk",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/33626999/pexels-photo-33626999.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 17553044,
+      "sourcePage": "https://www.pexels.com/photo/homemade-cookies-on-a-plate-17553044/",
+      "author": "Mao Batista",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/17553044/pexels-photo-17553044.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 12917880,
+      "sourcePage": "https://www.pexels.com/photo/cooked-empanadas-on-the-table-12917880/",
+      "author": "Andrea Mercado",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/12917880/pexels-photo-12917880.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 8279711,
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-an-empanada-on-a-plate-8279711/",
+      "author": "Los Muertos Crew",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/8279711/pexels-photo-8279711.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 30537815,
+      "sourcePage": "https://www.pexels.com/photo/close-up-of-freshly-baked-bread-rolls-30537815/",
+      "author": null,
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/30537815/pexels-photo-30537815.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 1510684,
+      "sourcePage": "https://www.pexels.com/photo/croissant-with-butter-1510684/",
+      "author": "Valeria Boltneva",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/1510684/pexels-photo-1510684.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "photoId": 9678751,
+      "sourcePage": "https://www.pexels.com/photo/overhead-shot-of-loaves-of-bread-9678751/",
+      "author": "Alla Zhuk",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "downloadUrl": "https://images.pexels.com/photos/9678751/pexels-photo-9678751.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    }
+  ]
+}

@@ -13,6 +13,8 @@ expresamente fijados por RN-23 sí se conservan. Marca/títulos y texto operativ
 con jerarquía clara, fuentes legibles y recursos propios o autorizados.
 No inventar reseñas, fotografías del negocio, premios o cifras.
 
+AC DEC-22: el titular autoriza imágenes genéricas de internet para todos los productos visibles y corregirá su correspondencia al final; la coincidencia exacta de presentación o composición de packs no es puerta previa de esta sustitución. Conservar fuentes/licencias y no presentarlas como fotografías propias del negocio. [Asignación efectiva y verificación](../docs/imagenes/README.md): fotografías almacenadas por la aplicación, no dependencias de hotlink en las tarjetas; recetas y cantidades permanecen iguales.
+
 Experiencia comercial: descubrimiento y compra. Trabajo: precisión, rapidez,
 tablas/listas escaneables y filtros. Misma marca y componentes, distinta densidad.
 Organizar por tareas del usuario, sin nombres de tablas ni detalles internos.

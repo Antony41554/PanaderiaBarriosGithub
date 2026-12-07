@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-07T01:49:48.245137+00:00",
+  "dateLocal": "2026-12-06 America/Lima",
+  "scope": "Preselección web para productos públicos activos de todas las sedes; no es cambio de catálogo ni aprobación visual. Referencias por ficha descriptiva: no se inspeccionaron visualmente todos los archivos originales.",
+  "catalogSnapshot": "catalogo-consultado.json",
+  "counts": {
+    "publicProducts": 24,
+    "exampleProducts": 20,
+    "individualCandidates": 17,
+    "candidatesWithIdentifiedLicense": 16,
+    "referenceWithoutConfirmedLicense": 1,
+    "packsRequiringComposition": 3,
+    "testFixturesExcluded": 4
+  },
+  "licensePolicy": "Pexels: revisar licencia enlazada; permite uso y modificación sin atribución obligatoria, con restricciones como no sugerir respaldo. Commons: cumplir atribución/licencia y declarar cambios; BY-SA también condiciona las adaptaciones. Ninguna selección demuestra que la foto sea del negocio.",
+  "items": [
+    {
+      "code": "ALF-CLA",
+      "name": "Alfajor",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alfajor_Peru.jpg",
+      "author": "LWYang",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Alfajores peruanos; encuadre ancho. Identificar como foto referencial y acreditar autor y recorte."
+    },
+    {
+      "code": "CAF-AME",
+      "name": "Café americano",
+      "kind": "ADQUIRIDO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/cup-of-black-coffee-15920113/",
+      "author": "Maxim Chizhevsky",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Café negro visto desde arriba; sin leche. Revisar recorte de la foto vertical."
+    },
+    {
+      "code": "CHO-CAL",
+      "name": "Chocolate caliente",
+      "kind": "ADQUIRIDO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/cozy-ceramic-cup-of-hot-chocolate-36010230/",
+      "author": "azra melek",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Chocolate en taza cerámica; evitar que el recorte elimine la taza."
+    },
+    {
+      "code": "PAN-CHI",
+      "name": "Ciabatta",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-ciabatta-7630753/",
+      "author": "Marina Leonova",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Ciabattas rústicas sobre fondo neutro, formato horizontal."
+    },
+    {
+      "code": "CRO-CLA",
+      "name": "Croissant",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/close-up-of-two-croissants-and-butter-on-a-plate-25747196/",
+      "author": "Nunun Dy",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Dos croissants con mantequilla; centrar en la pieza y no sugerir acompañamientos incluidos."
+    },
+    {
+      "code": "PACK-DES",
+      "name": "Desayuno para compartir",
+      "kind": "PACK",
+      "status": "MONTAJE_PENDIENTE",
+      "sourcePage": null,
+      "author": null,
+      "license": null,
+      "licenseUrl": null,
+      "components": [
+        {
+          "code": "PAN-FRA",
+          "name": "Pan francés",
+          "quantity": "4.000"
+        },
+        {
+          "code": "CRO-CLA",
+          "name": "Croissant",
+          "quantity": "2.000"
+        },
+        {
+          "code": "CAF-AME",
+          "name": "Café americano",
+          "quantity": "1.000"
+        }
+      ],
+      "sourceCodes": [
+        "PAN-FRA",
+        "CRO-CLA",
+        "CAF-AME"
+      ],
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "No se localizó fotografía que acredite composición y cantidades exactas. Crear montaje con las candidatas de sus componentes o fotografía propia; conservar créditos y licencias de cada fuente. No está generado."
+    },
+    {
+      "code": "EMP-POL",
+      "name": "Empanada de pollo",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Empanada_de_pollo_El_Bosque_Yokohama_01.jpg",
+      "author": "KQuhen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceVerification": "search_metadata_only_open_failed",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "La ficha identifica pollo, variante boliviana. Candidata condicionada a apariencia compatible; fuente encontrada en búsqueda, reapertura directa falló."
+    },
+    {
+      "code": "EMP-QUE",
+      "name": "Empanada de queso",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Empanadas_de_queso.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Empanadas fritas de queso; confirmar que esta presentación corresponda al producto del ejemplo antes de usar."
+    },
+    {
+      "code": "GAL-AVE",
+      "name": "Galleta de avena",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/cookies-on-baking-tray-14839145/",
+      "author": "Sarah Films",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Galletas de avena en bandeja; escoger recorte con una pieza reconocible."
+    },
+    {
+      "code": "JUG-NAR",
+      "name": "Jugo de naranja",
+      "kind": "ADQUIRIDO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/person-holding-glass-with-orange-juice-4443515/",
+      "author": "Polina Tankilevitch",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Vaso de jugo con naranja, sostenido con una mano. Confirmar presentación y tamaño referenciales."
+    },
+    {
+      "code": "PACK-FAM",
+      "name": "La mesa familiar",
+      "kind": "PACK",
+      "status": "MONTAJE_PENDIENTE",
+      "sourcePage": null,
+      "author": null,
+      "license": null,
+      "licenseUrl": null,
+      "components": [
+        {
+          "code": "PAN-FRA",
+          "name": "Pan francés",
+          "quantity": "10.000"
+        },
+        {
+          "code": "PAN-INT",
+          "name": "Pan integral",
+          "quantity": "4.000"
+        }
+      ],
+      "sourceCodes": [
+        "PAN-FRA",
+        "PAN-INT"
+      ],
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "No se localizó fotografía que acredite composición y cantidades exactas. Crear montaje con las candidatas de sus componentes o fotografía propia; conservar créditos y licencias de cada fuente. No está generado."
+    },
+    {
+      "code": "MUF-CHO",
+      "name": "Muffin de chocolate",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/close-up-of-chocolate-muffins-in-a-basket-8251003/",
+      "author": "Julia Filirovska",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Muffins de chocolate, formato horizontal. Apto como fuente del montaje Pausa dulce."
+    },
+    {
+      "code": "PAN-YEM",
+      "name": "Pan de yema",
+      "kind": "ELABORADO",
+      "status": "REFERENCIA_SIN_LICENCIA",
+      "sourcePage": "https://panificadoravictoria.com.pe/project/pan-de-yema/",
+      "author": "Panificadora Victoria (sitio; fotógrafo no identificado)",
+      "license": "Sin licencia de reutilización confirmada",
+      "licenseUrl": null,
+      "sourceVerification": "search_metadata_only_open_failed",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Referencia peruana localizada en búsqueda; reapertura directa no disponible. No descargar/publicar como propia; conseguir licencia o fotografía propia. Se descartaron referencias de Oaxaca por variedad distinta."
+    },
+    {
+      "code": "PAN-FRA",
+      "name": "Pan francés",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pan_franc%C3%A9s_Per%C3%BA.jpg",
+      "author": "MiguelAlanCS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Cuatro panes franceses de Lima. La ficha pide crédito legible junto a la imagen; registrar cambios y licencia del recorte. Solicita comunicar el uso: no se contactó al autor."
+    },
+    {
+      "code": "PAN-INT",
+      "name": "Pan integral",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/artisan-whole-wheat-bread-on-rustic-paper-36353181/",
+      "author": "Sabine Freiberger",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Pan integral artesanal; confirmar formato de pieza/porción respecto al catálogo antes de publicar."
+    },
+    {
+      "code": "PACK-DUL",
+      "name": "Pausa dulce",
+      "kind": "PACK",
+      "status": "MONTAJE_PENDIENTE",
+      "sourcePage": null,
+      "author": null,
+      "license": null,
+      "licenseUrl": null,
+      "components": [
+        {
+          "code": "MUF-CHO",
+          "name": "Muffin de chocolate",
+          "quantity": "2.000"
+        },
+        {
+          "code": "GAL-AVE",
+          "name": "Galleta de avena",
+          "quantity": "2.000"
+        }
+      ],
+      "sourceCodes": [
+        "MUF-CHO",
+        "GAL-AVE"
+      ],
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "No se localizó fotografía que acredite composición y cantidades exactas. Crear montaje con las candidatas de sus componentes o fotografía propia; conservar créditos y licencias de cada fuente. No está generado."
+    },
+    {
+      "code": "PIZ-IND",
+      "name": "Pizza individual",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/close-up-photo-of-delicious-pizza-10577007/",
+      "author": "TUBARONES PHOTOGRAPHY",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Mini pizzas con aceitunas y tomate. El catálogo no define ingredientes: confirmar o elegir otra variante; no modificar la receta basándose en la foto."
+    },
+    {
+      "code": "TOR-POR",
+      "name": "Porción de torta",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/cake-on-plate-19526787/",
+      "author": "Yulia Oliinychenko",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Porción de torta por capas. El catálogo no define sabor ni relleno: es una candidata visual, pendiente de correspondencia."
+    },
+    {
+      "code": "KEK-VAIN",
+      "name": "Queque de vainilla",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/close-up-of-glazed-vanilla-pound-cake-30632225/",
+      "author": "Natalia Olivera",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Queque de vainilla con glaseado. Confirmar glaseado; alternativa sin afirmación de sabor: https://commons.wikimedia.org/wiki/File:Pound_cake_1.jpg (Douglas Paul Perkins, CC BY 3.0)."
+    },
+    {
+      "code": "ROL-CAN",
+      "name": "Roll de canela",
+      "kind": "ELABORADO",
+      "status": "CANDIDATA_REFERENCIAL",
+      "sourcePage": "https://www.pexels.com/photo/delicious-homemade-cinnamon-roll-close-up-33626999/",
+      "author": "Anhelina Vasylyk",
+      "license": "Pexels",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceVerification": "source_page_opened",
+      "visualApproval": false,
+      "downloaded": false,
+      "assignedToProduct": false,
+      "notes": "Roll de canela con espiral visible; revisar recorte de vertical a tarjeta horizontal."
+    }
+  ],
+  "excludedTestFixtures": [
+    {
+      "code": "TST-90E1D165",
+      "name": "Prueba integrada 90e1d165",
+      "reason": "Registro de prueba sin identidad de producto comercial; sin imagen asignada ni modificación de estado."
+    },
+    {
+      "code": "TST-B206B275A",
+      "name": "Prueba procesos b206b275A",
+      "reason": "Registro de prueba sin identidad de producto comercial; sin imagen asignada ni modificación de estado."
+    },
+    {
+      "code": "TST-B206B275B",
+      "name": "Prueba procesos b206b275B",
+      "reason": "Registro de prueba sin identidad de producto comercial; sin imagen asignada ni modificación de estado."
+    },
+    {
+      "code": "TST-B206B275P",
+      "name": "Prueba procesos b206b275P",
+      "reason": "Registro de prueba sin identidad de producto comercial; sin imagen asignada ni modificación de estado."
+    }
+  ]
+}

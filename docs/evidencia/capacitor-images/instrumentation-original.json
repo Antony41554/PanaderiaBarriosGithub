@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07T02:27:45.150Z",
+  "phase": "corrected",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "apk": "apps/mobile/android/app/build/outputs/apk/release/app-release.apk",
+  "sha256": "c4357c4dcfef062e100c42763c4099aeb7e084b151d414b33774148f0ce66fbc",
+  "scope": "APK release distribuido sin modificar, un test JUnit de imágenes en catálogo completo paginado y detalle; API pública real, sin autenticación ni escrituras de negocio.",
+  "passed": true,
+  "adbUid": "2000",
+  "publicImage": {
+    "status": 200,
+    "policy": "cross-origin"
+  },
+  "tests": 1,
+  "coveredProducts": 0,
+  "failures": 0,
+  "screenshot": "catalog-release.png"
+}

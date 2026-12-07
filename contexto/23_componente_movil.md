@@ -1,5 +1,7 @@
 # Componente móvil
 
+Actualización 1.4.7: [corrección de carga de imágenes](../docs/evidencia/capacitor-images/README.md). El APK original resolvía bien la URL, pero CORP same-origin del servidor impedía incrustar imágenes desde https://localhost. Corrección desplegada solo para imágenes públicas referenciadas; un test JUnit de catálogo paginado/detalle pasa con el mismo release firmado c4357c4d, sin reconstruir la aplicación. No requiere instalar otro APK; la captura actual recuperada está revisada y se conserva el ANR del laboratorio. La instrumentación anterior y esta regresión son ejecuciones diferentes.
+
 Fundamento EX del curso/grafo y AC: Capacitor principal y complemento Kotlin. DEC-17 permite desarrollo directo del caso ideal, sin aprobación docente previa; no se inventa esa aprobación.
 
 ## Proyectos implementados

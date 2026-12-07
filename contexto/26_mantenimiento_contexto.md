@@ -66,6 +66,12 @@ Continuar trabajo no dependiente cuando exista un bloqueo acotado.
 
 | 2026-12-06 | 1.4.4 | Corrección del catálogo publicada/desplegada con CI; navegador público 28/28. Firma release preparada y verificada; dos fallos instrumentados R8 conservados, DEC-21 selecciona release sin ofuscación para probar ABI/artefacto entregado. Origen Google público y dos clientes Android guardados y comprobados tras autorización explícita | 44b5b11, CI 47715250006, deploy dep-dcaupvnlk1mc73bluci0; web-public/results.json, android-release/build.json, intentos instrumentados e incidents.json; google-public-configuration.json; release 3+1 contra Render aprobadas y capturas recuperadas/revisadas en results.json; proveedor interactivo pendiente |
 
+| 2026-12-06 | 1.4.5 | Auditoría pública de administrador/empleados Centro/Norte y permisos mínimos; corrección documental de revocación ya implementada. Hallazgo QA-STAFF-01 de edición de clientes abierto, sin modificación de aplicación o despliegue | staff-api-results.json 234/234; staff-web/results.json 63 aprobadas y dos fallidas por 422 al editar cliente. Intentos previos conservados, fixtures desactivados, cuentas reales sin cambios; alcance y límites en verificacion_roles.md |
+
+| 2026-12-06 | 1.4.6 | DEC-22 autoriza imágenes genéricas y revisión posterior del titular. Asignación efectiva por API a 24 productos visibles, con 18 fotografías almacenadas y sin cambios en los demás campos de producto | docs/imagenes/asignacion-resultado.json, fuentes/licencia en asignacion-generica.json; comprobación pública y capturas enlazadas desde docs/imagenes/README.md. Sin despliegue nuevo ni prueba APK atribuida a esta operación |
+
+| 2026-12-06 | 1.4.7 | Corrige carga de imágenes públicas en Capacitor: CORP cross-origin acotada a catálogo publicado, privados aislados. Backend publicado b717a07, CI aprobada y comportamiento efectivo en Render; APK de aplicación sin cambios | 24 API/nueve web, build API, tres regresiones nuevas y un JUnit real sobre APK release original. Captura recuperada/revisada; intentos DOM/ANR conservados en docs/evidencia/capacitor-images; emulador sin root y detenido |
+
 Al actualizar, añadir filas y precisar cambios materiales. No registrar una
 aplicación como verificada sin sus pruebas. La versión 1.0.0 identifica esta
 documentación, no una versión entregada del sistema.

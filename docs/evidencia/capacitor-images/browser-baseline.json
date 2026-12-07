@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07T02:25:13.338Z",
+  "scope": "Chrome/Edge con origen https://localhost como el WebView; imagen pública real. Complementa, no sustituye APK instrumentado.",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "policy": "same-origin",
+  "image": {
+    "complete": true,
+    "width": 0
+  },
+  "failures": [
+    "net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+  ],
+  "blocked": true
+}

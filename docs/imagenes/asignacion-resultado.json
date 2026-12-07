@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-07T01:57:01.368Z",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "scope": "Imágenes genéricas autorizadas para todos los productos públicos visibles, incluidos fixtures; solo imageId y versión cambian. No confirma correspondencia exacta de receta, presentación o cantidades.",
+  "assigned": 24,
+  "distinctUploadedImages": 18,
+  "completed": true,
+  "products": [
+    {
+      "code": "ALF-CLA",
+      "name": "Alfajor",
+      "productId": "4e2dd0d3-1e77-4718-958f-c5ae8d52188e",
+      "photoId": 17553044,
+      "imageId": "fa8696c8-9e80-41ce-89a6-7c6f0f94e5e0",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "CAF-AME",
+      "name": "Café americano",
+      "productId": "6d5e0593-12d4-4e6b-a04e-06e7175ebc63",
+      "photoId": 15920113,
+      "imageId": "10f0eb03-e00b-439b-a5bb-27017cc81309",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "CHO-CAL",
+      "name": "Chocolate caliente",
+      "productId": "8d8aecdc-53a3-4b86-b65a-b710adcf26f4",
+      "photoId": 36010230,
+      "imageId": "223f9c3b-6d74-4f24-9988-33cc8dea4eec",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "PAN-CHI",
+      "name": "Ciabatta",
+      "productId": "8d4887fa-e5db-48e8-b4e7-be46b4978c93",
+      "photoId": 7630753,
+      "imageId": "8b454d83-f2fb-4c28-86d2-5053db706612",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "CRO-CLA",
+      "name": "Croissant",
+      "productId": "a4c47487-8d6a-4378-92df-aca460b1381e",
+      "photoId": 25747196,
+      "imageId": "ec2ef66d-2a5d-4814-9a3e-59fa453b16a1",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "PACK-DES",
+      "name": "Desayuno para compartir",
+      "productId": "b4d2dfd5-5c43-4047-a880-e41b061fd9c7",
+      "photoId": 1510684,
+      "imageId": "73c2571d-6495-4bee-96a2-ddbac421cfa3",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 1,
+      "versionAfter": 2
+    },
+    {
+      "code": "EMP-POL",
+      "name": "Empanada de pollo",
+      "productId": "0d586770-e173-4b65-86cc-a9f80551e79d",
+      "photoId": 12917880,
+      "imageId": "5456125d-a716-475d-bd5c-de44e87f58f8",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "EMP-QUE",
+      "name": "Empanada de queso",
+      "productId": "4839a887-fa23-4a9b-9b1e-f7f264036c69",
+      "photoId": 8279711,
+      "imageId": "9e068341-fc7b-4081-9557-1bdd2f8fa147",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "GAL-AVE",
+      "name": "Galleta de avena",
+      "productId": "09fadfb8-580e-4e4d-911b-fd6e498543bf",
+      "photoId": 14839145,
+      "imageId": "2d918b44-482c-4781-95b5-0931cc7a8913",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "JUG-NAR",
+      "name": "Jugo de naranja",
+      "productId": "02bfe60f-ce84-4cca-8fd6-e957a1b2ae62",
+      "photoId": 4443515,
+      "imageId": "60868091-ce2c-4c86-9e8e-8aba2da22808",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "PACK-FAM",
+      "name": "La mesa familiar",
+      "productId": "c7dac1c8-d606-4a5f-87b0-8b5a57326e61",
+      "photoId": 9678751,
+      "imageId": "0294c08e-a705-4a5d-92ff-76f3db518172",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 1,
+      "versionAfter": 2
+    },
+    {
+      "code": "MUF-CHO",
+      "name": "Muffin de chocolate",
+      "productId": "3a5c740f-c070-49c9-8599-32f0cc053586",
+      "photoId": 8251003,
+      "imageId": "74b5d1e9-5a43-4f16-972d-8432cd031559",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "PAN-YEM",
+      "name": "Pan de yema",
+      "productId": "3bb4dc64-3105-4bfd-8d75-a5deb164ed70",
+      "photoId": 30537815,
+      "imageId": "0117669c-cc07-4e52-a889-3fda091699dd",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "PAN-FRA",
+      "name": "Pan francés",
+      "productId": "1cf8cb72-88d2-4b67-a5c8-ceff3797f25f",
+      "photoId": 30537815,
+      "imageId": "0117669c-cc07-4e52-a889-3fda091699dd",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "PAN-INT",
+      "name": "Pan integral",
+      "productId": "2a1b9746-4402-4c2c-b834-6aec672e5178",
+      "photoId": 36353181,
+      "imageId": "b262c33f-536a-4245-a55b-dbf603a67b3f",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "PACK-DUL",
+      "name": "Pausa dulce",
+      "productId": "80eb44d1-c845-462b-978f-76eb1f711347",
+      "photoId": 8251003,
+      "imageId": "74b5d1e9-5a43-4f16-972d-8432cd031559",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 1,
+      "versionAfter": 2
+    },
+    {
+      "code": "PIZ-IND",
+      "name": "Pizza individual",
+      "productId": "0253503e-587f-416e-8d48-087182aad00f",
+      "photoId": 10577007,
+      "imageId": "f9daff86-3d1b-4690-929d-e7ca7e69763d",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "TOR-POR",
+      "name": "Porción de torta",
+      "productId": "d248822c-cccd-4de9-8acc-9869108f02eb",
+      "photoId": 19526787,
+      "imageId": "e4da5793-b999-42ad-b1ca-54c2f4b52507",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "TST-90E1D165",
+      "name": "Prueba integrada 90e1d165",
+      "productId": "154e6ddf-a161-4261-9c54-54f4f49df76b",
+      "photoId": 9678751,
+      "imageId": "0294c08e-a705-4a5d-92ff-76f3db518172",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 1,
+      "versionAfter": 2
+    },
+    {
+      "code": "TST-B206B275A",
+      "name": "Prueba procesos b206b275A",
+      "productId": "f7c2aa76-761d-4ccd-a09d-c53dabb4bacb",
+      "photoId": 9678751,
+      "imageId": "0294c08e-a705-4a5d-92ff-76f3db518172",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "TST-B206B275B",
+      "name": "Prueba procesos b206b275B",
+      "productId": "dfc22e60-3d39-4e6f-b1b6-6bd21ebcbc4e",
+      "photoId": 9678751,
+      "imageId": "0294c08e-a705-4a5d-92ff-76f3db518172",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 1,
+      "versionAfter": 2
+    },
+    {
+      "code": "TST-B206B275P",
+      "name": "Prueba procesos b206b275P",
+      "productId": "2b2dd3a4-a722-4a9d-ac55-9fa988b96a7b",
+      "photoId": 9678751,
+      "imageId": "0294c08e-a705-4a5d-92ff-76f3db518172",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 1,
+      "versionAfter": 2
+    },
+    {
+      "code": "KEK-VAIN",
+      "name": "Queque de vainilla",
+      "productId": "04359813-4100-4b14-b840-2768f1b3ee4e",
+      "photoId": 30632225,
+      "imageId": "31712317-f08c-46c8-826e-64b6668288bd",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    },
+    {
+      "code": "ROL-CAN",
+      "name": "Roll de canela",
+      "productId": "6574d6dd-341a-4e5b-b1fc-4d1209ccc78a",
+      "photoId": 33626999,
+      "imageId": "93b70b8f-5d16-4adb-a9e5-f52c202d7de0",
+      "previousImageId": null,
+      "state": "VERIFIED",
+      "versionBefore": 2,
+      "versionAfter": 3
+    }
+  ],
+  "images": [
+    {
+      "photoId": 1510684,
+      "assetId": "73c2571d-6495-4bee-96a2-ddbac421cfa3",
+      "size": 140818,
+      "sha256": "ba4018a84082dc7138fa39888e6b2654052620f64207c1740886d5e238e9b324"
+    },
+    {
+      "photoId": 4443515,
+      "assetId": "60868091-ce2c-4c86-9e8e-8aba2da22808",
+      "size": 60085,
+      "sha256": "ac1b4c747056b275e66115614260fcccc06fdd0f04c4966fef633b4a6c173005"
+    },
+    {
+      "photoId": 7630753,
+      "assetId": "8b454d83-f2fb-4c28-86d2-5053db706612",
+      "size": 103278,
+      "sha256": "4e4fabd7816e14766a0935fc397b53a461d6fa8972af09eddd1d858fd6227684"
+    },
+    {
+      "photoId": 8251003,
+      "assetId": "74b5d1e9-5a43-4f16-972d-8432cd031559",
+      "size": 98135,
+      "sha256": "c78ebadcf4bcba814c52bcb048a8daa352ebda6dc5a67aaf91e216ab0ac5e72f"
+    },
+    {
+      "photoId": 8279711,
+      "assetId": "9e068341-fc7b-4081-9557-1bdd2f8fa147",
+      "size": 66097,
+      "sha256": "ba9e8a9c97280cd49a85a7985b57d16a6d7e9d52dbacaf4860c51fba9bdd2900"
+    },
+    {
+      "photoId": 9678751,
+      "assetId": "0294c08e-a705-4a5d-92ff-76f3db518172",
+      "size": 587125,
+      "sha256": "a5855507085f89faba607ee7f790565aac4f94960510f264866c41a773de434c"
+    },
+    {
+      "photoId": 10577007,
+      "assetId": "f9daff86-3d1b-4690-929d-e7ca7e69763d",
+      "size": 122173,
+      "sha256": "a4e8cd030e705ad18dc5aab96b855f440ba70cba0987203f3655d5de66c51bba"
+    },
+    {
+      "photoId": 12917880,
+      "assetId": "5456125d-a716-475d-bd5c-de44e87f58f8",
+      "size": 251516,
+      "sha256": "1a08ce8d3f172ca901f88a255a5b6d180b9e139eaeace4ee888b690fb6bf8b07"
+    },
+    {
+      "photoId": 14839145,
+      "assetId": "2d918b44-482c-4781-95b5-0931cc7a8913",
+      "size": 341668,
+      "sha256": "9eec102594155cc3a4b20cd60c68b9f079fa6d4ef68ab082426b5d5d0986caf9"
+    },
+    {
+      "photoId": 15920113,
+      "assetId": "10f0eb03-e00b-439b-a5bb-27017cc81309",
+      "size": 87237,
+      "sha256": "e4f411f84c1b1204b4c56a05af3520668378bc6500a14912a1a6c0c17beaad64"
+    },
+    {
+      "photoId": 17553044,
+      "assetId": "fa8696c8-9e80-41ce-89a6-7c6f0f94e5e0",
+      "size": 167601,
+      "sha256": "c5402504064f5e809073ff46a81b1e837e0537c5fe02d9dd0bc11cfd8453a89a"
+    },
+    {
+      "photoId": 19526787,
+      "assetId": "e4da5793-b999-42ad-b1ca-54c2f4b52507",
+      "size": 140124,
+      "sha256": "00ead8a6a9fd18666a30338edb1979146e0383c7a25f190c3fd02dabd49b990f"
+    },
+    {
+      "photoId": 25747196,
+      "assetId": "ec2ef66d-2a5d-4814-9a3e-59fa453b16a1",
+      "size": 230577,
+      "sha256": "fd9b554ccc63128e537b4ca69ff41974eed04305c1ed70e3e36452a8438d6d95"
+    },
+    {
+      "photoId": 30537815,
+      "assetId": "0117669c-cc07-4e52-a889-3fda091699dd",
+      "size": 59719,
+      "sha256": "bc51a071350ee8f988cf7f938fd40abb43a5069ec0d6be063134a5e9538782ee"
+    },
+    {
+      "photoId": 30632225,
+      "assetId": "31712317-f08c-46c8-826e-64b6668288bd",
+      "size": 110283,
+      "sha256": "b63dd382f07798a553777effc1484f92861ea2d4ea393162c0dc31eb607ce0f6"
+    },
+    {
+      "photoId": 33626999,
+      "assetId": "93b70b8f-5d16-4adb-a9e5-f52c202d7de0",
+      "size": 256690,
+      "sha256": "cc5b6404e51e25651e97e5b746e3328f3b8e065576d4012a9dbf7d09d825641b"
+    },
+    {
+      "photoId": 36010230,
+      "assetId": "223f9c3b-6d74-4f24-9988-33cc8dea4eec",
+      "size": 133131,
+      "sha256": "f4b09c493713ab2a88c78315e3c06e5f661e961adb51b96cbc22e65c1baf65aa"
+    },
+    {
+      "photoId": 36353181,
+      "assetId": "b262c33f-536a-4245-a55b-dbf603a67b3f",
+      "size": 184772,
+      "sha256": "c6a0afe9916c2fb84c130dc41154b76ac4e127cf0eba6ab598be4a64ba7c1418"
+    }
+  ]
+}

@@ -55,7 +55,7 @@ No aceptar rol, usuario propietario o permiso enviado por el cliente como prueba
 de autorización. Seleccionar sede no concede acceso. Restringir listados,
 contadores, búsquedas, exportaciones, archivos e identificadores directos.
 Desactivación/revocación afecta sesiones vigentes conforme al mecanismo de
-[seguridad](15_seguridad_privacidad.md), todavía pendiente de implementar.
+[seguridad](15_seguridad_privacidad.md). Está implementada mediante versión de acceso y revocación de sesiones; la [auditoría pública](../docs/evidencia/verificacion_roles.md) lo comprobó con un usuario ficticio, sin modificar cuentas reales.
 
 La asignación fina de movimientos/gestión de incidencias a empleados debe
 cerrarse en PEN-02; esta matriz no concede facultades implícitas. El administrador

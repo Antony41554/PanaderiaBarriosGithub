@@ -819,3 +819,8 @@ PB-07/PB-23: corrección de carrera publicada en 44b5b11, CI aprobada; PB-24: Re
 Actualización del mismo seguimiento: Google web público y dos clientes Android release ya guardados y comprobados (google-public-configuration.json); la configuración no es prueba del proveedor. PB-22 adopta DEC-21, release firmada sin ofuscación para preservar ABI entre aplicación/test y verificar el APK entregado. Los intentos R8 permanecen históricos; no se añaden servicios ni dependencias para resolverlos. Repetición instrumentada pendiente de informe efectivo.
 
 Resultado efectivo posterior de PB-22/PB-23: release Kotlin 3 y Capacitor 1 aprobadas contra Render, inspección SDK/secretos y capturas actuales revisadas; consolidación con hashes y fallos originales preservados en android-release/results.json. PB-24 tiene URL y recorridos públicos reales. PB-25 conserva prueba Google interactiva por plataforma/recuperación, custodia independiente, dispositivo/impresora físicos y límites de calidad integral; configuración Google ya guardada y sin autorización adicional pendiente para ese alcance.
+
+
+### Auditoría de roles posterior — 1.4.5
+
+PB-06/PB-08/PB-10–13/PB-15–19/PB-22: la [auditoría pública](../docs/evidencia/verificacion_roles.md) registra 234 comprobaciones API aprobadas y 63 UI aprobadas, con dos fallos del mismo defecto QA-STAFF-01. PB-13 mantiene pendiente corregir el comando de edición de cliente comercial, añadir regresión UI, desplegar y repetir; PB-25 no debe cerrar esa capacidad por tener alta/listado funcionales. No hay bloqueo externo para corregirla. Esta revisión verifica y documenta; no modifica código de aplicación ni publica un despliegue.

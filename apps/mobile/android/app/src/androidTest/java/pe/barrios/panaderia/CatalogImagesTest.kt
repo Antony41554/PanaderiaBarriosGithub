@@ -36,8 +36,10 @@ class CatalogImagesTest {
             evaluate("history.pushState({},'', '/catalogo');dispatchEvent(new PopStateEvent('popstate'));true")
             waitFor("No cargó el catálogo") { evaluate("document.querySelectorAll('.product-card').length>0") == "true" }
             val expected = AtomicReference<Int>(0)
-            evaluate("window.pbImageCount=null;window.Capacitor.nativePromise('BarriosSession','request',{method:'GET',path:'public/sites'}).then(r=>{const s=JSON.parse(r.body).items[0].id;return window.Capacitor.nativePromise('BarriosSession','request',{method:'GET',path:'public/catalog?siteId='+s+'&pageSize=100'})}).then(r=>{window.pbImageCount=JSON.parse(r.body).items.length});true")
+            evaluate("window.pbImageCount=null;window.Capacitor.nativePromise('BarriosSession','request',{method:'GET',path:'public/sites'}).then(r=>{const s=JSON.parse(r.body).items[0].id;return window.Capacitor.nativePromise('BarriosSession','request',{method:'GET',path:'public/catalog?siteId='+s+'&pageSize=100'})}).then(r=>{const d=JSON.parse(r.body);window.pbImageCount=d.items.length;window.pbImageProbe='loading';const image=new Image();image.onload=()=>window.pbImageProbe='decoded';image.onerror=()=>window.pbImageProbe='blocked';image.src=r.serverUrl+d.items[0].imageUrl;window.pbImageProbeElement=image});true")
             waitFor("No se obtuvo el total público") { evaluate("Number.isInteger(window.pbImageCount)") == "true" }
+            waitFor("No respondió la carga de imagen pública") { evaluate("window.pbImageProbe!=='loading'") == "true" }
+            assertEquals("Imagen no decodificada por el WebView", "\"decoded\"", evaluate("window.pbImageProbe"))
             expected.set(evaluate("window.pbImageCount").toInt())
             assertTrue("El catálogo debe incluir fotos reales", expected.get() > 0)
             var seen = 0; var pageNumber = 1
@@ -45,7 +47,7 @@ class CatalogImagesTest {
                 val count = evaluate("document.querySelectorAll('.product-card').length").toInt()
                 for (i in 0 until count) {
                     val image = "document.querySelectorAll('.product-card')[$i].querySelector('.product-image img')"
-                    assertEquals("Cada producto debe tener una fotografía", "true", evaluate("Boolean($image)"))
+                    waitFor("No apareció fotografía en página $pageNumber, posición $i") { evaluate("Boolean(document.querySelectorAll('.product-card')[$i]?.querySelector('.product-image img'))") == "true" }
                     assertEquals("La URL debe apuntar al servidor HTTPS", "true", evaluate("$image.src.startsWith('https://panaderiabarrios.onrender.com/api/v1/public/images/')"))
                     evaluate("$image.scrollIntoView({block:'center'});true")
                     waitFor("Imagen de catálogo bloqueada o sin decodificar: página $pageNumber, posición $i") {

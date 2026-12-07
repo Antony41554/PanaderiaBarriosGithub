@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-07T02:31:54.634Z",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "checks": [
+    {
+      "label": "Imagen pública 1510684",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 4443515",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 7630753",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 8251003",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 8279711",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 9678751",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 10577007",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 12917880",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 14839145",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 15920113",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 17553044",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 19526787",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 25747196",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 30537815",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 30632225",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 33626999",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 36010230",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "Imagen pública 36353181",
+      "status": 200,
+      "policy": "cross-origin",
+      "passed": true
+    },
+    {
+      "label": "/api/v1/files/images/73c2571d-6495-4bee-96a2-ddbac421cfa3",
+      "status": 401,
+      "policy": "same-origin",
+      "passed": true
+    },
+    {
+      "label": "/api/v1/users",
+      "status": 401,
+      "policy": "same-origin",
+      "passed": true
+    },
+    {
+      "label": "/api/v1/public/images/00000000-0000-4000-8000-000000000001",
+      "status": 404,
+      "policy": "same-origin",
+      "passed": true
+    },
+    {
+      "label": "/api/health",
+      "status": 200,
+      "policy": "same-origin",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -29,11 +29,13 @@ La fecha inicial es 2026-12-06; no hay aprobaciones inventadas.
 | DEC-19 | EV comunicada por el usuario, 2026-12-06 | Registro e ingreso con Google confirmados por el titular tras la verificación manual solicitada; no atribuirlo a una prueba automatizada ni extenderlo a Android/release/otro origen | 00,15,17,18 |
 | DEC-20 | AC autorización explícita posterior, 2026-12-06 | Publicar código en GitHub y desplegar el ejemplo en Render con los servicios existentes, sin contratar servicios de pago; sustituye restricción previa de no publicar | 17,27 |
 | DEC-21 | DT reversible, 1.4.4 | Release Android firmada sin ofuscación (minifyEnabled=false): R8 rompía ABI compartida con el APK instrumentado (Trace/Lambda/constructores). Priorizar probar exactamente el artefacto entregado, aceptar tamaño mayor; conservar firma, HTTPS, no depuración, backup desactivado y Keystore. No es requisito de seguridad ofuscar | 09,15,18,23 |
+| DEC-22 | AC instrucción posterior del usuario, 2026-12-06 | Sustituir todas las imágenes de productos visibles por imágenes genéricas de internet; el titular corregirá las que no correspondan al final. Autoriza asignación efectiva, sin exigir foto exacta ni montaje de packs antes de cambiar. Conservar fuentes y licencias; no modifica recetas ni cantidades | 12; docs/imagenes |
 
 
 
 Los números de archivo de la última columna se resuelven en el
 [índice](README.md). Las decisiones DT no son aprobación de nuevas políticas comerciales.
+
 
 ## Discrepancias y tratamiento
 

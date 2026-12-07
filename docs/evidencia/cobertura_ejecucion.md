@@ -33,7 +33,7 @@ Resultados locales: comercio 57/57; procesos 46/46; identidad 19/19 (verificador
 | PB-10 | commerce-results.json; cierre/PDF/anulación |
 | PB-11 | commerce-results.json, web/results.json; inmediato/recojo |
 | PB-12 | process-results.json; delivery/direcciones/cobertura |
-| PB-13 | commerce-results.json; producción/necesidad dedicada |
+| PB-13 | commerce-results.json; cliente comercial y pedido asistido. Auditoría pública posterior: QA-STAFF-01 abierto en edición web, ver verificacion_roles.md |
 | PB-14 | process-results.json; futuro delivery/viabilidad |
 | PB-15 | process-results.json; solicitud/conformidad/cancelación |
 | PB-16 | process-results.json; campaña/cupos/precio; UI no exhaustiva |
@@ -326,3 +326,8 @@ Google manual comunicado en DEC-19 conserva su alcance previo. Cloud confirma so
 [Resultado actual](android-release/results.json): tres pruebas Kotlin y una Capacitor aprobadas contra Render sobre los APK firmados sin ofuscación de build.json. Kotlin comprueba salud/catálogo, identidad propia/Keystore/contexto, cotización/pedido/idempotencia/entrega/cobro/PDF y UI de operaciones; Capacitor comprueba recursos web, puente sin bearer JS, cuenta y logout. Se conservaron los fallos de R8, los tres casos fallidos por red/UID del laboratorio y los avisos ANR de System UI. Los dos informes instrumentados y la recuperación visual tienen fechas/hashes propios; la consolidación no fabrica una sola ejecución limpia.
 
 Ambas pantallas iniciales actuales fueron capturadas y revisadas sin ANR después de cerrar solo el aviso observado del emulador. No se repitieron cobros para recuperar imágenes. adb root revocado (uid 2000), fixtures retirados, emulador detenido. Google web público y dos clientes Android están configurados; proveedor interactivo/recuperación y dispositivo/impresora físicos conservan sus pruebas propias pendientes. No se aprueban todos los ESC/TST ni CAL-02 por estas cuatro pruebas.
+
+
+## Auditoría pública de roles — 1.4.5
+
+[Informe y trazabilidad parcial](verificacion_roles.md): 234/234 controles API; 63 controles web aprobados y dos fallidos por QA-STAFF-01. Administrador y empleados Centro/Norte con casos positivos y negativos de rol, experiencia, sede, permiso y revocación. Ambos empleados completaron pedido asistido hasta entrega/cobro ficticio. PB-13/PB-25 conservan abierto el fallo de edición de cliente; no es un problema de configuración externa. Los informes API y de navegador no se fusionan en una aprobación total. No se modificaron la aplicación, las cuentas reales ni la configuración de servicios externos.

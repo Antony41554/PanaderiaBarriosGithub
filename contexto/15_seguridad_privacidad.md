@@ -129,3 +129,8 @@ Variables/accesos/SDK/firmas/respaldo/logs privados están ignorados. Capacitor 
 El titular autorizó añadir el origen Render y crear dos clientes Android restringidos por paquete y certificado release. Google Cloud confirmó guardado/persistencia de https://panaderiabarrios.onrender.com y creación de pe.barrios.panaderia/pe.barrios.operaciones con huella en docs/android_oauth.md. No se añadieron scopes ni servicios de pago; el cliente web sigue siendo audiencia. google-public-configuration.json distingue esta evidencia de la prueba interactiva del proveedor, aún pendiente. No se leyeron/copiaron secretos OAuth a la aplicación ni se descargó JSON privado.
 
 clearPrivateQueries cancela y elimina solo consultas privadas: un 401 anónimo concurrente no detiene catálogo/configuración pública. Regresión cliente y 28 controles web públicos aprobados. Los APK release desactivan depuración/backup/HTTP; la inyección de fixtures de instrumentación ocurre solo en directorio privado de la aplicación bajo prueba, con el UID del proceso instrumentado del AVD aislado, no en el artefacto ni en teléfonos.
+
+
+## Entrega de imágenes al WebView — 1.4.7
+
+Imágenes PRODUCT_IMAGE listas y referenciadas por producto/categoría activos pueden incrustarse con Cross-Origin-Resource-Policy: cross-origin: el origen empaquetado Capacitor es https://localhost. La vista previa autenticada mantiene same-origin y private, no-store; se conserva política global Helmet, bucket privado y controles de autenticación/propiedad en los demás archivos. [Pruebas](../docs/evidencia/capacitor-images/README.md) comprueban permiso de incrustación público y rechazo/aislamiento privado; no se abre CORS global ni se devuelven credenciales al WebView.

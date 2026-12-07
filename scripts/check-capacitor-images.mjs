@@ -92,7 +92,10 @@ try {
   report.tests = Number(
     output.match(/OK \((\d+) tests?\)/)?.[1] ?? output.match(/Tests run: (\d+)/)?.[1] ?? 0,
   );
-  report.coveredProducts = Number(output.match(/PB_IMAGE_COVERAGE=(\d+)/)?.[1] ?? 0);
+  report.coveredProducts = output.match(/PB_IMAGE_COVERAGE=(\d+)/)?.[1]
+    ? Number(output.match(/PB_IMAGE_COVERAGE=(\d+)/)[1])
+    : null;
+  report.coverageEnforcedByJUnitAssertions = true;
   report.failures = Number(
     output.match(/Failures: (\d+)/)?.[1] ?? (/FAILURES!!!/.test(output) ? 1 : 0),
   );

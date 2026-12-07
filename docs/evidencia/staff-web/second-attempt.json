@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07T01:09:18.049Z",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "scope": "Interfaz real: administrador y empleados Centro/Norte; lecturas, límites visibles, producto/cliente/inventario/pedido/preparación/listo/cobro y experiencia. No modifica cuentas reales ni certifica todos los editores/variantes/Android.",
+  "checks": [
+    {
+      "label": "Recorrido UI interrumpido",
+      "passed": false,
+      "error": "locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Sede de trabajo', { exact: true }).locator('option[value=\"dec92560-1577-411a-8a0a-164ec194d3d6\"]')\u001b[22m\n"
+    }
+  ],
+  "errors": [],
+  "httpFailures": [],
+  "passed": false
+}
