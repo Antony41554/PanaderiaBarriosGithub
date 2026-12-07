@@ -132,6 +132,9 @@ class FilesService {
     if (!object.Body) return fail(503, "SERVICE_UNAVAILABLE", "No se pudo leer la imagen.");
     res.setHeader("Content-Type", file.mime);
     res.setHeader("X-Content-Type-Options", "nosniff");
+    // Capacitor renders packaged pages at https://localhost. Only published catalog
+    // images may be embedded there; authenticated previews keep their isolation.
+    res.setHeader("Cross-Origin-Resource-Policy", preview ? "same-origin" : "cross-origin");
     res.setHeader("Cache-Control", preview ? "private, no-store" : "public, max-age=3600");
     const stream = object.Body as Readable;
     stream.on("error", () => res.destroy());
