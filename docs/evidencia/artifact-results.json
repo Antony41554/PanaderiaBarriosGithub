@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-06T22:28:58.216593+00:00",
-  "scope": "Comparaci\u00f3n de valores locales privados y patrones en web/APK debug descomprimidos; no sustituye auditor\u00eda de penetraci\u00f3n ni an\u00e1lisis exhaustivo de historial/logs",
+  "date": "2026-12-07T00:13:43.456362+00:00",
+  "scope": "Comparaci\u00f3n de valores locales privados (incluidos Render y contrase\u00f1as de firma) y patrones en web/APK debug/release presentes descomprimidos; no sustituye auditor\u00eda de penetraci\u00f3n ni an\u00e1lisis exhaustivo de historial/logs",
   "checks": [
     {
       "artifact": "apps/web/dist/index.html",
       "passed": true
     },
     {
-      "artifact": "apps/web/dist/assets/admin-pages-ggwMZgVU.js",
+      "artifact": "apps/web/dist/assets/admin-pages-MAaZW7WT.js",
       "passed": true
     },
     {
-      "artifact": "apps/web/dist/assets/charts-DE5GWGei.js",
+      "artifact": "apps/web/dist/assets/charts-BwgRqPbk.js",
       "passed": true
     },
     {
-      "artifact": "apps/web/dist/assets/index-DXNCzb4H.js",
+      "artifact": "apps/web/dist/assets/index-DNjHlC9k.js",
       "passed": true
     },
     {
@@ -23,15 +23,15 @@
       "passed": true
     },
     {
-      "artifact": "apps/web/dist/assets/operations-pages-BLlX5zU_.js",
+      "artifact": "apps/web/dist/assets/operations-pages-CcfX0Jb9.js",
       "passed": true
     },
     {
-      "artifact": "apps/web/dist/assets/production-pages-Hl9qwiT1.js",
+      "artifact": "apps/web/dist/assets/production-pages-B4KtNxGy.js",
       "passed": true
     },
     {
-      "artifact": "apps/web/dist/assets/reports-page-CZ8p3pTz.js",
+      "artifact": "apps/web/dist/assets/reports-page-C0TIBi0E.js",
       "passed": true
     },
     {
@@ -39,7 +39,7 @@
       "passed": true
     },
     {
-      "artifact": "apps/web/dist/assets/work-DQQYy5jZ.js",
+      "artifact": "apps/web/dist/assets/work-CgZI7dZB.js",
       "passed": true
     },
     {
@@ -49,10 +49,22 @@
       "bytes": 6946357
     },
     {
+      "artifact": "apps/mobile/android/app/build/outputs/apk/release/app-release.apk",
+      "passed": true,
+      "sha256": "c4357c4dcfef062e100c42763c4099aeb7e084b151d414b33774148f0ce66fbc",
+      "bytes": 5239835
+    },
+    {
       "artifact": "apps/android-native/app/build/outputs/apk/debug/app-debug.apk",
       "passed": true,
       "sha256": "382d910b672dbe429df6a65809431f4e25c0ccb321d78aa46404486ec2b90f47",
       "bytes": 15904033
+    },
+    {
+      "artifact": "apps/android-native/app/build/outputs/apk/release/app-release.apk",
+      "passed": true,
+      "sha256": "26e0c0c7217b8015705289f35c08236e77ad03f7b828e84c8a04731d38624281",
+      "bytes": 11463441
     }
   ],
   "passed": true

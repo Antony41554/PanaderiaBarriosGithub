@@ -308,3 +308,21 @@ Confirmación web medida: 6134 ms desde clic hasta Confirmado visible, una muest
 
 
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.
+
+## Verificación pública posterior — 1.4.4
+
+| Recorrido / alcance | Tarea → prueba → hito | Evidencia efectiva |
+|---|---|---|
+| Cuatro combinaciones, producción dedicada, cierre/PDF/idempotencia/propiedad | PB-10–14/PB-23/PB-24 → ESC de los procesos y TST-01/02/04/13/15 → H3/H4/H6/H7 | deployment-smoke.json, 41 controles públicos aprobados; fixture TST-PUB desactivado conservando historial |
+| Catálogo/carrito/modalidad/confirmación/borrador/identidad propia responsive | PB-07/PB-09/PB-11/PB-20/PB-23/PB-24 → ESC-35–45/MOD-13 y TST-13/16 → H2/H6/H7 | web-public/results.json, 28/28 contra 44b5b11 Live; no certifica todas las mutaciones administrativas |
+| Cancelación de consultas públicas por 401 anónimo | PB-07/PB-20/PB-23 → regresión query-privacy.test.ts → H2/H6 | Nueve unitarias cliente; dos intentos públicos fallidos conservados, repetición 28/28 aprobada |
+| Rendimiento activo público | PB-23/PB-24 → CAL-02 parcial → H6/H7 | performance-public.json, 60 muestras API bajo 10 s; UI confirma en 1135 ms n=1, sin aprobar frío ni 30 UI |
+| Artefactos release | PB-22/PB-23 → TST-10/CAL Android parcial → H6/H7 | android-release/build.json con firma/paquete/flags/URL; first-instrumentation-attempt.json conserva fallo del ejecutor. Repetición APK y OAuth pendientes |
+
+Google manual comunicado en DEC-19 conserva su alcance previo. Cloud confirma solo localhost y cliente web; origen público y dos clientes Android autorizados, sin cambios efectivos inferidos por esta autorización. No se declaran todos los ESC/TST aprobados por una batería API o por esta tabla complementaria.
+
+## Resultado release consolidado — 1.4.4
+
+[Resultado actual](android-release/results.json): tres pruebas Kotlin y una Capacitor aprobadas contra Render sobre los APK firmados sin ofuscación de build.json. Kotlin comprueba salud/catálogo, identidad propia/Keystore/contexto, cotización/pedido/idempotencia/entrega/cobro/PDF y UI de operaciones; Capacitor comprueba recursos web, puente sin bearer JS, cuenta y logout. Se conservaron los fallos de R8, los tres casos fallidos por red/UID del laboratorio y los avisos ANR de System UI. Los dos informes instrumentados y la recuperación visual tienen fechas/hashes propios; la consolidación no fabrica una sola ejecución limpia.
+
+Ambas pantallas iniciales actuales fueron capturadas y revisadas sin ANR después de cerrar solo el aviso observado del emulador. No se repitieron cobros para recuperar imágenes. adb root revocado (uid 2000), fixtures retirados, emulador detenido. Google web público y dos clientes Android están configurados; proveedor interactivo/recuperación y dispositivo/impresora físicos conservan sus pruebas propias pendientes. No se aprueban todos los ESC/TST ni CAL-02 por estas cuatro pruebas.

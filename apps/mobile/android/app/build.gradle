@@ -8,6 +8,7 @@ def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
 android {
+    testBuildType project.findProperty('PB_TEST_BUILD_TYPE') ?: 'debug'
     buildFeatures { buildConfig true }
     compileOptions { sourceCompatibility JavaVersion.VERSION_21; targetCompatibility JavaVersion.VERSION_21 }
     namespace = "pe.barrios.panaderia"
@@ -32,7 +33,9 @@ android {
             def apiUrl = project.findProperty('PB_API_URL') ?: 'https://pendiente.invalid'
             if (!apiUrl.startsWith('https://')) throw new GradleException('Release requiere PB_API_URL HTTPS')
             buildConfigField 'String', 'PB_API_URL', '"' + apiUrl + '"'
-            minifyEnabled true
+            // Preserve the JVM ABI used by the separate instrumentation APK.
+            // Obfuscation is optional; release signing/network/debug protections remain.
+            minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }

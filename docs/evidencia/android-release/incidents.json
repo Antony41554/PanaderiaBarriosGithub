@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06T23:45:52.852135+00:00",
+  "scope": "Fallos reales de construcciÃƒÆ’Ã‚Â³n/instrumentaciÃƒÆ’Ã‚Â³n release; no son casos comerciales aprobados.",
+  "incidents": [
+    {
+      "step": "CompilaciÃƒÆ’Ã‚Â³n APK test Capacitor",
+      "failure": "R8 missing javax.lang.model.element.Modifier desde metadatos Error Prone",
+      "change": "dontwarn solo para ese tipo mediante testProguardFiles",
+      "buildVerified": true
+    },
+    {
+      "step": "Primera instrumentaciÃƒÆ’Ã‚Â³n Kotlin",
+      "failure": "NoClassDefFoundError androidx.tracing.Trace antes de ejecutar casos",
+      "evidence": "first-instrumentation-attempt.json",
+      "change": "Conservar clase Trace en APK distribuible; mapping posterior confirma nombre y presencia",
+      "buildVerified": true
+    },
+    {
+      "step": "Segunda instrumentaciÃƒÆ’Ã‚Â³n Kotlin",
+      "failure": "NoSuchMethodError constructor (int) de kotlin.jvm.internal.Lambda; wj0 identificado por mapping",
+      "evidence": "second-instrumentation-attempt.json",
+      "change": "Conservar Lambda y su ABI en APK distribuible; recompilaciÃƒÆ’Ã‚Â³n/repeticiÃƒÆ’Ã‚Â³n en curso",
+      "runtimeVerified": false
+    },
+    {
+      "step": "Tercera instrumentaciÃ³n Kotlin, ya sin ofuscaciÃ³n",
+      "failure": "Los tres casos se ejecutan y fallan: UnknownHost del emulador y fixtures inaccesibles por UID del proceso instrumentado",
+      "evidence": "third-instrumentation-attempt.json",
+      "executedTestsFromJUnitLog": 3,
+      "failedTestsFromJUnitLog": 3,
+      "change": "Fixtures regresan a targetContext.filesDir con propietario del proceso de la aplicaciÃ³n; recompilados solo APK test. Emulador con DNS IPv4 explÃ­cito segÃºn documentaciÃ³n oficial, sin cambios de TLS ni Android entregable.",
+      "repeatedRuntimeVerification": false
+    },
+    {
+      "step": "Red y captura del laboratorio",
+      "failure": "Prueba comenzó antes de que Android validara la red; después System UI ANR tapaba captura inicial.",
+      "evidence": [
+        "fourth-instrumentation-attempt.json",
+        "native-results.json",
+        "capacitor-results.json"
+      ],
+      "resolution": "Esperar DNS/red validada; fixtures en UID objetivo; cierre del aviso System UI observado y captura independiente sin repetir cobros. TLS intacto y adb root revocado (uid 2000).",
+      "runtimeVerified": true
+    }
+  ],
+  "productFlagsPreserved": [
+    "debuggable=false",
+    "usesCleartextTraffic=false",
+    "allowBackup=false",
+    "firma release privada",
+    "API HTTPS pÃƒÂºblica",
+    "sesiÃƒÂ³n Keystore cifrada"
+  ],
+  "fixtureCleanup": "Cada intento eliminÃƒÆ’Ã‚Â³ fixtures y revocÃƒÆ’Ã‚Â³ adb root; historial de negocio no borrado.",
+  "resolution": "DEC-21: minifyEnabled=false en producto y test, preservar ABI compartida y probar exactamente APK distribuible; mayor tamaÃƒÂ±o aceptado como criterio tÃƒÂ©cnico reversible, sin reducir firma/HTTPS/Keystore/no depuraciÃƒÂ³n/backup desactivado.",
+  "runtimeVerified": true,
+  "experimentalKeepRulesRemoved": true,
+  "dnsReference": "https://developer.android.com/studio/run/emulator-networking-dns",
+  "finalResult": "results.json consolida 3 Kotlin y 1 Capacitor aprobadas, mismos hashes de entrega y recuperación visual comprobada; intentos previos conservados."
+}

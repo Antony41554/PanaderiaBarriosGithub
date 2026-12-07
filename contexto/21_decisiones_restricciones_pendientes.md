@@ -28,6 +28,8 @@ La fecha inicial es 2026-12-06; no hay aprobaciones inventadas.
 | DEC-18 | AC instrucción posterior del usuario, 2026-12-06 | Máximo de espera aceptable: 10 s para catálogo y confirmación; sustituye <3/<5 s del antecedente, preservando mediciones y sin aprobar condiciones no medidas | 03,16,18 |
 | DEC-19 | EV comunicada por el usuario, 2026-12-06 | Registro e ingreso con Google confirmados por el titular tras la verificación manual solicitada; no atribuirlo a una prueba automatizada ni extenderlo a Android/release/otro origen | 00,15,17,18 |
 | DEC-20 | AC autorización explícita posterior, 2026-12-06 | Publicar código en GitHub y desplegar el ejemplo en Render con los servicios existentes, sin contratar servicios de pago; sustituye restricción previa de no publicar | 17,27 |
+| DEC-21 | DT reversible, 1.4.4 | Release Android firmada sin ofuscación (minifyEnabled=false): R8 rompía ABI compartida con el APK instrumentado (Trace/Lambda/constructores). Priorizar probar exactamente el artefacto entregado, aceptar tamaño mayor; conservar firma, HTTPS, no depuración, backup desactivado y Keystore. No es requisito de seguridad ofuscar | 09,15,18,23 |
+
 
 
 Los números de archivo de la última columna se resuelven en el
@@ -109,3 +111,11 @@ No se inventa política de pedidos no recogidos, garantía gratuita, causalidad 
 ## Actualización del titular — 2026-12-06
 
 DEC-18 cambia explícitamente el criterio de espera del ejemplo a ≤10 s. PEN-10 conserva muestras/distribución/frío y no se cierra por una sola confirmación. DEC-19 da por concluido el paso manual Google informado por el titular; recuperación, clientes Android y origen público mantienen pruebas propias, sin solicitar nuevamente lo ya confirmado. DEC-20 levanta la restricción de publicación: GitHub/Render están autorizados sin contratación de pago; registrar resultados efectivos después de publicar, nunca antes.
+
+## Configuración pública posterior y autorizaciones concretas
+
+DEC-20 ejecutada: GitHub publicado y Render Live en 44b5b11, con 41 comprobaciones API y 28 navegador aprobadas. El titular autorizó expresamente las pruebas ficticias públicas: pedidos/caja/producción sin mover dinero real; fixture TST-PUB desactivado conservando historial. PEN-15 ya dispone de URL/páginas y operación de ejemplo comprobadas; no equivale a aptitud comercial.
+
+Google Cloud inspeccionado: cliente web solo con los tres orígenes localhost, sin clientes Android. El titular autoriza añadir exclusivamente https://panaderiabarrios.onrender.com y crear clientes para pe.barrios.panaderia y pe.barrios.operaciones con SHA-1 release documentada en docs/android_oauth.md. Autorización no es configuración guardada ni prueba del proveedor: registrar resultado efectivo después de realizarlo. Firma privada preparada; prueba release en curso. PEN-11 mantiene copia independiente y política real de conservación; no se inventa aprobación empresarial/académica.
+
+Resultado efectivo posterior: origen público guardado y verificado al reabrir el cliente web; dos clientes Android creados con confirmación y presentes en lista. [Evidencia pública sin secretos](../docs/evidencia/google-public-configuration.json). No se agregaron scopes ni facturación; modo Prueba y propagación informada por Google se conservan. Queda prueba interactiva por plataforma, no autorización ni formulario pendiente.

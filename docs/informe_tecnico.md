@@ -166,3 +166,11 @@ Las fuentes internas originales conservan título/versión/ubicación/huella en 
 
 
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.
+
+## Actualización de publicación y Android — 1.4.4
+
+Web https://panaderiabarrios.onrender.com desplegada sobre Neon dev-application y bucket privado: 41 controles API públicos y 28 de navegador aprobados; CI real y commit 44b5b11. Confirmación UI 1135 ms n=1 y 60 muestras API activas bajo 10 s; frío y calidad integral mantienen límites explícitos. Google web público y dos clientes Android release ya configurados con autorización del titular; falta prueba interactiva del proveedor, no creación de cuentas/servicios.
+
+Android release firmado con clave privada local. Dos fallos del ejecutor R8 antes de ejecutar los casos motivan DEC-21: versión firmada sin ofuscación para preservar ABI y probar exactamente el artefacto distribuible; mayor tamaño, mismas protecciones de red/sesión/depuración. Reportes/hashes actuales en docs/evidencia/android-release. La decisión no altera el stack ni incorpora infraestructura. La actualización no inventa participantes, aprobación docente, eficacia comercial ni garantías gratuitas.
+
+Resultado Android posterior: cuatro instrumentadas release aprobadas contra Render (Kotlin 3, Capacitor 1), APK firmados sin ofuscación y capturas recuperadas revisadas, con hashes en android-release/results.json. Se preservan intentos y fallos del laboratorio; no se atribuyen al proveedor Google pruebas hechas con identidad propia. La cuenta real de prueba y el hardware físico conservan intervención/verificación del titular.

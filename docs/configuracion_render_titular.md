@@ -17,6 +17,6 @@ La carga automatizada por la extensión de Brave requiere Allow access to file U
 
 ## Verificación posterior
 
-El agente ejecutó Manual Deploy → Deploy latest commit y comprobó HTTPS, health/readiness, catálogo, identidad propia, archivos y procesos/PDF. Registrar versión y resultados, configurar el nuevo origen Google y compilar/probar Android release con firma privada. La confirmación Google local no certifica automáticamente el origen público ni Android.
+El agente ejecutó Manual Deploy → Deploy latest commit y comprobó HTTPS, health/readiness, catálogo, identidad propia, archivos y procesos/PDF. Registrar versión y resultados, el nuevo origen Google y ambos clientes Android ya están configurados; finalizar las pruebas release contra el proveedor. La confirmación Google local no certifica automáticamente el origen público ni Android.
 
 No migrar el SQL MySQL original ni sembrar de nuevo al arrancar. La rama de ejemplo ya tiene cuatro migraciones aplicadas; no alterar la rama original. No se ha contratado ningún servicio de pago. La suspensión gratuita puede superar 10 s; se reporta separada del servicio activo, sin garantía de continuidad ni keepalive artificial.

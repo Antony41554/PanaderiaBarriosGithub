@@ -811,3 +811,11 @@ DEC-18/19/20 posteriores: máximo de espera 10 s, Google registro/ingreso confir
 ### Publicación y pruebas efectivas posteriores — 1.4.3
 
 PB-24: Render Live, configuración privada cargada por titular y smoke público 41/41; GitHub y CI reales registrados en 00/17. PB-07/PB-23: corregida carrera de consulta pública detectada en navegador; nueve unitarias cliente pasan, falta desplegar/repetir. PB-22: firma privada preparada y Kotlin release compilado, ejecución release pendiente. PB-25 sigue parcial hasta comprobar cliente corregido, APK/OAuth y registrar límites de calidad. La autorización de pruebas ficticias públicas no equivale a cierre de todos los escenarios.
+
+### Seguimiento posterior — 1.4.4
+
+PB-07/PB-23: corrección de carrera publicada en 44b5b11, CI aprobada; PB-24: Render Live con 41 comprobaciones API y 28 de navegador, no solo salud. PB-22: APK release firmados/minificados y comprobados estáticamente; primer fallo del ejecutor conservado y repetición requerida tras regla de conservación de Trace. PB-04/PB-05: origen Google público y clientes Android todavía requieren configuración guardada y prueba del proveedor, aunque el titular ya autorizó esos cambios concretos. PB-25 sigue parcial por esas puertas y límites de CAL-02; no se infiere cierre por tener APK o URL.
+
+Actualización del mismo seguimiento: Google web público y dos clientes Android release ya guardados y comprobados (google-public-configuration.json); la configuración no es prueba del proveedor. PB-22 adopta DEC-21, release firmada sin ofuscación para preservar ABI entre aplicación/test y verificar el APK entregado. Los intentos R8 permanecen históricos; no se añaden servicios ni dependencias para resolverlos. Repetición instrumentada pendiente de informe efectivo.
+
+Resultado efectivo posterior de PB-22/PB-23: release Kotlin 3 y Capacitor 1 aprobadas contra Render, inspección SDK/secretos y capturas actuales revisadas; consolidación con hashes y fallos originales preservados en android-release/results.json. PB-24 tiene URL y recorridos públicos reales. PB-25 conserva prueba Google interactiva por plataforma/recuperación, custodia independiente, dispositivo/impresora físicos y límites de calidad integral; configuración Google ya guardada y sin autorización adicional pendiente para ese alcance.

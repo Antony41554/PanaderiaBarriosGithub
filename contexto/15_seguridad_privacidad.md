@@ -123,3 +123,9 @@ Argon2id: memoria 19 MiB, timeCost 2, parallelism 1; contraseña robusta y confi
 Helmet/CSP, API no-store, errores seguros/correlación, throttling persistente de identidad y validación de entorno público. Carga autenticada antes de multipart: hasta 5 MiB, PNG/JPEG/WebP con cabecera/contenedor/dimensiones acotadas (8192 por eje/16 Mi píxeles), rechaza animación; no equivale a decodificación/normalización completa de imagen. Lectura pública solo imágenes referenciadas por catálogo activo; bucket sigue privado. Documentos y metadatos requieren permiso/propiedad.
 
 Variables/accesos/SDK/firmas/respaldo/logs privados están ignorados. Capacitor loggingBehavior=none evita registrar entradas de login. No existen integraciones bancarias/fiscales. La prueba local no es auditoría de penetración, política legal de retención ni garantía del alojamiento.
+
+## Configuración pública de identidad — EV, 1.4.4
+
+El titular autorizó añadir el origen Render y crear dos clientes Android restringidos por paquete y certificado release. Google Cloud confirmó guardado/persistencia de https://panaderiabarrios.onrender.com y creación de pe.barrios.panaderia/pe.barrios.operaciones con huella en docs/android_oauth.md. No se añadieron scopes ni servicios de pago; el cliente web sigue siendo audiencia. google-public-configuration.json distingue esta evidencia de la prueba interactiva del proveedor, aún pendiente. No se leyeron/copiaron secretos OAuth a la aplicación ni se descargó JSON privado.
+
+clearPrivateQueries cancela y elimina solo consultas privadas: un 401 anónimo concurrente no detiene catálogo/configuración pública. Regresión cliente y 28 controles web públicos aprobados. Los APK release desactivan depuración/backup/HTTP; la inyección de fixtures de instrumentación ocurre solo en directorio privado de la aplicación bajo prueba, con el UID del proceso instrumentado del AVD aislado, no en el artefacto ni en teléfonos.

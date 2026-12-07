@@ -97,3 +97,9 @@ Confirmación web medida: 6134 ms desde clic hasta Confirmado visible, una muest
 Máximo 10 000 ms para catálogo y confirmación. Evaluación de muestras existentes: 60 API catálogo, todas ≤10 s (máximo 4777,36 ms); confirmación UI 6134 ms, n=1, dentro del límite. No se repitió ni alteró la medición para obtener esta evaluación. Los incumplimientos registrados antes correspondían a <3/<5 s y siguen como antecedente explícito. No equivalen a un fallo del criterio vigente.
 
 [Revisión de aceptación](../docs/evidencia/acceptance-update.json) conserva procedencia/alcance. CAL-02 permanece parcial por UI/confirmación con muestra suficiente, arranque frío y despliegue público. No cambiar timeouts internos, sesiones ni transacciones por un cambio de umbral de calidad; un timeout de transporte mantiene SIS-05 y no autoriza repetir el cobro.
+
+## Servicio público activo — ejecución 1.4.4
+
+API catálogo: performance-public.json registra 30 muestras con concurrencia 1 y 30 con concurrencia 5. p95 235,23/590,23 ms, máximos 271,57/610,68 ms, sin errores ni >10 s. La red incluye equipo → Render → Neon; no es la latencia de consultas aisladas. Navegador público corregido: 28 comprobaciones funcionales aprobadas y confirmación visible en 1135 ms (n=1). Ambas mediciones cumplen DEC-18 en su alcance; no acreditan 30 observaciones UI ni frío.
+
+Render muestra explícitamente que la reactivación gratuita puede tardar 50 s o más. Esto impide garantizar 10 s en frío con ese alojamiento; se mantiene separado del objetivo de servicio activo, sin contratar pago ni generar keepalive. Los primeros intentos fallidos de navegador y su corrección están conservados; no se borran para presentar disponibilidad perfecta.

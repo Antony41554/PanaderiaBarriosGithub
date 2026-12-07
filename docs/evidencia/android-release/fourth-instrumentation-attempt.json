@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07T00:04:46.058Z",
+  "environment": "AVD Android API 37; APK release firmado sin ofuscación contra https://panaderiabarrios.onrender.com",
+  "checks": [
+    {
+      "label": "EMULATOR_DNS_UNAVAILABLE",
+      "passed": false
+    }
+  ],
+  "apks": [],
+  "emulatorNetwork": {
+    "dnsResolved": false,
+    "scope": "Solo resolución DNS; ICMP no demuestra salud HTTPS."
+  }
+}

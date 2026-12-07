@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-06T23:41:05.253967+00:00",
+  "origin": "https://panaderiabarrios.onrender.com",
+  "scope": "APK release y test firmados y minificados; validación SDK de certificado, paquete, manifest y URL compilada. No acredita ejecución ni OAuth.",
+  "buildIncident": "Primer R8 del APK test Capacitor rechazó javax.lang.model.element.Modifier (metadatos de anotación Error Prone). Regla dontwarn limitada a ese tipo en testProguardFiles; recompilación aprobada, sin desactivar minificación del producto.",
+  "artifacts": [
+    {
+      "artifact": "apps/mobile/android/app/build/outputs/apk/release/app-release.apk",
+      "kind": "application",
+      "package": "pe.barrios.panaderia",
+      "sha256": "06451b1fbf9c36b4d59aaa1f6648e70b5e9182a9c40dd098715ecb02622943b5",
+      "bytes": 2062644,
+      "certificateSha256": "25b097e724c6c86bc007c200a7df40ff0d09b7ba126a90c6a618958a4d42ed4d",
+      "certificateSha1": "081ad82e6eb7e58998edc721bb430710a8b81b49",
+      "checks": {
+        "signatureValid": true,
+        "expectedCertificate": true,
+        "expectedPackage": true,
+        "nonDebuggable": true,
+        "cleartextDisabled": true,
+        "backupDisabled": true,
+        "publicApiOriginInDex": true
+      },
+      "passed": true
+    },
+    {
+      "artifact": "apps/mobile/android/app/build/outputs/apk/androidTest/release/app-release-androidTest.apk",
+      "kind": "test",
+      "package": "pe.barrios.panaderia.test",
+      "sha256": "b4000bf8a1dfb12dd25ad4cf4dd670dd2be5a4e58c40b59cb3d8ab2d7b57b5d9",
+      "bytes": 407648,
+      "certificateSha256": "25b097e724c6c86bc007c200a7df40ff0d09b7ba126a90c6a618958a4d42ed4d",
+      "certificateSha1": "081ad82e6eb7e58998edc721bb430710a8b81b49",
+      "checks": {
+        "signatureValid": true,
+        "expectedCertificate": true,
+        "expectedPackage": true,
+        "nonDebuggable": true
+      },
+      "passed": true
+    },
+    {
+      "artifact": "apps/android-native/app/build/outputs/apk/release/app-release.apk",
+      "kind": "application",
+      "package": "pe.barrios.operaciones",
+      "sha256": "16fc2c1068e41ca522ec4165ef5f132501aa40c6b25a4e29bc9444f18c93c0c9",
+      "bytes": 2763196,
+      "certificateSha256": "25b097e724c6c86bc007c200a7df40ff0d09b7ba126a90c6a618958a4d42ed4d",
+      "certificateSha1": "081ad82e6eb7e58998edc721bb430710a8b81b49",
+      "checks": {
+        "signatureValid": true,
+        "expectedCertificate": true,
+        "expectedPackage": true,
+        "nonDebuggable": true,
+        "cleartextDisabled": true,
+        "backupDisabled": true,
+        "publicApiOriginInDex": true
+      },
+      "passed": true
+    },
+    {
+      "artifact": "apps/android-native/app/build/outputs/apk/androidTest/release/app-release-androidTest.apk",
+      "kind": "test",
+      "package": "pe.barrios.operaciones.test",
+      "sha256": "d0788a462680a23043636f117374ef0f444920f2f14d6c64492048cb58350939",
+      "bytes": 815968,
+      "certificateSha256": "25b097e724c6c86bc007c200a7df40ff0d09b7ba126a90c6a618958a4d42ed4d",
+      "certificateSha1": "081ad82e6eb7e58998edc721bb430710a8b81b49",
+      "checks": {
+        "signatureValid": true,
+        "expectedCertificate": true,
+        "expectedPackage": true,
+        "nonDebuggable": true
+      },
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "keyCustody": "Clave/contraseñas solo en .development/signing excluido de Git; copia independiente pendiente del titular."
+}

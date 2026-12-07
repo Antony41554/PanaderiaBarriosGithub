@@ -62,7 +62,9 @@ const report = {
     cpu: cpus()[0]?.model,
     logicalCpus: cpus().length,
     memoryBytes: totalmem(),
-    network: "Conexión del equipo a Neon; sin throttling ni control de latencia externa",
+    network: origin.startsWith("https:")
+      ? "Equipo → Render → Neon; sin throttling ni control de latencia externa"
+      : "Conexión del equipo a Neon; sin throttling ni control de latencia externa",
     cold: "No ejecutado; requiere condición documentada y despliegue público independiente",
   },
   origin,

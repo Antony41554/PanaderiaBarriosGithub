@@ -2,6 +2,8 @@
 
 Sistema del caso ideal de ejemplo: web React/Vite, API NestJS, PostgreSQL 18/Prisma, archivos privados y Android (Capacitor + complemento Kotlin/Compose). Procesos comerciales/productivos persistentes con permisos, versiones e idempotencia. Los datos son ficticios y los documentos informativos, sin validez tributaria.
 
+[Aplicación pública](https://panaderiabarrios.onrender.com) · [Repositorio](https://github.com/Antony41554/PanaderiaBarriosGithub). Render Live en 44b5b11; 41 comprobaciones API y 28 navegador aprobadas. La confirmación UI midió 1135 ms en una muestra activa; el arranque frío gratuito se informa por separado.
+
 ## Ejecutar
 
 Node 24.18.x; `npm ci --include=dev`, `npm run build`, `npm run start:prod`. Abrir [aplicación local](http://localhost:3000). `npm run dev:web` utiliza Vite 5173 con proxy a API 3000. No se aplican migraciones ni semillas al arrancar.
@@ -20,11 +22,11 @@ Identidad propia y flujo Google; experiencias/sedes/permisos; catálogo/categor�
 
 [Estado y evidencia](contexto/00_estado_actual.md) · [Matriz de ejecución](docs/evidencia/cobertura_ejecucion.md) · [Fuente central](contexto/README.md) · [Plan PB-01–25](contexto/27_plan_implementacion.md).
 
-## Android y puertas externas
+## Android y verificación
 
-APK debug principal: apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk. Complemento: apps/android-native/app/build/outputs/apk/debug/app-debug.apk. Compilación e instrumentación real registradas en docs/evidencia/android. No sustituyen pruebas de Google real, dispositivo físico ni firma release.
+APK release principal: apps/mobile/android/app/build/outputs/apk/release/app-release.apk. Complemento: apps/android-native/app/build/outputs/apk/release/app-release.apk. Ambos firmados y construidos contra HTTPS público, sin depuración/backup/HTTP y sin ofuscación (DEC-21, ABI de instrumentación). Clave privada excluida de Git. [Certificados, hashes y controles](docs/evidencia/android-release/build.json); [instrumentación release](docs/evidencia/android-release/results.json): tres pruebas Kotlin y una Capacitor aprobadas contra Render, con capturas recuperadas/revisadas y fallos anteriores conservados. Los APK debug/pruebas locales anteriores siguen separados en docs/evidencia/android.
 
-Código publicado en GitHub, primera CI aprobada y servicio Render existente preparado. Falta cargar la configuración privada y verificar el despliegue público. OAuth interactivo, clientes Android por paquete/SHA, firma release y origen público necesitan titular/configuración externa; pasos concretos en el runbook. La integración gratuita no garantiza operación comercial. Los materiales originales permanecen preservados fuera del repositorio.
+Código publicado y tres CI aprobadas; Render desplegado con configuración privada y persistencia reales. Google tiene el origen público y dos clientes Android release configurados con autorización del titular; [evidencia de configuración](docs/evidencia/google-public-configuration.json). La prueba interactiva Google por plataforma/recuperación y copia independiente privada de firma requieren al titular; no se infieren de un formulario ni de las pruebas con doble. El alojamiento gratuito puede tardar 50 s o más al reactivarse; no garantiza continuidad comercial ni 10 s en frío. Originales preservados fuera del repositorio.
 
 
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.

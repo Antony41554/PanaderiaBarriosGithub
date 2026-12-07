@@ -1,5 +1,6 @@
 plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.plugin.compose' }
 android {
+ testBuildType project.findProperty('PB_TEST_BUILD_TYPE') ?: 'debug'
  namespace 'pe.barrios.operaciones'
  compileSdk { version = release(37) { minorApiLevel = 2 } }
  defaultConfig {applicationId 'pe.barrios.operaciones';minSdk 26;targetSdk 37;versionCode 1;versionName '1.0';testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'}
@@ -11,7 +12,9 @@ android {
    def apiUrl=project.findProperty('PB_API_URL')?:'https://pendiente.invalid'
    if(!apiUrl.startsWith('https://'))throw new GradleException('Release requiere PB_API_URL HTTPS')
    buildConfigField 'String','PB_API_URL','"'+apiUrl+'"'
-   minifyEnabled true
+   // Preserve the JVM ABI used by the separate instrumentation APK.
+   // Obfuscation is optional; release signing/network/debug protections remain.
+   minifyEnabled false
    proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),'proguard-rules.pro'
   }
  }

@@ -16,7 +16,7 @@ import java.util.UUID
 class ApiIntegrationTest {
     @Test fun sameBackendIsReachableFromAndroid() = runBlocking {
         val context=InstrumentationRegistry.getInstrumentation().targetContext
-        val api=ApiClient(context,BuildConfig.PB_API_URL,true)
+        val api=ApiClient(context,BuildConfig.PB_API_URL,BuildConfig.DEBUG)
         val health=api.request("GET","system/health").requireSuccess()
         assertEquals("ok",health.getString("status"))
         val sites=api.request("GET","public/sites").requireSuccess().getJSONArray("items")
@@ -31,7 +31,7 @@ class ApiIntegrationTest {
         val fixture=File(context.filesDir,"integration-account.json")
         assertTrue("Falta fixture privada inyectada por el ejecutor local",fixture.exists())
         val account=JSONObject(fixture.readText());fixture.delete()
-        val api=ApiClient(context,BuildConfig.PB_API_URL,true)
+        val api=ApiClient(context,BuildConfig.PB_API_URL,BuildConfig.DEBUG)
         try {
             val session=api.request("POST","auth/native/login",JSONObject().put("identifier",account.getString("email")).put("password",account.getString("password")).toString()).requireSuccess()
             assertFalse("El bearer nunca vuelve a JavaScript",session.has("sessionToken"))

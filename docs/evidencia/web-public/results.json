@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T23:03:46.844Z",
+  "date": "2026-12-06T23:22:38.731Z",
   "environment": "https://panaderiabarrios.onrender.com · Edge / PostgreSQL dev-application; fixtures",
   "checks": [
     {
@@ -11,15 +11,140 @@
       "passed": true
     },
     {
-      "label": "Comprobación interrumpida: locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.product-card').first() to be visible\u001b[22m\n",
-      "passed": false
+      "label": "Catálogo sin desborde a 390 px",
+      "passed": true
+    },
+    {
+      "label": "Accesibilidad automatizada catálogo 390",
+      "passed": true,
+      "violations": []
+    },
+    {
+      "label": "Catálogo sin desborde a 768 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 1024 px",
+      "passed": true
+    },
+    {
+      "label": "Catálogo sin desborde a 1366 px",
+      "passed": true
+    },
+    {
+      "label": "Accesibilidad automatizada catálogo 1366",
+      "passed": true,
+      "violations": []
+    },
+    {
+      "label": "Catálogo sin desborde a 1440 px",
+      "passed": true
+    },
+    {
+      "label": "Añadir deriva tarjeta verde del carrito",
+      "passed": true
+    },
+    {
+      "label": "Añadir no abre modal de éxito",
+      "passed": true
+    },
+    {
+      "label": "ESC-35 aviso desaparece después de 4500 ms",
+      "passed": true
+    },
+    {
+      "label": "ESC-36 añadir más conserva verde y acumula",
+      "passed": true
+    },
+    {
+      "label": "ESC-37 intento inválido conserva selección y no muestra éxito",
+      "passed": true
+    },
+    {
+      "label": "ESC-42 cancelar modalidad conserva carrito sin éxito",
+      "passed": true
+    },
+    {
+      "label": "ESC-41 acepta modalidad y revalida antes de reemplazar",
+      "passed": true
+    },
+    {
+      "label": "ESC-38 disminuir deja tarjeta verde",
+      "passed": true
+    },
+    {
+      "label": "ESC-43 detalle conserva pertenencia desde catálogo",
+      "passed": true
+    },
+    {
+      "label": "ESC-39 eliminar retira pertenencia",
+      "passed": true
+    },
+    {
+      "label": "ESC-39 tarjeta restaura estilo original",
+      "passed": true
+    },
+    {
+      "label": "ESC-40 vaciar con confirmación limpia selección",
+      "passed": true
+    },
+    {
+      "label": "ESC-44 redimensionar conserva resaltado y contador",
+      "passed": true
+    },
+    {
+      "label": "Recorrido web real carrito, identidad, cotización y pedido confirmado",
+      "passed": true
+    },
+    {
+      "label": "ESC-45 confirmación durable limpia carrito visible",
+      "passed": true
+    },
+    {
+      "label": "MOD-13 cancelar salida conserva borrador",
+      "passed": true
+    },
+    {
+      "label": "MOD-13 descartar permite navegación sin guardar perfil",
+      "passed": true
+    },
+    {
+      "label": "Cerrar sesión limpia contexto privado",
+      "passed": true
+    },
+    {
+      "label": "Sin errores JavaScript de página",
+      "passed": true
     }
   ],
   "timings": {
-    "confirmation": []
+    "confirmation": [
+      {
+        "ms": 1135,
+        "scope": "clic hasta Confirmado visible; una muestra, servidor activo",
+        "acceptanceLimitMs": 10000,
+        "overLimit": false
+      }
+    ]
   },
   "errors": [],
   "network": [
+    {
+      "path": "/api/v1/auth/session",
+      "status": 401
+    },
+    {
+      "path": "/api/v1/auth/session",
+      "status": 401
+    },
+    {
+      "path": "/api/v1/auth/session",
+      "status": 401
+    },
+    {
+      "path": "/api/v1/auth/session",
+      "status": 401
+    },
     {
       "path": "/api/v1/auth/session",
       "status": 401

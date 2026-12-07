@@ -64,6 +64,8 @@ Continuar trabajo no dependiente cuando exista un bloqueo acotado.
 
 | 2026-12-06 | 1.4.3 | Render Live tras carga privada por titular; pruebas ficticias públicas expresamente autorizadas, 41 API aprobadas y 60 muestras de catálogo. Fallo navegador conservado; corrección de cancelación de consultas públicas con prueba de regresión. Preparación de firma privada Android | deployment-progress.json, deployment-smoke.json, performance-public.json y web-public/; 9 pruebas cliente y build web aprobados; repetir web tras despliegue, no certificar OAuth/release por compilación |
 
+| 2026-12-06 | 1.4.4 | Corrección del catálogo publicada/desplegada con CI; navegador público 28/28. Firma release preparada y verificada; dos fallos instrumentados R8 conservados, DEC-21 selecciona release sin ofuscación para probar ABI/artefacto entregado. Origen Google público y dos clientes Android guardados y comprobados tras autorización explícita | 44b5b11, CI 47715250006, deploy dep-dcaupvnlk1mc73bluci0; web-public/results.json, android-release/build.json, intentos instrumentados e incidents.json; google-public-configuration.json; release 3+1 contra Render aprobadas y capturas recuperadas/revisadas en results.json; proveedor interactivo pendiente |
+
 Al actualizar, añadir filas y precisar cambios materiales. No registrar una
 aplicación como verificada sin sus pruebas. La versión 1.0.0 identifica esta
 documentación, no una versión entregada del sistema.

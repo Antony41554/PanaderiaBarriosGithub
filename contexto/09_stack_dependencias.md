@@ -68,3 +68,5 @@ React 19.2.9; Vite 7.3.8; Router 7.18.7; TypeScript 5.9.3; TanStack Query 5.108.
 Capacitor 9.1.0; AGP 9.4.1/Gradle 9.8.2; Java 21; Kotlin Compose 2.2.10, BOM 2026.12.00; compilación SDK 37.2, target 37, mínimo 26. Entorno local privado con emulador API 37. Override tar 8.1.3 acotado al CLI Capacitor; effect 3.22.6 conserva corrección previa. No se adoptó Firebase/Neon Auth/Realtime/Functions.
 
 Las observaciones PB-03 sobre ausencia de módulos eran históricas. Dependencias, vulnerabilidades y disponibilidad gratuita deben revisarse en cada entrega; no aplicar actualizaciones forzadas que cambien el stack sin revisión.
+
+Release 1.4.4 / DEC-21: mismos componentes/versiones, firma privada y HTTPS, minifyEnabled=false para conservar la ABI entre producto y su APK de pruebas. R8 había eliminado/cambiado clases y constructores usados desde el test independiente; intentos conservados en android-release/. Se acepta APK mayor como decisión técnica reversible. No se añadieron dependencias, Firebase ni servicios de pago para resolverlo. Ofuscación no sustituye autorización ni cifrado; huellas/hashes y ejecución en 23/18.

@@ -5,6 +5,7 @@ if (signingPath && file(signingPath).isFile()) {
     file(signingPath).withInputStream { signingValues.load(it) }
     android.signingConfigs.create('barriosRelease') {
         storeFile file(signingValues.getProperty('storeFile'))
+        storeType signingValues.getProperty('storeType', 'PKCS12')
         storePassword signingValues.getProperty('storePassword')
         keyAlias signingValues.getProperty('keyAlias')
         keyPassword signingValues.getProperty('keyPassword')

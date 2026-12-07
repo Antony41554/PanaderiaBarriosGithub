@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06T23:42:05.604607+00:00",
+  "project": "panaderiabarrios",
+  "scope": "Configuración persistida en Google Cloud mediante UI con autorización explícita del titular; no es prueba de ID token ni de registro/recuperación.",
+  "web": {
+    "clientId": "733111843163-4ognddbcn0l47tdh5jq9dno0qthcj05p.apps.googleusercontent.com",
+    "addedOrigin": "https://panaderiabarrios.onrender.com",
+    "preservedOrigins": [
+      "http://localhost",
+      "http://localhost:5173",
+      "http://localhost:3000"
+    ],
+    "persistedAfterReopen": true
+  },
+  "android": [
+    {
+      "name": "Panaderia Barrios Android Capacitor Release",
+      "package": "pe.barrios.panaderia",
+      "clientId": "733111843163-h7n31njeobnkk9n0o2h5j1g0g38oedrg.apps.googleusercontent.com"
+    },
+    {
+      "name": "Panaderia Barrios Android Kotlin Release",
+      "package": "pe.barrios.operaciones",
+      "clientId": "733111843163-8v9h6112tbud65ullh522q5jrbrphp38.apps.googleusercontent.com"
+    }
+  ],
+  "releaseCertificateSha1": "08:1A:D8:2E:6E:B7:E5:89:98:ED:C7:21:BB:43:07:10:A8:B8:1B:49",
+  "creationSuccessAndClientListObserved": true,
+  "additionalDataScopesAdded": false,
+  "paidServicesActivated": false,
+  "limitations": [
+    "OAuth restringido a usuarios de prueba por configuración existente.",
+    "Google advierte propagación entre cinco minutos y algunas horas, sin garantía.",
+    "Prueba interactiva web/Android y recuperación pendientes por plataforma."
+  ]
+}

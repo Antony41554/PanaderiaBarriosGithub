@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06T22:54:45.085Z",
-  "scope": "API catálogo activa, 12 productos por respuesta; incluye el origen ensayado a Nest y consultas reales Neon dev-application. No mide clic/interfaz utilizable ni confirmación; no es aprobación CAL-02.",
+  "scope": "API catÃ¡logo activa, 12 productos por respuesta; incluye el origen ensayado a Nest y consultas reales Neon dev-application. No mide clic/interfaz utilizable ni confirmaciÃ³n; no es aprobaciÃ³n CAL-02.",
   "environment": {
     "node": "v24.18.0",
     "os": "10.0.26200",
     "cpu": "Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz",
     "logicalCpus": 4,
     "memoryBytes": 8538861568,
-    "network": "Conexión del equipo a Neon; sin throttling ni control de latencia externa",
-    "cold": "No ejecutado; requiere condición documentada y despliegue público independiente"
+    "network": "Equipo → Render → Neon; sin throttling ni control de latencia externa",
+    "cold": "No ejecutado; requiere condiciÃ³n documentada y despliegue pÃºblico independiente"
   },
   "origin": "https://panaderiabarrios.onrender.com",
   "conditions": [
@@ -336,5 +336,6 @@
         }
       ]
     }
-  ]
+  ],
+  "metadataCorrection": "Descripción de red corregida; fecha, muestras y estadísticas originales preservadas."
 }

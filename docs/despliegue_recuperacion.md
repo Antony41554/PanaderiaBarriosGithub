@@ -1,19 +1,19 @@
 # Despliegue y recuperación
 
-Estado actualizado: código publicado en GitHub y dos CI aprobadas. Render Free/Virginia está Live en https://panaderiabarrios.onrender.com (commit 1df32bc). El titular completó la carga privada y se verificaron 41 comprobaciones API públicas. La corrección posterior de una carrera del catálogo requiere otro despliegue y repetición de navegador. La rama Neon `dev-application` contiene el ejemplo probado; no sustituye la rama original ni es una aprobación para operación comercial.
+Estado actualizado: código publicado en GitHub y tres CI aprobadas. Render Free/Virginia está Live en https://panaderiabarrios.onrender.com (commit 44b5b11). El titular completó la carga privada y se verificaron 41 comprobaciones API públicas. La corrección de una carrera del catálogo está desplegada y el navegador público pasó 28 comprobaciones. La rama Neon `dev-application` contiene el ejemplo probado; no sustituye la rama original ni es una aprobación para operación comercial.
 
 ## Dependencias externas y puertas concretas
 
 | Servicio | Estado comprobado | Preparación disponible | Intervención/verificación pendiente |
 |---|---|---|---|
-| Google web | ID público incorporado al entorno privado; cliente previamente configurado para localhost | Nonce, prueba de identidad de un uso, registro/vinculación/recuperación y validación backend | Titular confirma registro/ingreso Google local (DEC-19); revalidar origen público y recuperación, sin extrapolar Android |
-| Google Android | Credential Manager y verificación de audiencia web implementados | Paquetes definitivos y firma debug local | Registrar clientes Android por [paquete y SHA-1 debug verificados](android_oauth.md); probar ambos APK con cuenta de prueba. Firma release requiere otra huella |
+| Google web | ID público incorporado al entorno privado; cliente previamente configurado para localhost | Nonce, prueba de identidad de un uso, registro/vinculación/recuperación y validación backend | Local confirmado por titular (DEC-19); origen público ya guardado y verificado. Falta prueba interactiva pública/recuperación |
+| Google Android | Credential Manager y verificación de audiencia web implementados | Paquetes definitivos y firma debug local | Dos clientes release ya registrados por paquete/huella en [configuración comprobada](android_oauth.md); probar ambos APK con cuenta de prueba. Certificado debug no incluido por esta autorización |
 | Neon PostgreSQL | Cuatro migraciones en dev-application; readiness y procesos públicos aprobados | Migraciones Prisma y configuración validada | Ninguna migración nueva necesaria para este despliegue; no ejecutar MySQL original |
 | Neon Object Storage | Bucket privado; carga/lectura y denegación pública de imagen no referenciada comprobadas desde Render | Adaptador S3 y respaldo/restauración probado | Revisar cuotas al operar; credenciales solo servidor |
-| GitHub | main publicada; CI 47710624506 y 47711824191 aprobadas | Revisión de secretos y CI efectivas | Publicar corrección revisada y comprobar nueva CI |
-| Render | Servicio existente Live; configuración privada cargada por titular | HTTPS, health/readiness, catálogo y 41 comprobaciones API reales | Desplegar corrección de carrera web y repetir recorrido de navegador |
-| Firma Android | Firma privada nueva preparada; Kotlin release compilado; Capacitor en comprobación | Gradle valida origen HTTPS/propiedades privadas; clave fuera de Git | Custodiar copia independiente; registrar huella y ejecutar pruebas release |
-| Direcciones públicas y páginas | /privacidad y /terminos responden 200 HTTPS | Contenido honesto del caso ficticio | Revalidar origen Google; responsable/contacto/conservación reales solo si deja de ser ejemplo |
+| GitHub | main publicada; CI 47710624506 y 47711824191 aprobadas | Revisión de secretos y CI efectivas | Corrección 44b5b11 publicada; CI 47715250006 aprobada |
+| Render | Servicio existente Live; configuración privada cargada por titular | HTTPS, health/readiness, catálogo y 41 comprobaciones API reales | Corrección desplegada y navegador 28/28, confirmación 1135 ms n=1; OAuth específico pendiente |
+| Firma Android | Firma privada nueva preparada; ambos APK release firmados, 3+1 instrumentadas y capturas recuperadas verificadas | Gradle valida origen HTTPS/propiedades privadas; clave fuera de Git | Custodiar copia independiente y probar Google con cuenta de prueba; huellas e instrumentación release ya verificadas |
+| Direcciones públicas y páginas | /privacidad y /terminos responden 200 HTTPS | Contenido honesto del caso ficticio | Origen Google público persistido; responsable/contacto/conservación reales solo si deja de ser ejemplo |
 
 Mientras se resuelven estas puertas, fuente, compilación, pruebas propias, manuales, respaldo y APK debug son independientes. No se pide otro proveedor de identidad, base, almacenamiento, mensajería o alojamiento.
 

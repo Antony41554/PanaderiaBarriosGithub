@@ -32,3 +32,19 @@ Comandos y ubicación APK en [manual](../docs/guia_operacion.md). Compilar web, 
 
 
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.
+
+## Release firmado y configuración Google — ejecución 1.4.4
+
+Primera iteración de ambos productos y APK test release: firma RSA 3072/PKCS12 común, R8 y API https://panaderiabarrios.onrender.com. scripts/inspect-android-release.py comprueba certificado/paquete/no depuración y, en producto, backup/HTTP desactivados y origen compilado; build.json conserva hashes. La clave queda privada en .development/signing y requiere copia independiente del titular. testBuildType puede seleccionarse con PB_TEST_BUILD_TYPE=release, sin alterar los flags de depuración del producto.
+
+R8 test Capacitor necesitó una regla acotada para metadatos Error Prone. Primer intento instrumentado Kotlin se cerró antes de ejecutar casos por Trace eliminada: first-instrumentation-attempt.json conserva el fallo; consumer-rules.pro retiene esa clase en el APK distribuible, recompilación aprobada y repetición en curso. No se rebajó a debug ni se desactivó R8.
+
+Google Cloud ya tiene los dos clientes Android release y el origen web público, configurados con autorización específica. [Evidencia](../docs/evidencia/google-public-configuration.json) y [huellas](../docs/android_oauth.md). No se confunde configuración persistida con prueba interactiva Google ni se extiende a certificado debug, teléfono físico o recuperación. Queda vigente la restricción a usuarios de prueba y el plazo de propagación informado por Google, sin garantía.
+
+DEC-21 sustituye la selección de ofuscación para esta entrega: minifyEnabled=false, misma firma/HTTPS/no depuración/backup desactivado/Keystore. Los fallos del ejecutor y su relación con la ABI de clases compartidas quedan registrados en incidents.json. Se retiraron las reglas experimentales Trace/Lambda y la supresión de anotación de test; no se mantienen ajustes innecesarios. La entrega admite tamaño mayor para comprobar exactamente el APK firmado que se distribuirá. Pruebas debug y release se distinguen por variantes/hashes.
+
+## Resultado release consolidado — 1.4.4
+
+[Resultado actual](../docs/evidencia/android-release/results.json): tres pruebas Kotlin y una Capacitor aprobadas contra Render sobre los APK firmados sin ofuscación de build.json. Kotlin comprueba salud/catálogo, identidad propia/Keystore/contexto, cotización/pedido/idempotencia/entrega/cobro/PDF y UI de operaciones; Capacitor comprueba recursos web, puente sin bearer JS, cuenta y logout. Se conservaron los fallos de R8, los tres casos fallidos por red/UID del laboratorio y los avisos ANR de System UI. Los dos informes instrumentados y la recuperación visual tienen fechas/hashes propios; la consolidación no fabrica una sola ejecución limpia.
+
+Ambas pantallas iniciales actuales fueron capturadas y revisadas sin ANR después de cerrar solo el aviso observado del emulador. No se repitieron cobros para recuperar imágenes. adb root revocado (uid 2000), fixtures retirados, emulador detenido. Google web público y dos clientes Android están configurados; proveedor interactivo/recuperación y dispositivo/impresora físicos conservan sus pruebas propias pendientes. No se aprueban todos los ESC/TST ni CAL-02 por estas cuatro pruebas.

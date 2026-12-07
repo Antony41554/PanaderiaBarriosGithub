@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06T23:41:05.561Z",
+  "environment": "AVD Android API 37; APK release firmado/minificado contra https://panaderiabarrios.onrender.com",
+  "checks": [
+    {
+      "label": "pe.barrios.operaciones: instrumentación real",
+      "passed": false,
+      "tests": null,
+      "expected": 3
+    },
+    {
+      "label": "ANDROID_TEST_FAILED",
+      "passed": false
+    }
+  ],
+  "apks": [
+    {
+      "package": "pe.barrios.operaciones",
+      "sha256": "16fc2c1068e41ca522ec4165ef5f132501aa40c6b25a4e29bc9444f18c93c0c9",
+      "bytes": 2763196
+    }
+  ]
+}

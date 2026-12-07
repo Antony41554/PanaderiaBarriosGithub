@@ -63,3 +63,21 @@ Compilar web y sincronizar con `npm run sync -w @panaderia/mobile`. En cada proy
 
 
 Actualización posterior del titular (DEC-18/19/20, 2026-12-06): espera máxima aceptada 10 s; registro/ingreso Google confirmados manualmente por el usuario; publicación GitHub y despliegue Render sin pago autorizados. Estas decisiones sustituyen las restricciones/metas anteriores del ejemplo, conservadas como historia. No acreditan por sí solas OAuth Android/recuperación/origen público, firma release, despliegue ni CAL-02 integral. Resultados y pendientes vigentes en contexto/00, 03, 16, 18 y docs/evidencia/acceptance-update.json.
+
+## Versiones firmadas contra Render
+
+La web publicada es https://panaderiabarrios.onrender.com. No se debe usar localhost como servidor de una entrega Android. Para cada proyecto Android, establecer JAVA_HOME/ANDROID_HOME/GRADLE_USER_HOME válidos y PB_SIGNING_PROPERTIES apuntando al archivo privado existente. Ejecutar:
+
+```text
+gradlew.bat :app:assembleRelease :app:assembleReleaseAndroidTest -PPB_API_URL=https://panaderiabarrios.onrender.com -PPB_TEST_BUILD_TYPE=release --no-daemon
+```
+
+Los APK distribuibles son app/build/outputs/apk/release/app-release.apk; los de androidTest son exclusivos de pruebas. Ambos productos se entregan sin ofuscación (DEC-21) para preservar ABI del test separado; conservan depuración desactivada, backup desactivado y tráfico HTTP desactivado. scripts/inspect-android-release.py comprueba firma, paquete, origen compilado y flags; scripts/check-artifacts.py compara secretos conocidos en los bytes descomprimidos.
+
+Para instrumentar los APK release establecer PB_ANDROID_VARIANT=release y ejecutar node scripts/check-android.mjs. El ejecutor solo acepta serial emulator-; en el AVD Google APIs userdebug usa adb root únicamente para suministrar por stdin fixtures en el directorio privado de la aplicación bajo prueba, con el UID del proceso instrumentado, con UID/permisos correctos, y revoca root al terminar. No hace depurable el producto ni se ejecuta en teléfonos. Esas credenciales no se empaquetan, no se pasan como argumentos y se eliminan al finalizar conservando historial de negocio. El emulador debe detenerse antes de Gradle en este equipo de 8 GB.
+
+La firma local está en .development/signing y requiere copia independiente privada del titular. No regenerarla si ya existe. [Paquetes/huellas y pendientes Google](android_oauth.md). Publicar/instalar un APK no demuestra registro Google de su paquete/certificado ni funcionamiento del proveedor real.
+
+Si el AVD no resuelve dominios aunque el equipo tenga red, iniciarlo con -dns-server y resolutores IPv4 válidos para esa red (máscara limitada al emulador, sin editar Windows/hosts ni desactivar TLS). [Documentación oficial DNS](https://developer.android.com/studio/run/emulator-networking-dns). El runner verifica resolución y readiness de ejemplo antes de crear fixtures; esa precondición no es una métrica de UI ni keepalive. La instrumentación se ejecuta con UID de la aplicación objetivo: los fixtures temporales requieren ese propietario, aunque sus clases estén en el APK test. Cada fallo y reintento conserva evidencia separada.
+
+Resultado firmado actual: Kotlin tres pruebas y Capacitor una contra Render; informes originales y recuperación visual separados, consolidados por hashes en docs/evidencia/android-release/results.json. capture-android-release.mjs solo arranca/captura pantallas del mismo APK; no repite operaciones. El laboratorio presentó un aviso ANR de System UI, se cerró su botón observado Close app en el emulador aislado y después se revisaron las dos capturas. No ocultar ese incidente ni tratar su recuperación como otra prueba de cobro. Google interactivo sigue siendo comprobación propia con cuenta de prueba del titular.

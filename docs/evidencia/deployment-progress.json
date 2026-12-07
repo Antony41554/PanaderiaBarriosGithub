@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T23:09:50.750159+00:00",
+  "date": "2026-12-06T23:30:37.313164+00:00",
   "github": {
     "url": "https://github.com/Antony41554/PanaderiaBarriosGithub",
     "initialPublishedCommit": "de9ba01c786bcdcc24a52bf2922b033669464f88",
@@ -11,6 +11,11 @@
     "secondCI": {
       "run": 47711824191,
       "conclusion": "success"
+    },
+    "correctionCI": {
+      "run": 47715250006,
+      "conclusion": "success",
+      "commit": "44b5b112210d13cabd8fa8bccd137a0e45c631ee"
     }
   },
   "render": {
@@ -29,16 +34,37 @@
     "privateConfigUploadVerified": true,
     "manualDeployTriggeredByAgent": true,
     "publicOperationVerified": true,
-    "deployment": "dep-dcauccm8bjmc73bfvoi0",
-    "commit": "1df32bc30c337a3f978cdcd15ed77dab6e2c51aa",
+    "deployment": "dep-dcaupvnlk1mc73bluci0",
+    "commit": "44b5b112210d13cabd8fa8bccd137a0e45c631ee",
     "status": "Live",
     "publicSmoke": {
       "report": "deployment-smoke.json",
       "passed": 41,
       "failed": 0
+    },
+    "browserSmoke": {
+      "report": "web-public/results.json",
+      "passed": 28,
+      "failed": 0,
+      "confirmationMs": 1135,
+      "samples": 1
     }
   },
   "blocker": null,
   "reviewRejection": "Opening View secret file was rejected because it could reveal sensitive contents; cancelled and used direct file-upload alternative with explicit user transfer authorization",
-  "remaining": "Publicar y desplegar corrección de carrera de catálogo; repetir navegador; comprobar Android release y Google por origen/paquete."
+  "remaining": "Prueba interactiva Google por plataforma/recuperación con cuenta de prueba del titular; custodia independiente de firma y límites de calidad/hardware documentados.",
+  "google": {
+    "configurationReport": "google-public-configuration.json",
+    "webOriginPersisted": true,
+    "twoReleaseAndroidClientsCreated": true,
+    "interactiveProviderVerified": false
+  },
+  "androidRelease": {
+    "report": "android-release/results.json",
+    "nativeTestsPassed": 3,
+    "capacitorTestsPassed": 1,
+    "screenshotsRecoveredAndReviewed": true,
+    "obfuscated": false,
+    "decision": "DEC-21"
+  }
 }
